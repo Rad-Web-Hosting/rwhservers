@@ -1,6 +1,6 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Widget\Forms\Fields;
+namespace RWH\ProductsReseller\Server\rwhservers\Core\UI\Widget\Forms\Fields;
 
 class PasswordGenerate extends BaseField
 {

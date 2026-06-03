@@ -1,22 +1,22 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\Submodules;
+namespace RWH\ProductsReseller\Server\rwhservers\Submodules;
 
-use ModulesGarden\ProductsReseller\Server\rwhservers\App\Http\Actions\ConfigOptions;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Calls\ProductsListRequest;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Calls\ServiceDetailsRequest;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\Cache\Services\DatabaseCache;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\Configuration;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\Facades\Cache;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\HostingCustomField;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\Models\ProductSettings\Repository;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\ModuleConstants;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Helpers\Dispatcher;
+use RWH\ProductsReseller\Server\rwhservers\App\Http\Actions\ConfigOptions;
+use RWH\ProductsReseller\Server\rwhservers\Calls\ProductsListRequest;
+use RWH\ProductsReseller\Server\rwhservers\Calls\ServiceDetailsRequest;
+use RWH\ProductsReseller\Server\rwhservers\Core\Cache\Services\DatabaseCache;
+use RWH\ProductsReseller\Server\rwhservers\Core\Configuration;
+use RWH\ProductsReseller\Server\rwhservers\Core\Facades\Cache;
+use RWH\ProductsReseller\Server\rwhservers\Core\HostingCustomField;
+use RWH\ProductsReseller\Server\rwhservers\Core\Models\ProductSettings\Repository;
+use RWH\ProductsReseller\Server\rwhservers\Core\ModuleConstants;
+use RWH\ProductsReseller\Server\rwhservers\Helpers\Dispatcher;
 use WHMCS\Product\Product;
 
 class DefaultSubmodule implements Submodule
 {
-    use \ModulesGarden\ProductsReseller\Server\rwhservers\Core\Traits\Lang;
+    use \RWH\ProductsReseller\Server\rwhservers\Core\Traits\Lang;
 
 
     public function __construct()

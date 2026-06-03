@@ -1,8 +1,8 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Traits;
+namespace RWH\ProductsReseller\Server\rwhservers\Core\UI\Traits;
 
-use function \ModulesGarden\ProductsReseller\Server\rwhservers\Core\Helper\sl;
+use function \RWH\ProductsReseller\Server\rwhservers\Core\Helper\sl;
 
 /**
  * Main Container Elements related functions
@@ -19,7 +19,7 @@ trait MainContainerElements
     protected $footer = [];
     protected $navbar = null;
 
-    public function addAjaxElement(\ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Interfaces\AjaxElementInterface &$element)
+    public function addAjaxElement(\RWH\ProductsReseller\Server\rwhservers\Core\UI\Interfaces\AjaxElementInterface &$element)
     {
         $this->ajaxElements[] = &$element;
     }

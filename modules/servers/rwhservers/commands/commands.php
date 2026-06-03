@@ -17,5 +17,5 @@ if (count($argList) === 0)
     $argList = [__FILE__];
 }
 
-(new \ModulesGarden\ProductsReseller\Server\rwhservers\Core\CommandLine\Application())
+(new \RWH\ProductsReseller\Server\rwhservers\Core\CommandLine\Application())
     ->run();

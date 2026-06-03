@@ -1,6 +1,6 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\Core\Queue;
+namespace RWH\ProductsReseller\Server\rwhservers\Core\Queue;
 
 class DatabaseQueue implements QueueInterface
 {
@@ -19,7 +19,7 @@ class DatabaseQueue implements QueueInterface
      */
     public function push($job, $data = '', $parentId = null, $relType = null, $relId = null, $customId = null)
     {
-        $model            = new \ModulesGarden\ProductsReseller\Server\rwhservers\Core\Queue\Models\Job();
+        $model            = new \RWH\ProductsReseller\Server\rwhservers\Core\Queue\Models\Job();
         $model->job       = $job;
         $model->data      = $data;
         $model->parent_id = $parentId;
@@ -68,12 +68,12 @@ class DatabaseQueue implements QueueInterface
     }
 
     /**
-     * @return \ModulesGarden\ProductsReseller\Server\rwhservers\Core\Queue\Models\Job
+     * @return \RWH\ProductsReseller\Server\rwhservers\Core\Queue\Models\Job
      */
     protected function query()
     {
-        $table = (new\ModulesGarden\ProductsReseller\Server\rwhservers\Core\Queue\Models\Job)->getTable();
-        $query = \ModulesGarden\ProductsReseller\Server\rwhservers\Core\Queue\Models\Job
+        $table = (new\RWH\ProductsReseller\Server\rwhservers\Core\Queue\Models\Job)->getTable();
+        $query = \RWH\ProductsReseller\Server\rwhservers\Core\Queue\Models\Job
             ::select("{$table}.*")
             ->leftJoin($table . ' as parent', function ($join) use ($table) {
                 $join->on($table . '.parent_id', '=', 'parent.id');
@@ -81,19 +81,19 @@ class DatabaseQueue implements QueueInterface
             ->where(function ($query) use ($table) {
                 $query->where("{$table}.status", '=', '')
                     ->orWhere(function ($query) use ($table) {
-                        $query->where("{$table}.status", '=', \ModulesGarden\ProductsReseller\Server\rwhservers\Core\Queue\Models\Job::STATUS_ERROR);
+                        $query->where("{$table}.status", '=', \RWH\ProductsReseller\Server\rwhservers\Core\Queue\Models\Job::STATUS_ERROR);
                         $query->where("{$table}.retry_after", '<', date("Y-m-d H:i:s"));
                         $query->where("{$table}.retry_count", '<', $this->retryLimit);
                     })
                     ->orWhere(function ($query) use ($table) {
-                        $query->where("{$table}.status", '=', \ModulesGarden\ProductsReseller\Server\rwhservers\Core\Queue\Models\Job::STATUS_WAITING);
+                        $query->where("{$table}.status", '=', \RWH\ProductsReseller\Server\rwhservers\Core\Queue\Models\Job::STATUS_WAITING);
                         $query->where("{$table}.retry_after", '<', date("Y-m-d H:i:s"));
                         $query->where("{$table}.retry_count", '<', $this->retryLimit);
                     });
             })
             ->where(function ($query) use ($table) {
                 $query->whereRaw("{$table}.parent_id IS NULL");
-                $query->orWhere("parent.status", \ModulesGarden\ProductsReseller\Server\rwhservers\Core\Queue\Models\Job::STATUS_FINISHED);
+                $query->orWhere("parent.status", \RWH\ProductsReseller\Server\rwhservers\Core\Queue\Models\Job::STATUS_FINISHED);
             });
 
         return $query;

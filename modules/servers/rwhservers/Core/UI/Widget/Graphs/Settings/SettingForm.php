@@ -1,16 +1,16 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Widget\Graphs\Settings;
+namespace RWH\ProductsReseller\Server\rwhservers\Core\UI\Widget\Graphs\Settings;
 
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Widget\Forms\BaseForm;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Widget\Forms\FormConstants;
-use \ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Widget\Forms\Fields\Hidden;
-use \ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Widget\Forms\Fields\Number;
-use \ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Widget\Forms\Fields\Select2vueByValueOnly;
-use \ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Widget\Forms\Fields\ColorPicker;
-use \ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Widget\Graphs\EmptyGraph;
+use RWH\ProductsReseller\Server\rwhservers\Core\UI\Widget\Forms\BaseForm;
+use RWH\ProductsReseller\Server\rwhservers\Core\UI\Widget\Forms\FormConstants;
+use \RWH\ProductsReseller\Server\rwhservers\Core\UI\Widget\Forms\Fields\Hidden;
+use \RWH\ProductsReseller\Server\rwhservers\Core\UI\Widget\Forms\Fields\Number;
+use \RWH\ProductsReseller\Server\rwhservers\Core\UI\Widget\Forms\Fields\Select2vueByValueOnly;
+use \RWH\ProductsReseller\Server\rwhservers\Core\UI\Widget\Forms\Fields\ColorPicker;
+use \RWH\ProductsReseller\Server\rwhservers\Core\UI\Widget\Graphs\EmptyGraph;
 
-use function ModulesGarden\ProductsReseller\Server\rwhservers\Core\Helper\sl;
+use function RWH\ProductsReseller\Server\rwhservers\Core\Helper\sl;
 
 /**
  * Description of SettingForm
@@ -22,7 +22,7 @@ class SettingForm extends BaseForm
     protected $id = 'settingForm';
     protected $name = 'settingForm';
     protected $title = 'settingForm';
-    protected $providerClass = 'ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Widget\Graphs\Settings\SettingDataProvider';
+    protected $providerClass = 'RWH\ProductsReseller\Server\rwhservers\Core\UI\Widget\Graphs\Settings\SettingDataProvider';
 
     protected $configFields = [];
 

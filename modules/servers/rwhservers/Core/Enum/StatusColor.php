@@ -1,7 +1,7 @@
 <?php
 
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\Core\Enum;
+namespace RWH\ProductsReseller\Server\rwhservers\Core\Enum;
 
 /**
  * Description of StatusColor

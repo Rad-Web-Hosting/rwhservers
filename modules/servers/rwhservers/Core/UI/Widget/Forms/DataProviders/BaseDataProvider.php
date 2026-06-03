@@ -1,8 +1,8 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Widget\Forms\DataProviders;
+namespace RWH\ProductsReseller\Server\rwhservers\Core\UI\Widget\Forms\DataProviders;
 
-use \ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Interfaces\FormDataProviderInterface;
+use \RWH\ProductsReseller\Server\rwhservers\Core\UI\Interfaces\FormDataProviderInterface;
 
 /**
  * BaseDataProvider - form controller witch CRUD implementation
@@ -11,9 +11,9 @@ use \ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Interfaces\FormDat
  */
 abstract class BaseDataProvider implements FormDataProviderInterface
 {
-    use \ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Traits\RequestObjectHandler;
-    use \ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Traits\RequestFormDataHandler;
-    use \ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Traits\WhmcsParams;
+    use \RWH\ProductsReseller\Server\rwhservers\Core\UI\Traits\RequestObjectHandler;
+    use \RWH\ProductsReseller\Server\rwhservers\Core\UI\Traits\RequestFormDataHandler;
+    use \RWH\ProductsReseller\Server\rwhservers\Core\UI\Traits\WhmcsParams;
 
     protected $data = [];
     protected $availableValues = [];

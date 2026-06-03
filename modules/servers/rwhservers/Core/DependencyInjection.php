@@ -1,6 +1,6 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\Core;
+namespace RWH\ProductsReseller\Server\rwhservers\Core;
 
 
 /**
@@ -8,7 +8,7 @@ namespace ModulesGarden\ProductsReseller\Server\rwhservers\Core;
  *
  * @author Rafał Ossowski <rafal.os@modulesgarden.com>
  */
-class DependencyInjection extends \ModulesGarden\ProductsReseller\Server\rwhservers\Core\DependencyInjection\DependencyInjection
+class DependencyInjection extends \RWH\ProductsReseller\Server\rwhservers\Core\DependencyInjection\DependencyInjection
 {
 
 }

@@ -1,9 +1,9 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Traits;
+namespace RWH\ProductsReseller\Server\rwhservers\Core\UI\Traits;
 
-use \ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Widget\Forms\FormConstants;
-use \ModulesGarden\ProductsReseller\Server\rwhservers\Core\ServiceLocator;
+use \RWH\ProductsReseller\Server\rwhservers\Core\UI\Widget\Forms\FormConstants;
+use \RWH\ProductsReseller\Server\rwhservers\Core\ServiceLocator;
 
 /**
  * Form Elements related functions

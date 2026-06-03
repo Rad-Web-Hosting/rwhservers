@@ -1,6 +1,6 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\Core\Validators;
+namespace RWH\ProductsReseller\Server\rwhservers\Core\Validators;
 
 /**
  * Wrapper for files and directories validation methods

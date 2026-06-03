@@ -1,7 +1,7 @@
 <?php
 
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\Helpers;
+namespace RWH\ProductsReseller\Server\rwhservers\Helpers;
 
 
 class DataSingleton

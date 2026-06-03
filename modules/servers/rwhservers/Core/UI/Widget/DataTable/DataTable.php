@@ -1,25 +1,25 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Widget\DataTable;
+namespace RWH\ProductsReseller\Server\rwhservers\Core\UI\Widget\DataTable;
 
-use \ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Builder\BaseContainer;
-use \ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Widget\DataTable\DataProviders;
-use \ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\ResponseTemplates;
-use \ModulesGarden\ProductsReseller\Server\rwhservers\Core\DependencyInjection\DependencyInjection;
+use \RWH\ProductsReseller\Server\rwhservers\Core\UI\Builder\BaseContainer;
+use \RWH\ProductsReseller\Server\rwhservers\Core\UI\Widget\DataTable\DataProviders;
+use \RWH\ProductsReseller\Server\rwhservers\Core\UI\ResponseTemplates;
+use \RWH\ProductsReseller\Server\rwhservers\Core\DependencyInjection\DependencyInjection;
 
 /**
  * Description of Service
  *
  * @author inbs
  */
-class DataTable extends BaseContainer implements \ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Interfaces\AjaxElementInterface
+class DataTable extends BaseContainer implements \RWH\ProductsReseller\Server\rwhservers\Core\UI\Interfaces\AjaxElementInterface
 {
-    use \ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Traits\DatatableActionButtons;
-    use \ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Traits\DatatableMassActionButtons;
-    use \ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Traits\VSortable;
-    use \ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Traits\TitleButtons;
-    use \ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Traits\TableLength;
-    use \ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Traits\Datatable\Filters;
+    use \RWH\ProductsReseller\Server\rwhservers\Core\UI\Traits\DatatableActionButtons;
+    use \RWH\ProductsReseller\Server\rwhservers\Core\UI\Traits\DatatableMassActionButtons;
+    use \RWH\ProductsReseller\Server\rwhservers\Core\UI\Traits\VSortable;
+    use \RWH\ProductsReseller\Server\rwhservers\Core\UI\Traits\TitleButtons;
+    use \RWH\ProductsReseller\Server\rwhservers\Core\UI\Traits\TableLength;
+    use \RWH\ProductsReseller\Server\rwhservers\Core\UI\Traits\Datatable\Filters;
 
     protected $name = 'dataTable';
     protected $key = 'id';
@@ -267,7 +267,7 @@ class DataTable extends BaseContainer implements \ModulesGarden\ProductsReseller
     {
         if ($this->dropdawnWrapper === null)
         {
-            $this->dropdawnWrapper = DependencyInjection::call(\ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Widget\Buttons\DropdawnButtonWrappers\ButtonDropdown::class);
+            $this->dropdawnWrapper = DependencyInjection::call(\RWH\ProductsReseller\Server\rwhservers\Core\UI\Widget\Buttons\DropdawnButtonWrappers\ButtonDropdown::class);
             $this->registerMainContainerAdditions($this->dropdawnWrapper);
         }
 

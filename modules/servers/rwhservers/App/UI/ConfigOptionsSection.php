@@ -1,8 +1,8 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\App\UI;
+namespace RWH\ProductsReseller\Server\rwhservers\App\UI;
 
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\ModuleConstants;
+use RWH\ProductsReseller\Server\rwhservers\Core\ModuleConstants;
 
 
 /**
@@ -60,7 +60,7 @@ class ConfigOptionsSection
                 return '';
             }
 
-            $lang = \ModulesGarden\ProductsReseller\Server\rwhservers\Core\Lang\Lang::getInstance();
+            $lang = \RWH\ProductsReseller\Server\rwhservers\Core\Lang\Lang::getInstance();
             $this->smarty->assign('lang', $lang);
             $this->smarty->assign('whmcsProductId', $_REQUEST['id']);
             $this->smarty->assign('configOptions', $this->configOptions);

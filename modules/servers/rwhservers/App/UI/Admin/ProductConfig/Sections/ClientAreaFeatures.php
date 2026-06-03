@@ -1,20 +1,20 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\App\UI\Admin\ProductConfig\Sections;
+namespace RWH\ProductsReseller\Server\rwhservers\App\UI\Admin\ProductConfig\Sections;
 
-use ModulesGarden\ProductsReseller\Server\rwhservers\App\UI\Admin\ProductConfig\Fields\Blueprint;
-use ModulesGarden\ProductsReseller\Server\rwhservers\App\UI\Admin\ProductConfig\Fields\Bundles;
-use ModulesGarden\ProductsReseller\Server\rwhservers\App\UI\Admin\ProductConfig\Fields\Platform;
-use ModulesGarden\ProductsReseller\Server\rwhservers\App\UI\Admin\ProductConfig\Fields\Region;
-use ModulesGarden\ProductsReseller\Server\rwhservers\App\UI\Admin\ProductConfig\Fields\Zone;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Interfaces\AdminArea;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Widget\Forms\Fields\Number;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Widget\Forms\Fields\Switcher;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Widget\Forms\Fields\Text;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Widget\Forms\Fields\Textarea;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Widget\Forms\Sections\BoxSection;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Widget\Forms\Sections\HalfPageSection;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Widget\Forms\Sections\SectionLuRow;
+use RWH\ProductsReseller\Server\rwhservers\App\UI\Admin\ProductConfig\Fields\Blueprint;
+use RWH\ProductsReseller\Server\rwhservers\App\UI\Admin\ProductConfig\Fields\Bundles;
+use RWH\ProductsReseller\Server\rwhservers\App\UI\Admin\ProductConfig\Fields\Platform;
+use RWH\ProductsReseller\Server\rwhservers\App\UI\Admin\ProductConfig\Fields\Region;
+use RWH\ProductsReseller\Server\rwhservers\App\UI\Admin\ProductConfig\Fields\Zone;
+use RWH\ProductsReseller\Server\rwhservers\Core\UI\Interfaces\AdminArea;
+use RWH\ProductsReseller\Server\rwhservers\Core\UI\Widget\Forms\Fields\Number;
+use RWH\ProductsReseller\Server\rwhservers\Core\UI\Widget\Forms\Fields\Switcher;
+use RWH\ProductsReseller\Server\rwhservers\Core\UI\Widget\Forms\Fields\Text;
+use RWH\ProductsReseller\Server\rwhservers\Core\UI\Widget\Forms\Fields\Textarea;
+use RWH\ProductsReseller\Server\rwhservers\Core\UI\Widget\Forms\Sections\BoxSection;
+use RWH\ProductsReseller\Server\rwhservers\Core\UI\Widget\Forms\Sections\HalfPageSection;
+use RWH\ProductsReseller\Server\rwhservers\Core\UI\Widget\Forms\Sections\SectionLuRow;
 
 
 class ClientAreaFeatures extends BoxSection implements AdminArea

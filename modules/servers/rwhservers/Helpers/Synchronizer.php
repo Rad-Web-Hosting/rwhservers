@@ -1,8 +1,8 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\Helpers;
+namespace RWH\ProductsReseller\Server\rwhservers\Helpers;
 
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\Models\Whmcs\Hosting;
+use RWH\ProductsReseller\Server\rwhservers\Core\Models\Whmcs\Hosting;
 
 class Synchronizer
 {
@@ -46,7 +46,7 @@ class Synchronizer
 
     protected static function synchronizeCustomFields(int $sid, int $pid, array $customFieldsData): void
     {
-        $synchro = new \ModulesGarden\ProductsReseller\Server\rwhservers\Helpers\CustomFieldValueSynchronizer();
+        $synchro = new \RWH\ProductsReseller\Server\rwhservers\Helpers\CustomFieldValueSynchronizer();
         $synchro->synchronizeService($customFieldsData, $sid, $pid);
     }
 }

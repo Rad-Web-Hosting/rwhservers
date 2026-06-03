@@ -1,9 +1,9 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\Core\Configuration\Addon\Update\Patch;
+namespace RWH\ProductsReseller\Server\rwhservers\Core\Configuration\Addon\Update\Patch;
 
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\Helper\DatabaseHelper;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\ModuleConstants;
+use RWH\ProductsReseller\Server\rwhservers\Core\Helper\DatabaseHelper;
+use RWH\ProductsReseller\Server\rwhservers\Core\ModuleConstants;
 
 /**
  * Description of AbstractPatch

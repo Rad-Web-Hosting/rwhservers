@@ -1,23 +1,23 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Widget\Forms;
+namespace RWH\ProductsReseller\Server\rwhservers\Core\UI\Widget\Forms;
 
-use \ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Builder\BaseContainer;
-use \ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\ResponseTemplates;
-use function \ModulesGarden\ProductsReseller\Server\rwhservers\Core\Helper\sl;
+use \RWH\ProductsReseller\Server\rwhservers\Core\UI\Builder\BaseContainer;
+use \RWH\ProductsReseller\Server\rwhservers\Core\UI\ResponseTemplates;
+use function \RWH\ProductsReseller\Server\rwhservers\Core\Helper\sl;
 
 /**
  * BaseForm controler
  *
  * @author Sławomir Miśkowicz <slawomir@modulesgarden.com>
  */
-class BaseForm extends BaseContainer implements \ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Interfaces\AjaxElementInterface, \ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Interfaces\FormInterface
+class BaseForm extends BaseContainer implements \RWH\ProductsReseller\Server\rwhservers\Core\UI\Interfaces\AjaxElementInterface, \RWH\ProductsReseller\Server\rwhservers\Core\UI\Interfaces\FormInterface
 {
 
-    use \ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Traits\Form;
-    use \ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Traits\Fields;
-    use \ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Traits\Sections;
-    use \ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Traits\FormDataProvider;
+    use \RWH\ProductsReseller\Server\rwhservers\Core\UI\Traits\Form;
+    use \RWH\ProductsReseller\Server\rwhservers\Core\UI\Traits\Fields;
+    use \RWH\ProductsReseller\Server\rwhservers\Core\UI\Traits\Sections;
+    use \RWH\ProductsReseller\Server\rwhservers\Core\UI\Traits\FormDataProvider;
 
     protected $id = 'baseForm';
     protected $name = 'baseForm';
@@ -65,7 +65,7 @@ class BaseForm extends BaseContainer implements \ModulesGarden\ProductsReseller\
         }
 
         $response = $this->dataProvider->{$this->formAction}();
-        if ($response instanceof \ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Interfaces\ResponseInterface)
+        if ($response instanceof \RWH\ProductsReseller\Server\rwhservers\Core\UI\Interfaces\ResponseInterface)
         {
             return $response;
         }

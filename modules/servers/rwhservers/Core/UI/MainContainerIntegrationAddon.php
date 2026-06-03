@@ -1,6 +1,6 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI;
+namespace RWH\ProductsReseller\Server\rwhservers\Core\UI;
 
 /**
  * Description of Conteiner

@@ -1,10 +1,10 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Traits;
+namespace RWH\ProductsReseller\Server\rwhservers\Core\UI\Traits;
 
-use \ModulesGarden\ProductsReseller\Server\rwhservers\Core\DependencyInjection;
-use \ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Widget\Buttons\ModalActionButtons\BaseAcceptButton;
-use \ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Widget\Buttons\ModalActionButtons\BaseCancelButton;
+use \RWH\ProductsReseller\Server\rwhservers\Core\DependencyInjection;
+use \RWH\ProductsReseller\Server\rwhservers\Core\UI\Widget\Buttons\ModalActionButtons\BaseAcceptButton;
+use \RWH\ProductsReseller\Server\rwhservers\Core\UI\Widget\Buttons\ModalActionButtons\BaseCancelButton;
 
 /**
  * Modal Action Buttons related functions
@@ -34,7 +34,7 @@ trait ModalActionButtons
         if (!isset($this->actionButtons[$id]))
         {
             $this->actionButtons[$id] = $button;
-            if ($button instanceof \ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Interfaces\AjaxElementInterface)
+            if ($button instanceof \RWH\ProductsReseller\Server\rwhservers\Core\UI\Interfaces\AjaxElementInterface)
             {
                 $this->mainContainer->addAjaxElement($this->actionButtons[$id]);
             }

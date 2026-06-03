@@ -1,11 +1,11 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\Submodules\PleskKeyAdministrator;
+namespace RWH\ProductsReseller\Server\rwhservers\Submodules\PleskKeyAdministrator;
 
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\HostingCustomField;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\Lang\Lang;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Helpers\Dispatcher;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Submodules\DefaultSubmodule;
+use RWH\ProductsReseller\Server\rwhservers\Core\HostingCustomField;
+use RWH\ProductsReseller\Server\rwhservers\Core\Lang\Lang;
+use RWH\ProductsReseller\Server\rwhservers\Helpers\Dispatcher;
+use RWH\ProductsReseller\Server\rwhservers\Submodules\DefaultSubmodule;
 use \Carbon\Carbon;
 
 /**

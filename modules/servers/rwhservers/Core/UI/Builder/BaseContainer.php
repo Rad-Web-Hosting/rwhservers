@@ -1,6 +1,6 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Builder;
+namespace RWH\ProductsReseller\Server\rwhservers\Core\UI\Builder;
 
 /**
  * Base Container element. Every UI element should extend this.

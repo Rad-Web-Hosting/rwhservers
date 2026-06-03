@@ -1,10 +1,10 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\Core;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\Models\ProductSettings\Repository;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\Models\Whmcs\Product;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\Models\Whmcs\ServersRelations;
-use function ModulesGarden\ProductsReseller\Server\rwhservers\Core\Helper\sl;
+namespace RWH\ProductsReseller\Server\rwhservers\Core;
+use RWH\ProductsReseller\Server\rwhservers\Core\Models\ProductSettings\Repository;
+use RWH\ProductsReseller\Server\rwhservers\Core\Models\Whmcs\Product;
+use RWH\ProductsReseller\Server\rwhservers\Core\Models\Whmcs\ServersRelations;
+use function RWH\ProductsReseller\Server\rwhservers\Core\Helper\sl;
 
 /**
  * Description of Configuration
@@ -24,7 +24,7 @@ class Configuration
      */
     protected $configuration;
 
-    const USER_AGENT         = "ModulesGarden - Products Reseller";
+    const USER_AGENT         = "RWH - Products Reseller";
 
     /**
      * Get configuration values and create params

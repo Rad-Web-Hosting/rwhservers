@@ -1,6 +1,6 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\Core\App\Packages;
+namespace RWH\ProductsReseller\Server\rwhservers\Core\App\Packages;
 
 class PackageConfigurationConst
 {

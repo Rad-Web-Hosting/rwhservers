@@ -1,8 +1,8 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\Core\CommandLine;
+namespace RWH\ProductsReseller\Server\rwhservers\Core\CommandLine;
 
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\Models\Commands;
+use RWH\ProductsReseller\Server\rwhservers\Core\Models\Commands;
 
 /**
  * We need that for calculating interval between operations and for killing process for PHP < 7.1
@@ -12,7 +12,7 @@ declare(ticks=1);
 
 /**
  * Class Hypervisor
- * @package ModulesGarden\ProductsReseller\Server\rwhservers\Core\CommandLine
+ * @package RWH\ProductsReseller\Server\rwhservers\Core\CommandLine
  * @todo - clean up!
  */
 class Hypervisor
@@ -35,7 +35,7 @@ class Hypervisor
     protected $counter = 0;
 
     /**
-     * @var \ModulesGarden\ProductsReseller\Server\rwhservers\Core\Models\Commands
+     * @var \RWH\ProductsReseller\Server\rwhservers\Core\Models\Commands
      */
     protected $entity = null;
 
@@ -192,7 +192,7 @@ class Hypervisor
 
     /**
      * @param bool $force
-     * @return ModulesGarden\ProductsReseller\Server\rwhservers\Core\Models\Commands|Commands
+     * @return RWH\ProductsReseller\Server\rwhservers\Core\Models\Commands|Commands
      */
     protected function getEntity($force = false)
     {

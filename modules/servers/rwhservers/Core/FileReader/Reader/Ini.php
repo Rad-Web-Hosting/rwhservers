@@ -1,10 +1,10 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\Core\FileReader\Reader;
+namespace RWH\ProductsReseller\Server\rwhservers\Core\FileReader\Reader;
 
 use Piwik\Ini\IniReader;
 use Piwik\Ini\IniReadingException;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\ServiceLocator;
+use RWH\ProductsReseller\Server\rwhservers\Core\ServiceLocator;
 
 /**
  * Description of Ini

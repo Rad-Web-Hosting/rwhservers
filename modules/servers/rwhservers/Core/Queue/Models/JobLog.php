@@ -1,12 +1,12 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\Core\Queue\Models;
+namespace RWH\ProductsReseller\Server\rwhservers\Core\Queue\Models;
 
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\Models\ExtendedEloquentModel;
+use RWH\ProductsReseller\Server\rwhservers\Core\Models\ExtendedEloquentModel;
 
 /**
  * Class Job
- * @package ModulesGarden\ProductsReseller\Server\rwhservers\Core\Job\Models
+ * @package RWH\ProductsReseller\Server\rwhservers\Core\Job\Models
  * @property $job job id
  * @property $jobId
  * @property $id

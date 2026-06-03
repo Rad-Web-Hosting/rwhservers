@@ -1,6 +1,6 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Interfaces;
+namespace RWH\ProductsReseller\Server\rwhservers\Core\UI\Interfaces;
 
 /**
  * Client Area Widget Interface

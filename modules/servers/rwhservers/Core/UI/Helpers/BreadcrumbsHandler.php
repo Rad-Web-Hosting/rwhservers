@@ -1,13 +1,13 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Helpers;
+namespace RWH\ProductsReseller\Server\rwhservers\Core\UI\Helpers;
 
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\ServiceLocator;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\Helper\BuildUrl;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\App\Controllers\Instances\Addon\Config;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\DependencyInjection;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\Traits\IsAdmin;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\Http\View\MainMenu;
+use RWH\ProductsReseller\Server\rwhservers\Core\ServiceLocator;
+use RWH\ProductsReseller\Server\rwhservers\Core\Helper\BuildUrl;
+use RWH\ProductsReseller\Server\rwhservers\Core\App\Controllers\Instances\Addon\Config;
+use RWH\ProductsReseller\Server\rwhservers\Core\DependencyInjection;
+use RWH\ProductsReseller\Server\rwhservers\Core\Traits\IsAdmin;
+use RWH\ProductsReseller\Server\rwhservers\Core\Http\View\MainMenu;
 
 /**
  * BreadcrumbsHandler
@@ -27,7 +27,7 @@ class BreadcrumbsHandler
 
     public function addBreadcrumb($url = null, $title = null, $order = null, $rawTitle = null)
     {
-        $this->breadcrumbs[] = new \ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Helpers\Breadcrumb(
+        $this->breadcrumbs[] = new \RWH\ProductsReseller\Server\rwhservers\Core\UI\Helpers\Breadcrumb(
             $url, $title, $this->getOrder($order), $rawTitle);
     }
 
@@ -40,7 +40,7 @@ class BreadcrumbsHandler
             $this->addBreadcrumb($url, $clientAreaName, null);
         }
 
-        $router = new \ModulesGarden\ProductsReseller\Server\rwhservers\Core\App\Controllers\Router();
+        $router = new \RWH\ProductsReseller\Server\rwhservers\Core\App\Controllers\Router();
         if ($this->isAdmin())
         {
             $mainMenu = DependencyInjection::create(MainMenu::class)->buildBreadcrumb($router->getController(), $router->getControllerMethod(), []);

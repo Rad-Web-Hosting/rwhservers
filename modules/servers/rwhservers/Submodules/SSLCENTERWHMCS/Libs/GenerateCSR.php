@@ -1,9 +1,9 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\Submodules\SSLCENTERWHMCS\Libs;
+namespace RWH\ProductsReseller\Server\rwhservers\Submodules\SSLCENTERWHMCS\Libs;
 
 
-use function ModulesGarden\ProductsReseller\Server\rwhservers\Core\Helper\sl;
+use function RWH\ProductsReseller\Server\rwhservers\Core\Helper\sl;
 
 class GenerateCSR
 {

@@ -1,6 +1,6 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\Core\HandlerError\ErrorCodes;
+namespace RWH\ProductsReseller\Server\rwhservers\Core\HandlerError\ErrorCodes;
 
 class ErrorCodesLib extends ErrorCodes
 {

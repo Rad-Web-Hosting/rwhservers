@@ -1,14 +1,14 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Widget\DataTable\DataProviders\Providers;
+namespace RWH\ProductsReseller\Server\rwhservers\Core\UI\Widget\DataTable\DataProviders\Providers;
 
-use \ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Widget\DataTable\DataProviders\DataQuery;
-use \ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Widget\DataTable\DataProviders\RawDataQuery;
+use \RWH\ProductsReseller\Server\rwhservers\Core\UI\Widget\DataTable\DataProviders\DataQuery;
+use \RWH\ProductsReseller\Server\rwhservers\Core\UI\Widget\DataTable\DataProviders\RawDataQuery;
 
 /**
  *
  */
-class QueryDataProvider extends \ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Widget\DataTable\DataProviders\DataProvider
+class QueryDataProvider extends \RWH\ProductsReseller\Server\rwhservers\Core\UI\Widget\DataTable\DataProviders\DataProvider
 {
     private $query = null;
     protected $unset = false;

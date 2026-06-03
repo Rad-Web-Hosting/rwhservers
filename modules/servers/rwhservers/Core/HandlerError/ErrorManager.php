@@ -1,8 +1,8 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\Core\HandlerError;
+namespace RWH\ProductsReseller\Server\rwhservers\Core\HandlerError;
 
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\ServiceLocator;
+use RWH\ProductsReseller\Server\rwhservers\Core\ServiceLocator;
 
 /**
  * Description of ErrorManager
@@ -17,23 +17,23 @@ class ErrorManager
     protected static $lastToken = null;
 
     /**
-     * @var \ModulesGarden\ProductsReseller\Server\rwhservers\Core\HandlerError\Model\Error[]
+     * @var \RWH\ProductsReseller\Server\rwhservers\Core\HandlerError\Model\Error[]
      */
     protected static $errors = [];
 
     /**
-     * @var \ModulesGarden\ProductsReseller\Server\rwhservers\Core\HandlerError\Model\Warning[]
+     * @var \RWH\ProductsReseller\Server\rwhservers\Core\HandlerError\Model\Warning[]
      */
     protected static $warnings = [];
 
     /**
-     * @var \ModulesGarden\ProductsReseller\Server\rwhservers\Core\HandlerError\WhmcsLogsHandler
+     * @var \RWH\ProductsReseller\Server\rwhservers\Core\HandlerError\WhmcsLogsHandler
      */
     protected static $whmcsLogger;
 
 
     /**
-     * @var \ModulesGarden\ProductsReseller\Server\rwhservers\Core\Interfaces\LoggerInterface
+     * @var \RWH\ProductsReseller\Server\rwhservers\Core\Interfaces\LoggerInterface
      */
     protected $logger;
 
@@ -85,7 +85,7 @@ class ErrorManager
     }
 
     /**
-     * @return \ModulesGarden\ProductsReseller\Server\rwhservers\Core\HandlerError\Model\Error
+     * @return \RWH\ProductsReseller\Server\rwhservers\Core\HandlerError\Model\Error
      */
     public static function getFirstError()
     {
@@ -115,7 +115,7 @@ class ErrorManager
     }
 
     /**
-     * @return \ModulesGarden\ProductsReseller\Server\rwhservers\Core\HandlerError\Model\Error[]
+     * @return \RWH\ProductsReseller\Server\rwhservers\Core\HandlerError\Model\Error[]
      */
     public static function getErrors()
     {
@@ -123,7 +123,7 @@ class ErrorManager
     }
 
     /**
-     * @return \ModulesGarden\ProductsReseller\Server\rwhservers\Core\HandlerError\Model\Warning[]
+     * @return \RWH\ProductsReseller\Server\rwhservers\Core\HandlerError\Model\Warning[]
      */
     public static function getWarnings()
     {
@@ -139,7 +139,7 @@ class ErrorManager
     }
 
     /**
-     * @return \ModulesGarden\ProductsReseller\Server\rwhservers\Core\HandlerError\WhmcsLogsHandler
+     * @return \RWH\ProductsReseller\Server\rwhservers\Core\HandlerError\WhmcsLogsHandler
      */
     public function getWhmcsLogger()
     {
@@ -229,32 +229,32 @@ class ErrorManager
      * @param string $class
      * @param string $massage
      * @param array $trace
-     * @return \ModulesGarden\ProductsReseller\Server\rwhservers\Core\HandlerError\Model\Error
+     * @return \RWH\ProductsReseller\Server\rwhservers\Core\HandlerError\Model\Error
      */
     private function createNewModelError($class = "", $massage = "", $trace = [])
     {
-        return new \ModulesGarden\ProductsReseller\Server\rwhservers\Core\HandlerError\Model\Error($class, $massage, $trace);
+        return new \RWH\ProductsReseller\Server\rwhservers\Core\HandlerError\Model\Error($class, $massage, $trace);
     }
 
     /**
      * @param string $class
      * @param string $massage
      * @param array $trace
-     * @return \ModulesGarden\ProductsReseller\Server\rwhservers\Core\HandlerError\Model\Warning
+     * @return \RWH\ProductsReseller\Server\rwhservers\Core\HandlerError\Model\Warning
      */
     private function createNewModelWarning($class = "", $massage = "", $trace = [])
     {
-        return new \ModulesGarden\ProductsReseller\Server\rwhservers\Core\HandlerError\Model\Error($class, $massage, $trace);
+        return new \RWH\ProductsReseller\Server\rwhservers\Core\HandlerError\Model\Error($class, $massage, $trace);
     }
 
-    protected function _addError(\ModulesGarden\ProductsReseller\Server\rwhservers\Core\HandlerError\Model\Error $error)
+    protected function _addError(\RWH\ProductsReseller\Server\rwhservers\Core\HandlerError\Model\Error $error)
     {
         array_push(self::$errors, $error);
 
         return $this;
     }
 
-    protected function _addWarning(\ModulesGarden\ProductsReseller\Server\rwhservers\Core\HandlerError\Model\Warning $warning)
+    protected function _addWarning(\RWH\ProductsReseller\Server\rwhservers\Core\HandlerError\Model\Warning $warning)
     {
         array_push(self::$warnings, $warning);
 

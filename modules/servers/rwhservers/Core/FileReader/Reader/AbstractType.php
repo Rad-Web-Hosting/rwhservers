@@ -1,6 +1,6 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\Core\FileReader\Reader;
+namespace RWH\ProductsReseller\Server\rwhservers\Core\FileReader\Reader;
 
 /**
  * Description of AbstractType

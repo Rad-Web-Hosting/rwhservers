@@ -1,13 +1,13 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\Core\Traits;
+namespace RWH\ProductsReseller\Server\rwhservers\Core\Traits;
 
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\ServiceLocator;
+use RWH\ProductsReseller\Server\rwhservers\Core\ServiceLocator;
 
 trait Smarty
 {
     /**
-     * @var null|\ModulesGarden\ProductsReseller\Server\rwhservers\Core\Http\View\Smarty
+     * @var null|\RWH\ProductsReseller\Server\rwhservers\Core\Http\View\Smarty
      */
     protected $smarty = null;
 

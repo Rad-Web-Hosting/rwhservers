@@ -1,8 +1,8 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI;
+namespace RWH\ProductsReseller\Server\rwhservers\Core\UI;
 
-use \ModulesGarden\ProductsReseller\Server\rwhservers\Core\Helper;
+use \RWH\ProductsReseller\Server\rwhservers\Core\Helper;
 
 /**
  * Main Vuew Controler
@@ -16,7 +16,7 @@ class ViewAjax extends View
     public function __construct($template = null)
     {
         $this->setTemplate($template);
-        $this->mainContainer = new \ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\MainContainerAjax();
+        $this->mainContainer = new \RWH\ProductsReseller\Server\rwhservers\Core\UI\MainContainerAjax();
     }
 
     /**
@@ -59,7 +59,7 @@ class ViewAjax extends View
     {
         $namespaceConverted = Helper\convertStringToNamespace($namespace);
 
-        if (!in_array(\ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Interfaces\AjaxElementInterface::class, class_implements($namespaceConverted) ?? []))
+        if (!in_array(\RWH\ProductsReseller\Server\rwhservers\Core\UI\Interfaces\AjaxElementInterface::class, class_implements($namespaceConverted) ?? []))
         {
             return $this;
         }

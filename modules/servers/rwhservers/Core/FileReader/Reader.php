@@ -1,17 +1,17 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\Core\FileReader;
+namespace RWH\ProductsReseller\Server\rwhservers\Core\FileReader;
 
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\FileReader\Reader\Ini;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\FileReader\Reader\Json;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\FileReader\Reader\Xml;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\FileReader\Reader\Yml;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\FileReader\Reader\Php;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\FileReader\Reader\Sql;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\FileReader\Reader\Js;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\FileReader\Reader\Css;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\FileReader\Reader\Html;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\FileReader\Reader\AbstractType;
+use RWH\ProductsReseller\Server\rwhservers\Core\FileReader\Reader\Ini;
+use RWH\ProductsReseller\Server\rwhservers\Core\FileReader\Reader\Json;
+use RWH\ProductsReseller\Server\rwhservers\Core\FileReader\Reader\Xml;
+use RWH\ProductsReseller\Server\rwhservers\Core\FileReader\Reader\Yml;
+use RWH\ProductsReseller\Server\rwhservers\Core\FileReader\Reader\Php;
+use RWH\ProductsReseller\Server\rwhservers\Core\FileReader\Reader\Sql;
+use RWH\ProductsReseller\Server\rwhservers\Core\FileReader\Reader\Js;
+use RWH\ProductsReseller\Server\rwhservers\Core\FileReader\Reader\Css;
+use RWH\ProductsReseller\Server\rwhservers\Core\FileReader\Reader\Html;
+use RWH\ProductsReseller\Server\rwhservers\Core\FileReader\Reader\AbstractType;
 
 /**
  * Description of Reader

@@ -1,6 +1,6 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\Core\Models\Whmcs;
+namespace RWH\ProductsReseller\Server\rwhservers\Core\Models\Whmcs;
 
 /**
  * Description of Clients

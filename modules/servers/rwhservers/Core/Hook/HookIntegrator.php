@@ -1,14 +1,14 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\Core\Hook;
+namespace RWH\ProductsReseller\Server\rwhservers\Core\Hook;
 
-use function ModulesGarden\ProductsReseller\Server\rwhservers\Core\Helper\isAdmin;
-use function ModulesGarden\ProductsReseller\Server\rwhservers\Core\Helper\di;
+use function RWH\ProductsReseller\Server\rwhservers\Core\Helper\isAdmin;
+use function RWH\ProductsReseller\Server\rwhservers\Core\Helper\di;
 
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\ModuleConstants;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\DependencyInjection;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Traits\RequestObjectHandler;
-use \ModulesGarden\ProductsReseller\Server\rwhservers\Core\Traits\AppParams;
+use RWH\ProductsReseller\Server\rwhservers\Core\ModuleConstants;
+use RWH\ProductsReseller\Server\rwhservers\Core\DependencyInjection;
+use RWH\ProductsReseller\Server\rwhservers\Core\UI\Traits\RequestObjectHandler;
+use \RWH\ProductsReseller\Server\rwhservers\Core\Traits\AppParams;
 
 /**
  *  class HookIntegrator
@@ -124,8 +124,8 @@ class HookIntegrator
     protected function addIntegration($className = null)
     {
         //check if integration class exists
-        $integrationClassName = '\ModulesGarden\ProductsReseller\Server\rwhservers\App\Integrations\\' . ($this->isAdmin ? 'Admin' : 'Client') . '\\' . $className;
-        if (!class_exists($integrationClassName) || !is_subclass_of($integrationClassName, \ModulesGarden\ProductsReseller\Server\rwhservers\Core\Hook\AbstractHookIntegrationController::class))
+        $integrationClassName = '\RWH\ProductsReseller\Server\rwhservers\App\Integrations\\' . ($this->isAdmin ? 'Admin' : 'Client') . '\\' . $className;
+        if (!class_exists($integrationClassName) || !is_subclass_of($integrationClassName, \RWH\ProductsReseller\Server\rwhservers\Core\Hook\AbstractHookIntegrationController::class))
         {
             return false;
         }
@@ -149,7 +149,7 @@ class HookIntegrator
      */
     public function validateIntegrationInstance($instance = null)
     {
-        if (!is_subclass_of($instance, \ModulesGarden\ProductsReseller\Server\rwhservers\Core\Hook\AbstractHookIntegrationController::class))
+        if (!is_subclass_of($instance, \RWH\ProductsReseller\Server\rwhservers\Core\Hook\AbstractHookIntegrationController::class))
         {
             return false;
         }
@@ -180,10 +180,10 @@ class HookIntegrator
             $this->setAppParam('IntegrationControlerMethod', $callbackData[1]);
 
             /** @var
-             * $integrationResult \ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\View
+             * $integrationResult \RWH\ProductsReseller\Server\rwhservers\Core\UI\View
              */
             $integrationResult = call_user_func([di($callbackData[0]), $callbackData[1]]);
-            if (!($integrationResult instanceof \ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\View))
+            if (!($integrationResult instanceof \RWH\ProductsReseller\Server\rwhservers\Core\UI\View))
             {
                 $this->setAppParam('IntegrationControlerName', null);
                 $this->setAppParam('IntegrationControlerMethod', null);
@@ -249,8 +249,8 @@ class HookIntegrator
 
         //check if integration callback is correct
         $integrationCallback = $integration->getControllerCallback();
-        if ((!is_subclass_of($integrationCallback[0], \ModulesGarden\ProductsReseller\Server\rwhservers\Core\Http\AbstractController::class)
-             && !is_subclass_of($integrationCallback[0], \ModulesGarden\ProductsReseller\Server\rwhservers\Core\Http\AbstractClientController::class))
+        if ((!is_subclass_of($integrationCallback[0], \RWH\ProductsReseller\Server\rwhservers\Core\Http\AbstractController::class)
+             && !is_subclass_of($integrationCallback[0], \RWH\ProductsReseller\Server\rwhservers\Core\Http\AbstractClientController::class))
             || !method_exists($integrationCallback[0], $integrationCallback[1]))
         {
             return false;

@@ -1,14 +1,14 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\Core\DependencyInjection;
+namespace RWH\ProductsReseller\Server\rwhservers\Core\DependencyInjection;
 
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\ModuleConstants;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\FileReader\Reader;
+use RWH\ProductsReseller\Server\rwhservers\Core\ModuleConstants;
+use RWH\ProductsReseller\Server\rwhservers\Core\FileReader\Reader;
 
 /**
  * Load all services from yml file and mark them as shared in DI container
  * @author Mariusz Miodowski <mariusz@modulesgarden.com>
- * @package ModulesGarden\DomainOrdersExtended\Core\Services
+ * @package RWH\DomainOrdersExtended\Core\Services
  */
 class Services
 {

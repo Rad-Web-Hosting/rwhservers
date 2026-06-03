@@ -1,13 +1,13 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\Core\Configuration\Requirements;
+namespace RWH\ProductsReseller\Server\rwhservers\Core\Configuration\Requirements;
 
 /**
  * Description of RemoveFiles
  *
  * @author INBSX-37H
  */
-class Files extends \ModulesGarden\ProductsReseller\Server\rwhservers\Core\App\Requirements\Instances\Files
+class Files extends \RWH\ProductsReseller\Server\rwhservers\Core\App\Requirements\Instances\Files
 {
     protected $requirementsList = [
         [

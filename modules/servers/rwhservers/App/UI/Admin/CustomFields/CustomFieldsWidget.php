@@ -1,11 +1,11 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\App\UI\Admin\CustomFields;
+namespace RWH\ProductsReseller\Server\rwhservers\App\UI\Admin\CustomFields;
 
-use ModulesGarden\ProductsReseller\Server\rwhservers\App\UI\Admin\ProductConfig\Providers\Config;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Interfaces\AdminArea;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Widget\Others\ConfigurableOptionsWidget;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Packages\WhmcsService\UI\ConfigurableOption\Buttons\AddCustomFields;
+use RWH\ProductsReseller\Server\rwhservers\App\UI\Admin\ProductConfig\Providers\Config;
+use RWH\ProductsReseller\Server\rwhservers\Core\UI\Interfaces\AdminArea;
+use RWH\ProductsReseller\Server\rwhservers\Core\UI\Widget\Others\ConfigurableOptionsWidget;
+use RWH\ProductsReseller\Server\rwhservers\Packages\WhmcsService\UI\ConfigurableOption\Buttons\AddCustomFields;
 
 class CustomFieldsWidget extends ConfigurableOptionsWidget implements AdminArea
 {

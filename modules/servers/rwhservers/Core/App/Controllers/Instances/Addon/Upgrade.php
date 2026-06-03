@@ -1,15 +1,15 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\Core\App\Controllers\Instances\Addon;
+namespace RWH\ProductsReseller\Server\rwhservers\Core\App\Controllers\Instances\Addon;
 
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\App\Controllers\Interfaces\AddonController;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\Helper\DatabaseHelper;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\ServiceLocator;
+use RWH\ProductsReseller\Server\rwhservers\Core\App\Controllers\Interfaces\AddonController;
+use RWH\ProductsReseller\Server\rwhservers\Core\Helper\DatabaseHelper;
+use RWH\ProductsReseller\Server\rwhservers\Core\ServiceLocator;
 
 /**
  * module update process
  */
-class Upgrade extends \ModulesGarden\ProductsReseller\Server\rwhservers\Core\App\Controllers\Instances\AddonController implements AddonController
+class Upgrade extends \RWH\ProductsReseller\Server\rwhservers\Core\App\Controllers\Instances\AddonController implements AddonController
 {
     /**
      * @var null|DatabaseHelper
@@ -26,7 +26,7 @@ class Upgrade extends \ModulesGarden\ProductsReseller\Server\rwhservers\Core\App
         try
         {
             // after
-            $return = ServiceLocator::call(\ModulesGarden\ProductsReseller\Server\rwhservers\Core\Configuration\Addon\Update\After::class)->execute(['version' => $version]);
+            $return = ServiceLocator::call(\RWH\ProductsReseller\Server\rwhservers\Core\Configuration\Addon\Update\After::class)->execute(['version' => $version]);
 
             // update
             if (!isset($return['version']))
@@ -36,13 +36,13 @@ class Upgrade extends \ModulesGarden\ProductsReseller\Server\rwhservers\Core\App
             $patchManager = ServiceLocator::call("patchManager")->run(/*$this->getConfig("version")*/ '', $version);
 
             // before
-            $return = ServiceLocator::call(\ModulesGarden\ProductsReseller\Server\rwhservers\Core\Configuration\Addon\Update\Before::class)->execute($return);
+            $return = ServiceLocator::call(\RWH\ProductsReseller\Server\rwhservers\Core\Configuration\Addon\Update\Before::class)->execute($return);
 
             return $return;
         }
         catch (\Exception $ex)
         {
-            ServiceLocator::call(\ModulesGarden\ProductsReseller\Server\rwhservers\Core\HandlerError\ErrorManager::class)->addError(self::class, $ex->getMessage(), $return);
+            ServiceLocator::call(\RWH\ProductsReseller\Server\rwhservers\Core\HandlerError\ErrorManager::class)->addError(self::class, $ex->getMessage(), $return);
         }
     }
 }

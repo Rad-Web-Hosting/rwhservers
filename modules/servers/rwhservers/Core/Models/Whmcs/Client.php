@@ -1,6 +1,6 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\Core\Models\Whmcs;
+namespace RWH\ProductsReseller\Server\rwhservers\Core\Models\Whmcs;
 
 use \Illuminate\Database\Eloquent\Model as EloquentModel;
 
@@ -109,37 +109,37 @@ class Client extends EloquentModel
 
     public function contacts()
     {
-        return $this->hasMany("ModulesGarden\ProductsReseller\Server\rwhservers\Core\Models\Whmcs\Contact", 'userid');
+        return $this->hasMany("RWH\ProductsReseller\Server\rwhservers\Core\Models\Whmcs\Contact", 'userid');
     }
 
     public function hostings()
     {
-        return $this->hasMany("ModulesGarden\ProductsReseller\Server\rwhservers\Core\Models\Whmcs\Hosting", 'userid');
+        return $this->hasMany("RWH\ProductsReseller\Server\rwhservers\Core\Models\Whmcs\Hosting", 'userid');
     }
 
     public function currencyObj()
     {
-        return $this->hasOne("ModulesGarden\ProductsReseller\Server\rwhservers\Core\Models\Whmcs\Currency", 'id', 'currency');
+        return $this->hasOne("RWH\ProductsReseller\Server\rwhservers\Core\Models\Whmcs\Currency", 'id', 'currency');
     }
 
     public function orders()
     {
-        return $this->hasMany("ModulesGarden\ProductsReseller\Server\rwhservers\Core\Models\Whmcs\Order", "userid");
+        return $this->hasMany("RWH\ProductsReseller\Server\rwhservers\Core\Models\Whmcs\Order", "userid");
     }
 
     public function transactions()
     {
-        return $this->hasMany("ModulesGarden\ProductsReseller\Server\rwhservers\Core\Models\Whmcs\Transaction", "userid");
+        return $this->hasMany("RWH\ProductsReseller\Server\rwhservers\Core\Models\Whmcs\Transaction", "userid");
     }
 
     public function group()
     {
-        return $this->belongsTo("ModulesGarden\ProductsReseller\Server\rwhservers\Core\Models\Whmcs\ClientGroup", "groupid");
+        return $this->belongsTo("RWH\ProductsReseller\Server\rwhservers\Core\Models\Whmcs\ClientGroup", "groupid");
     }
 
     public function invoices()
     {
-        return $this->hasMany("ModulesGarden\ProductsReseller\Server\rwhservers\Core\Models\Whmcs\Invoice", "userid");
+        return $this->hasMany("RWH\ProductsReseller\Server\rwhservers\Core\Models\Whmcs\Invoice", "userid");
     }
 
     public function getFirstnameAttribute()

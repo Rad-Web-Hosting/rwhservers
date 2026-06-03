@@ -1,8 +1,8 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\ResponseTemplates;
+namespace RWH\ProductsReseller\Server\rwhservers\Core\UI\ResponseTemplates;
 
-use \ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Interfaces\ResponseInterface;
+use \RWH\ProductsReseller\Server\rwhservers\Core\UI\Interfaces\ResponseInterface;
 
 /**
  *  Ajax Json Data Response

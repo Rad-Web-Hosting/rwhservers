@@ -1,17 +1,17 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\Core\App\Controllers\Instances\Addon;
+namespace RWH\ProductsReseller\Server\rwhservers\Core\App\Controllers\Instances\Addon;
 
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\App\Controllers\Interfaces\AddonController;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\DependencyInjection;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\Helper\DatabaseHelper;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\ModuleConstants;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\ServiceLocator;
+use RWH\ProductsReseller\Server\rwhservers\Core\App\Controllers\Interfaces\AddonController;
+use RWH\ProductsReseller\Server\rwhservers\Core\DependencyInjection;
+use RWH\ProductsReseller\Server\rwhservers\Core\Helper\DatabaseHelper;
+use RWH\ProductsReseller\Server\rwhservers\Core\ModuleConstants;
+use RWH\ProductsReseller\Server\rwhservers\Core\ServiceLocator;
 
 /**
  * Activate module actions
  */
-class Activate extends \ModulesGarden\ProductsReseller\Server\rwhservers\Core\App\Controllers\Instances\AddonController implements AddonController
+class Activate extends \RWH\ProductsReseller\Server\rwhservers\Core\App\Controllers\Instances\AddonController implements AddonController
 {
     /**
      * @var null|DatabaseHelper
@@ -23,7 +23,7 @@ class Activate extends \ModulesGarden\ProductsReseller\Server\rwhservers\Core\Ap
         try
         {
             //Before module activation
-            $return = ServiceLocator::call(\ModulesGarden\ProductsReseller\Server\rwhservers\Core\Configuration\Addon\Activate\Before::class)->execute($params);
+            $return = ServiceLocator::call(\RWH\ProductsReseller\Server\rwhservers\Core\Configuration\Addon\Activate\Before::class)->execute($params);
             if (!isset($return['status']))
             {
                 $return['status'] = 'success';
@@ -33,13 +33,13 @@ class Activate extends \ModulesGarden\ProductsReseller\Server\rwhservers\Core\Ap
             $return = $this->activate($return);
 
             //After module activation
-            $return = ServiceLocator::call(\ModulesGarden\ProductsReseller\Server\rwhservers\Core\Configuration\Addon\Activate\After::class)->execute($return);
+            $return = ServiceLocator::call(\RWH\ProductsReseller\Server\rwhservers\Core\Configuration\Addon\Activate\After::class)->execute($return);
 
             return $return;
         }
         catch (\Exception $exc)
         {
-            ServiceLocator::call(\ModulesGarden\ProductsReseller\Server\rwhservers\Core\HandlerError\ErrorManager::class)->addError(self::class, $exc->getMessage(), $return);
+            ServiceLocator::call(\RWH\ProductsReseller\Server\rwhservers\Core\HandlerError\ErrorManager::class)->addError(self::class, $exc->getMessage(), $return);
             return [
                 'status'      => 'error',
                 'description' => $exc->getMessage()

@@ -1,13 +1,13 @@
 <?php
 
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\App\Config\Packages;
+namespace RWH\ProductsReseller\Server\rwhservers\App\Config\Packages;
 
-use ModulesGarden\ProductsReseller\Server\rwhservers\App\UI\Admin\ProductConfig\Providers\Config;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\App\Packages\AppPackageConfiguration;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\Traits\Lang;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Traits\RequestObjectHandler;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Packages\WhmcsService\Config\Enum;
+use RWH\ProductsReseller\Server\rwhservers\App\UI\Admin\ProductConfig\Providers\Config;
+use RWH\ProductsReseller\Server\rwhservers\Core\App\Packages\AppPackageConfiguration;
+use RWH\ProductsReseller\Server\rwhservers\Core\Traits\Lang;
+use RWH\ProductsReseller\Server\rwhservers\Core\UI\Traits\RequestObjectHandler;
+use RWH\ProductsReseller\Server\rwhservers\Packages\WhmcsService\Config\Enum;
 
 class WhmcsService extends AppPackageConfiguration
 {

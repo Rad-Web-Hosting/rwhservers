@@ -1,6 +1,6 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Widget\Modals;
+namespace RWH\ProductsReseller\Server\rwhservers\Core\UI\Widget\Modals;
 
 /**
  * base button controller

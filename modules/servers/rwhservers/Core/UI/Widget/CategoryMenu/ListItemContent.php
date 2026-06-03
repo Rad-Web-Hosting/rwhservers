@@ -1,16 +1,16 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Widget\CategoryMenu;
+namespace RWH\ProductsReseller\Server\rwhservers\Core\UI\Widget\CategoryMenu;
 
-use \ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Widget\Tab;
-use \ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\ResponseTemplates;
+use \RWH\ProductsReseller\Server\rwhservers\Core\UI\Widget\Tab;
+use \RWH\ProductsReseller\Server\rwhservers\Core\UI\ResponseTemplates;
 
 /**
  * controler for Tab in DOE Category Page
  *
  * @author Sławomir Miśkowicz <slawomir@modulesgarden.com>
  */
-class ListItemContent extends Tab implements \ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Interfaces\AjaxElementInterface
+class ListItemContent extends Tab implements \RWH\ProductsReseller\Server\rwhservers\Core\UI\Interfaces\AjaxElementInterface
 {
     public $category = null;
 

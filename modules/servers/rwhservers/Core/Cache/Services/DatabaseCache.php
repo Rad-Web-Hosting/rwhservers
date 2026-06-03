@@ -1,6 +1,6 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\Core\Cache\Services;
+namespace RWH\ProductsReseller\Server\rwhservers\Core\Cache\Services;
 
 use WHMCS\Database\Capsule;
 use \Carbon\Carbon;

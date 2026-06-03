@@ -1,9 +1,9 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\Core\App;
+namespace RWH\ProductsReseller\Server\rwhservers\Core\App;
 
 
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\HandlerError\WhmcsErrorManagerWrapper;
+use RWH\ProductsReseller\Server\rwhservers\Core\HandlerError\WhmcsErrorManagerWrapper;
 
 class AppContext
 {
@@ -23,7 +23,7 @@ class AppContext
 
         if ($this->debugMode)
         {
-            spl_autoload_register(['\ModulesGarden\ProductsReseller\Server\rwhservers\Core\App\AppContext', 'loadClassLoader'], true, false);
+            spl_autoload_register(['\RWH\ProductsReseller\Server\rwhservers\Core\App\AppContext', 'loadClassLoader'], true, false);
         }
     }
 
@@ -123,7 +123,7 @@ class AppContext
     public static function loadClassLoader($class)
     {
         $rawClass = trim($class, '\\');
-        $pos      = strpos($rawClass, 'ModulesGarden\ProductsReseller\Server\rwhservers');
+        $pos      = strpos($rawClass, 'RWH\ProductsReseller\Server\rwhservers');
         if ($pos === 0)
         {
             if (!class_exists($class) && self::DEPRECATED[$rawClass])

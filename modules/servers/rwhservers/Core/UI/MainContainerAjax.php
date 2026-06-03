@@ -1,12 +1,12 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI;
+namespace RWH\ProductsReseller\Server\rwhservers\Core\UI;
 
-use \ModulesGarden\ProductsReseller\Server\rwhservers\Core\Http\Request;
-use \ModulesGarden\ProductsReseller\Server\rwhservers\Core\DependencyInjection;
-use \ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Builder\Config;
-use \ModulesGarden\ProductsReseller\Server\rwhservers\Core\Helper;
-use \ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Builder\Context;
+use \RWH\ProductsReseller\Server\rwhservers\Core\Http\Request;
+use \RWH\ProductsReseller\Server\rwhservers\Core\DependencyInjection;
+use \RWH\ProductsReseller\Server\rwhservers\Core\UI\Builder\Config;
+use \RWH\ProductsReseller\Server\rwhservers\Core\Helper;
+use \RWH\ProductsReseller\Server\rwhservers\Core\UI\Builder\Context;
 
 /**
  * Description of Conteiner
@@ -23,7 +23,7 @@ class MainContainerAjax extends MainContainer
 
         $this->initIds($baseId);
 
-        $index = \ModulesGarden\ProductsReseller\Server\rwhservers\Core\Helper\sl('request')->get('index');
+        $index = \RWH\ProductsReseller\Server\rwhservers\Core\Helper\sl('request')->get('index');
 
         if ($index && $index != '')
         {
@@ -51,7 +51,7 @@ class MainContainerAjax extends MainContainer
         if (!isset($this->ajaxElements[$id]))
         {
             $element->setMainContainer($this);
-            if ($element instanceof \ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Interfaces\AjaxElementInterface)
+            if ($element instanceof \RWH\ProductsReseller\Server\rwhservers\Core\UI\Interfaces\AjaxElementInterface)
             {
                 $this->ajaxElements[$id] = &$element;
             }
@@ -65,7 +65,7 @@ class MainContainerAjax extends MainContainer
         return $this;
     }
 
-    public function addAjaxElement(\ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Interfaces\AjaxElementInterface &$element)
+    public function addAjaxElement(\RWH\ProductsReseller\Server\rwhservers\Core\UI\Interfaces\AjaxElementInterface &$element)
     {
         /**
          * @var Context $element
@@ -169,7 +169,7 @@ class MainContainerAjax extends MainContainer
             if ($this->namespaceAjax === $aElem->getNamespace())
             {
                 $response = $aElem->returnAjaxData();
-                if ($response instanceof \ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Interfaces\ResponseInterface)
+                if ($response instanceof \RWH\ProductsReseller\Server\rwhservers\Core\UI\Interfaces\ResponseInterface)
                 {
                     return $response->getFormatedResponse();
                 }

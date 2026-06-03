@@ -1,8 +1,8 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Widget\Others;
+namespace RWH\ProductsReseller\Server\rwhservers\Core\UI\Widget\Others;
 
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Builder\BaseContainer;
+use RWH\ProductsReseller\Server\rwhservers\Core\UI\Builder\BaseContainer;
 
 /**
  * ModuleDescription

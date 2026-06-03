@@ -1,8 +1,8 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Widget\Modals;
+namespace RWH\ProductsReseller\Server\rwhservers\Core\UI\Widget\Modals;
 
-use \ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Builder\BaseContainer;
+use \RWH\ProductsReseller\Server\rwhservers\Core\UI\Builder\BaseContainer;
 
 /**
  * BaseModal controller
@@ -12,9 +12,9 @@ use \ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Builder\BaseContai
 class BaseModal extends BaseContainer
 {
 
-    use \ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Traits\Forms;
-    use \ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Traits\Modal;
-    use \ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Traits\ModalActionButtons;
+    use \RWH\ProductsReseller\Server\rwhservers\Core\UI\Traits\Forms;
+    use \RWH\ProductsReseller\Server\rwhservers\Core\UI\Traits\Modal;
+    use \RWH\ProductsReseller\Server\rwhservers\Core\UI\Traits\ModalActionButtons;
 
     protected $id = 'baseModal';
     protected $name = 'baseModal';

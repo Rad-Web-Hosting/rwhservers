@@ -1,8 +1,8 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Widget\Buttons;
+namespace RWH\ProductsReseller\Server\rwhservers\Core\UI\Widget\Buttons;
 
-use \ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Builder\BaseContainer;
+use \RWH\ProductsReseller\Server\rwhservers\Core\UI\Builder\BaseContainer;
 
 
 class ButtonRedirect extends BaseContainer

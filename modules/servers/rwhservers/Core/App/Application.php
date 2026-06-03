@@ -1,15 +1,15 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\Core\App;
+namespace RWH\ProductsReseller\Server\rwhservers\Core\App;
 
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\App\Controllers\AppControllers\Http;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\App\Controllers\AppControllers\Addon;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\App\Controllers\AppControllers\Api;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\Hook\InternalHooksWrapper;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\ServiceLocator;
+use RWH\ProductsReseller\Server\rwhservers\Core\App\Controllers\AppControllers\Http;
+use RWH\ProductsReseller\Server\rwhservers\Core\App\Controllers\AppControllers\Addon;
+use RWH\ProductsReseller\Server\rwhservers\Core\App\Controllers\AppControllers\Api;
+use RWH\ProductsReseller\Server\rwhservers\Core\Hook\InternalHooksWrapper;
+use RWH\ProductsReseller\Server\rwhservers\Core\ServiceLocator;
 
-use function \ModulesGarden\ProductsReseller\Server\rwhservers\Core\Helper\di;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\Traits\AppParams;
+use function \RWH\ProductsReseller\Server\rwhservers\Core\Helper\di;
+use RWH\ProductsReseller\Server\rwhservers\Core\Traits\AppParams;
 
 class Application
 {

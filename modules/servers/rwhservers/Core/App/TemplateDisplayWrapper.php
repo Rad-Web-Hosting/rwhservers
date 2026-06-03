@@ -1,8 +1,8 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\Core\App;
+namespace RWH\ProductsReseller\Server\rwhservers\Core\App;
 
-use \ModulesGarden\ProductsReseller\Server\rwhservers\Core\ServiceLocator;
+use \RWH\ProductsReseller\Server\rwhservers\Core\ServiceLocator;
 
 /**
  * Template Display Wrapper
@@ -11,7 +11,7 @@ use \ModulesGarden\ProductsReseller\Server\rwhservers\Core\ServiceLocator;
  */
 class TemplateDisplayWrapper
 {
-    use \ModulesGarden\ProductsReseller\Server\rwhservers\Core\Traits\Lang;
+    use \RWH\ProductsReseller\Server\rwhservers\Core\Traits\Lang;
 
     protected $templateName = null;
     protected $templateDir = null;
@@ -54,7 +54,7 @@ class TemplateDisplayWrapper
 
     public function setLang($lang = null)
     {
-        if ($lang instanceof \ModulesGarden\ProductsReseller\Server\rwhservers\Core\Lang)
+        if ($lang instanceof \RWH\ProductsReseller\Server\rwhservers\Core\Lang)
         {
             $this->lang = $lang;
         }

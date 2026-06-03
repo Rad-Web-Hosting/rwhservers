@@ -1,8 +1,8 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\Submodules\DirectadminExtended;
+namespace RWH\ProductsReseller\Server\rwhservers\Submodules\DirectadminExtended;
 
-use ModulesGarden\ProductsReseller\Server\rwhservers\Submodules\Directadmin\Directadmin;
+use RWH\ProductsReseller\Server\rwhservers\Submodules\Directadmin\Directadmin;
 
 class DirectadminExtended extends DirectAdmin
 {

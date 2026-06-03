@@ -1,9 +1,9 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\App\Http\Actions;
+namespace RWH\ProductsReseller\Server\rwhservers\App\Http\Actions;
 
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\Models\ProductSettings\Repository;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\Traits\Lang;
+use RWH\ProductsReseller\Server\rwhservers\Core\Models\ProductSettings\Repository;
+use RWH\ProductsReseller\Server\rwhservers\Core\Traits\Lang;
 use WHMCS\Product\Product;
 
 class ClientArea implements AbstractAction
@@ -29,8 +29,8 @@ class ClientArea implements AbstractAction
         {
             return $this->productDetails($this->params, true);
         }
-        $isSSL = \ModulesGarden\ProductsReseller\Server\rwhservers\Helpers\SSLSubmoduleChecker::check($this->params['serviceid']);
-        $isSSL = $isSSL ?: \ModulesGarden\ProductsReseller\Server\rwhservers\Helpers\SSLSubmoduleChecker::checkByName($this->params['serviceid']);
+        $isSSL = \RWH\ProductsReseller\Server\rwhservers\Helpers\SSLSubmoduleChecker::check($this->params['serviceid']);
+        $isSSL = $isSSL ?: \RWH\ProductsReseller\Server\rwhservers\Helpers\SSLSubmoduleChecker::checkByName($this->params['serviceid']);
         if ($isSSL)
         {
             if (!function_exists('rwhservers_getInfo'))

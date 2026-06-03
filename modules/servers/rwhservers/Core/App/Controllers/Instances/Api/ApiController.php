@@ -1,6 +1,6 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\Core\App\Controllers\Instances\Api;
+namespace RWH\ProductsReseller\Server\rwhservers\Core\App\Controllers\Instances\Api;
 
 class ApiController implements DefaultController
 {

@@ -1,6 +1,6 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\Core\Facades;
+namespace RWH\ProductsReseller\Server\rwhservers\Core\Facades;
 
 
 abstract class Facade

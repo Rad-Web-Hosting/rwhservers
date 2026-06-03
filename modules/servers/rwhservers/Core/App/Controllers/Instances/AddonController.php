@@ -1,23 +1,23 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\Core\App\Controllers\Instances;
+namespace RWH\ProductsReseller\Server\rwhservers\Core\App\Controllers\Instances;
 
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\App\Controllers\Http\PageNotFound;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\App\Controllers\Interfaces\DefaultController;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\Helper;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\Http\JsonResponse;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\App\Controllers\ResponseResolver;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\ViewAjax;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\ViewIntegrationAddon;
+use RWH\ProductsReseller\Server\rwhservers\Core\App\Controllers\Http\PageNotFound;
+use RWH\ProductsReseller\Server\rwhservers\Core\App\Controllers\Interfaces\DefaultController;
+use RWH\ProductsReseller\Server\rwhservers\Core\Helper;
+use RWH\ProductsReseller\Server\rwhservers\Core\Http\JsonResponse;
+use RWH\ProductsReseller\Server\rwhservers\Core\App\Controllers\ResponseResolver;
+use RWH\ProductsReseller\Server\rwhservers\Core\UI\ViewAjax;
+use RWH\ProductsReseller\Server\rwhservers\Core\UI\ViewIntegrationAddon;
 
 abstract class AddonController implements DefaultController
 {
-    use \ModulesGarden\ProductsReseller\Server\rwhservers\Core\Traits\Lang;
-    use \ModulesGarden\ProductsReseller\Server\rwhservers\Core\Traits\OutputBuffer;
-    use \ModulesGarden\ProductsReseller\Server\rwhservers\Core\Traits\IsAdmin;
-    use \ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Traits\RequestObjectHandler;
-    use \ModulesGarden\ProductsReseller\Server\rwhservers\Core\Traits\ErrorCodesLibrary;
-    use \ModulesGarden\ProductsReseller\Server\rwhservers\Core\Traits\AppParams;
+    use \RWH\ProductsReseller\Server\rwhservers\Core\Traits\Lang;
+    use \RWH\ProductsReseller\Server\rwhservers\Core\Traits\OutputBuffer;
+    use \RWH\ProductsReseller\Server\rwhservers\Core\Traits\IsAdmin;
+    use \RWH\ProductsReseller\Server\rwhservers\Core\UI\Traits\RequestObjectHandler;
+    use \RWH\ProductsReseller\Server\rwhservers\Core\Traits\ErrorCodesLibrary;
+    use \RWH\ProductsReseller\Server\rwhservers\Core\Traits\AppParams;
 
     public function runExecuteProcess($params = null)
     {
@@ -91,13 +91,13 @@ abstract class AddonController implements DefaultController
         switch ($action)
         {
             case 'ConfigOptions':
-                return Helper\di(\ModulesGarden\ProductsReseller\Server\rwhservers\Core\App\Controllers\Instances\Http\ConfigOptionsIntegration::class);
+                return Helper\di(\RWH\ProductsReseller\Server\rwhservers\Core\App\Controllers\Instances\Http\ConfigOptionsIntegration::class);
                 break;
             case 'AdminServicesTabFields':
-                return Helper\di(\ModulesGarden\ProductsReseller\Server\rwhservers\Core\App\Controllers\Instances\Http\AdminServicesTabFieldsIntegration::class);
+                return Helper\di(\RWH\ProductsReseller\Server\rwhservers\Core\App\Controllers\Instances\Http\AdminServicesTabFieldsIntegration::class);
                 break;
             default:
-                return Helper\di(\ModulesGarden\ProductsReseller\Server\rwhservers\Core\App\Controllers\Instances\Http\AddonIntegration::class);
+                return Helper\di(\RWH\ProductsReseller\Server\rwhservers\Core\App\Controllers\Instances\Http\AddonIntegration::class);
         }
     }
 

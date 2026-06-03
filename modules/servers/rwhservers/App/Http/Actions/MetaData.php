@@ -1,9 +1,9 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\App\Http\Actions;
+namespace RWH\ProductsReseller\Server\rwhservers\App\Http\Actions;
 
 
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\App\Controllers\Instances\AddonController;
+use RWH\ProductsReseller\Server\rwhservers\Core\App\Controllers\Instances\AddonController;
 
 /**
  * Class MetaData

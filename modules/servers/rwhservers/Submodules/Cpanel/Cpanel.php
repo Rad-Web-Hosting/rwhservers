@@ -1,8 +1,8 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\Submodules\Cpanel;
+namespace RWH\ProductsReseller\Server\rwhservers\Submodules\Cpanel;
 
-use ModulesGarden\ProductsReseller\Server\rwhservers\Submodules\DefaultSubmodule;
+use RWH\ProductsReseller\Server\rwhservers\Submodules\DefaultSubmodule;
 
 /**
  * Class Cpanel

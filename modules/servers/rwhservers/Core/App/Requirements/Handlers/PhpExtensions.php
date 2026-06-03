@@ -1,10 +1,10 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\Core\App\Requirements\Handlers;
+namespace RWH\ProductsReseller\Server\rwhservers\Core\App\Requirements\Handlers;
 
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\App\Requirements\Handler;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\App\Requirements\HandlerInterface;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\App\Requirements\Instances\PhpExtensions as PhpExtensionsInstance;
+use RWH\ProductsReseller\Server\rwhservers\Core\App\Requirements\Handler;
+use RWH\ProductsReseller\Server\rwhservers\Core\App\Requirements\HandlerInterface;
+use RWH\ProductsReseller\Server\rwhservers\Core\App\Requirements\Instances\PhpExtensions as PhpExtensionsInstance;
 
 /**
  * Description of PhpExtensions
@@ -13,7 +13,7 @@ use ModulesGarden\ProductsReseller\Server\rwhservers\Core\App\Requirements\Insta
  */
 class PhpExtensions extends Handler implements HandlerInterface
 {
-    use \ModulesGarden\ProductsReseller\Server\rwhservers\Core\Traits\Lang;
+    use \RWH\ProductsReseller\Server\rwhservers\Core\Traits\Lang;
 
     protected $extensionsList = [];
 

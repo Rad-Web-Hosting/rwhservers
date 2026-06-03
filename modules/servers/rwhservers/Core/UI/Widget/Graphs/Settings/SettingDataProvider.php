@@ -1,9 +1,9 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Widget\Graphs\Settings;
+namespace RWH\ProductsReseller\Server\rwhservers\Core\UI\Widget\Graphs\Settings;
 
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Widget\Forms\DataProviders\BaseModelDataProvider;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\Models\ModuleSettings\Model;
+use RWH\ProductsReseller\Server\rwhservers\Core\UI\Widget\Forms\DataProviders\BaseModelDataProvider;
+use RWH\ProductsReseller\Server\rwhservers\Core\Models\ModuleSettings\Model;
 
 /**
  * Description of SettingDataProvider
@@ -14,7 +14,7 @@ class SettingDataProvider extends BaseModelDataProvider
 {
     public function __construct()
     {
-        parent::__construct('\ModulesGarden\ProductsReseller\Server\rwhservers\Core\Models\ModuleSettings\Model');
+        parent::__construct('\RWH\ProductsReseller\Server\rwhservers\Core\Models\ModuleSettings\Model');
     }
 
     public function read()

@@ -1,6 +1,6 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\Core\Models\Whmcs;
+namespace RWH\ProductsReseller\Server\rwhservers\Core\Models\Whmcs;
 
 use \Illuminate\Database\Eloquent\Model as EloquentModel;
 use WHMCS\Product\Product;

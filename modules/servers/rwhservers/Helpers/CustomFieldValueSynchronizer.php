@@ -1,9 +1,9 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\Helpers;
+namespace RWH\ProductsReseller\Server\rwhservers\Helpers;
 
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\Models\Whmcs\CustomFields;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\Models\Whmcs\CustomFieldsValues;
+use RWH\ProductsReseller\Server\rwhservers\Core\Models\Whmcs\CustomFields;
+use RWH\ProductsReseller\Server\rwhservers\Core\Models\Whmcs\CustomFieldsValues;
 
 class CustomFieldValueSynchronizer
 {

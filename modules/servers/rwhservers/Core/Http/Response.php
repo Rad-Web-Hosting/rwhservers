@@ -1,16 +1,16 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\Core\Http;
+namespace RWH\ProductsReseller\Server\rwhservers\Core\Http;
 
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\Http\View\Smarty;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\ModuleConstants;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\Traits\AppParams;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\ServiceLocator;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\DependencyInjection;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\Http\View\MainMenu;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\Helper\BuildUrl;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\App\Controllers\Instances\Addon\Config;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\Helper\WhmcsVersionComparator;
+use RWH\ProductsReseller\Server\rwhservers\Core\Http\View\Smarty;
+use RWH\ProductsReseller\Server\rwhservers\Core\ModuleConstants;
+use RWH\ProductsReseller\Server\rwhservers\Core\Traits\AppParams;
+use RWH\ProductsReseller\Server\rwhservers\Core\ServiceLocator;
+use RWH\ProductsReseller\Server\rwhservers\Core\DependencyInjection;
+use RWH\ProductsReseller\Server\rwhservers\Core\Http\View\MainMenu;
+use RWH\ProductsReseller\Server\rwhservers\Core\Helper\BuildUrl;
+use RWH\ProductsReseller\Server\rwhservers\Core\App\Controllers\Instances\Addon\Config;
+use RWH\ProductsReseller\Server\rwhservers\Core\Helper\WhmcsVersionComparator;
 
 use Symfony\Component\HttpFoundation\Response as SymfonyRespose;
 
@@ -21,9 +21,9 @@ use Symfony\Component\HttpFoundation\Response as SymfonyRespose;
  */
 class Response extends SymfonyRespose
 {
-    use \ModulesGarden\ProductsReseller\Server\rwhservers\Core\Traits\Template;
-    use \ModulesGarden\ProductsReseller\Server\rwhservers\Core\Traits\IsAdmin;
-    use \ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Traits\RequestObjectHandler;
+    use \RWH\ProductsReseller\Server\rwhservers\Core\Traits\Template;
+    use \RWH\ProductsReseller\Server\rwhservers\Core\Traits\IsAdmin;
+    use \RWH\ProductsReseller\Server\rwhservers\Core\UI\Traits\RequestObjectHandler;
     use AppParams;
 
     protected $data = [];
@@ -154,7 +154,7 @@ class Response extends SymfonyRespose
     }
 
     /**
-     * @param $responseResolver \ModulesGarden\ProductsReseller\Server\rwhservers\Core\App\Controllers\ResponseResolver
+     * @param $responseResolver \RWH\ProductsReseller\Server\rwhservers\Core\App\Controllers\ResponseResolver
      */
     public function getHtmlResponse($responseResolver)
     {
@@ -199,7 +199,7 @@ class Response extends SymfonyRespose
             if ((!$responseResolver->isAdmin() && !$this->forceHtml))
             {
                 $vars['MGLANG'] = $this->lang;
-                if (strpos(trim(self::class, '\\'), 'ModulesGarden\Servers') === 0)
+                if (strpos(trim(self::class, '\\'), 'RWH\Servers') === 0)
                 {
                     return $this->returnClientProvisioning($vars, $path, $fileName);
                 }
@@ -228,7 +228,7 @@ class Response extends SymfonyRespose
         return [
             'vars'         => $vars,
             //'pagetitle' => $this->lang->absoluteT("AddonCA","pagetitle","Reseller Area"), TODO!!!
-            'templatefile' => str_replace(\ModulesGarden\ProductsReseller\Server\rwhservers\Core\ModuleConstants::getTemplateDir() . DIRECTORY_SEPARATOR,
+            'templatefile' => str_replace(\RWH\ProductsReseller\Server\rwhservers\Core\ModuleConstants::getTemplateDir() . DIRECTORY_SEPARATOR,
                 '', $path . DIRECTORY_SEPARATOR . $fileName),
             'requirelogin' => true,
             'breadcrumb'   => ($this->isBreadcrumbs) ? $this->data['data']['breadcrumbs'] : null
@@ -240,7 +240,7 @@ class Response extends SymfonyRespose
         $templateVarName = ($this->getRequestValue('a', false) === 'management') ? 'tabOverviewReplacementTemplate' : 'templatefile';
 
         return [
-            $templateVarName    => str_replace(\ModulesGarden\ProductsReseller\Server\rwhservers\Core\ModuleConstants::getTemplateDir() . DIRECTORY_SEPARATOR,
+            $templateVarName    => str_replace(\RWH\ProductsReseller\Server\rwhservers\Core\ModuleConstants::getTemplateDir() . DIRECTORY_SEPARATOR,
                 '', $path . DIRECTORY_SEPARATOR . $fileName),
             'templateVariables' => $vars
         ];
@@ -248,7 +248,7 @@ class Response extends SymfonyRespose
 
     protected function checkModuleRequirements()
     {
-        $requirementsHandler = new \ModulesGarden\ProductsReseller\Server\rwhservers\Core\App\Requirements\Checker();
+        $requirementsHandler = new \RWH\ProductsReseller\Server\rwhservers\Core\App\Requirements\Checker();
         $requirementsErrors  = $requirementsHandler->getUnfulfilledRequirements();
         if ($requirementsErrors)
         {

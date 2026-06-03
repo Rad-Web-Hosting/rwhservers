@@ -1,11 +1,11 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\Core\Events;
+namespace RWH\ProductsReseller\Server\rwhservers\Core\Events;
 
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\DependencyInjection;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\DependencyInjection\Container;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\ModuleConstants;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\Queue\DatabaseQueue;
+use RWH\ProductsReseller\Server\rwhservers\Core\DependencyInjection;
+use RWH\ProductsReseller\Server\rwhservers\Core\DependencyInjection\Container;
+use RWH\ProductsReseller\Server\rwhservers\Core\ModuleConstants;
+use RWH\ProductsReseller\Server\rwhservers\Core\Queue\DatabaseQueue;
 
 class Dispatcher extends \Illuminate\Events\Dispatcher
 {

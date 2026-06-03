@@ -1,8 +1,8 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\Core\SL;
+namespace RWH\ProductsReseller\Server\rwhservers\Core\SL;
 
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\FileReader\Reader;
+use RWH\ProductsReseller\Server\rwhservers\Core\FileReader\Reader;
 
 /**
  * Description of AbstractReaderYml

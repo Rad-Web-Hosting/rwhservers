@@ -1,6 +1,6 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\Core\Models\ProductSettings;
+namespace RWH\ProductsReseller\Server\rwhservers\Core\Models\ProductSettings;
 
 class Repository
 {

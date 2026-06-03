@@ -1,9 +1,9 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\Core\CommandLine;
+namespace RWH\ProductsReseller\Server\rwhservers\Core\CommandLine;
 
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\FileReader\Reader;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\ModuleConstants;
+use RWH\ProductsReseller\Server\rwhservers\Core\FileReader\Reader;
+use RWH\ProductsReseller\Server\rwhservers\Core\ModuleConstants;
 
 /**
  * Description of AbstractReaderYml

@@ -1,12 +1,12 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\App\UI\Admin\LoggerManager\Forms;
+namespace RWH\ProductsReseller\Server\rwhservers\App\UI\Admin\LoggerManager\Forms;
 
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Interfaces\AdminArea;
-use \ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Widget\Forms\BaseForm;
-use \ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Widget\Forms\Fields\Hidden;
+use RWH\ProductsReseller\Server\rwhservers\Core\UI\Interfaces\AdminArea;
+use \RWH\ProductsReseller\Server\rwhservers\Core\UI\Widget\Forms\BaseForm;
+use \RWH\ProductsReseller\Server\rwhservers\Core\UI\Widget\Forms\Fields\Hidden;
 
-use \ModulesGarden\ProductsReseller\Server\rwhservers\App\UI\Admin\LoggerManager\Providers\LoggerDataProvider;
+use \RWH\ProductsReseller\Server\rwhservers\App\UI\Admin\LoggerManager\Providers\LoggerDataProvider;
 
 /**
  * DOE DeleteLabelForm controler

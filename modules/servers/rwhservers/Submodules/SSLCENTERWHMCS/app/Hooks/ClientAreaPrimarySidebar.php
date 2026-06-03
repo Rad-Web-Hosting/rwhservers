@@ -4,9 +4,9 @@ use WHMCS\View\Menu\Item as MenuItem;
 
 $hookManager->register(
     function (MenuItem $primarySidebar) {
-        $request = \ModulesGarden\ProductsReseller\Server\rwhservers\Core\Helper\sl('request');
+        $request = \RWH\ProductsReseller\Server\rwhservers\Core\Helper\sl('request');
 
-        $isProperModule = \ModulesGarden\ProductsReseller\Server\rwhservers\App\Helpers\ResellerModuleChecker::isProperModule(__DIR__);
+        $isProperModule = \RWH\ProductsReseller\Server\rwhservers\App\Helpers\ResellerModuleChecker::isProperModule(__DIR__);
         if (!$isProperModule)
         {
             return;

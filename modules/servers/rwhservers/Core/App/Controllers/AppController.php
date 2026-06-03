@@ -1,8 +1,8 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\Core\App\Controllers;
+namespace RWH\ProductsReseller\Server\rwhservers\Core\App\Controllers;
 
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\ServiceLocator;
+use RWH\ProductsReseller\Server\rwhservers\Core\ServiceLocator;
 
 abstract class AppController
 {

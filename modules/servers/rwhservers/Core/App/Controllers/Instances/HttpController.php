@@ -1,25 +1,25 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\Core\App\Controllers\Instances;
+namespace RWH\ProductsReseller\Server\rwhservers\Core\App\Controllers\Instances;
 
-use \ModulesGarden\ProductsReseller\Server\rwhservers\Core\App\Controllers\Interfaces\AdminArea;
-use \ModulesGarden\ProductsReseller\Server\rwhservers\Core\App\Controllers\Interfaces\ClientArea;
-use \ModulesGarden\ProductsReseller\Server\rwhservers\Core\App\Controllers\Interfaces\DefaultController;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\App\Controllers\ResponseResolver;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\App\Controllers\Router;
-use \ModulesGarden\ProductsReseller\Server\rwhservers\Core\DependencyInjection;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\ModuleConstants;
+use \RWH\ProductsReseller\Server\rwhservers\Core\App\Controllers\Interfaces\AdminArea;
+use \RWH\ProductsReseller\Server\rwhservers\Core\App\Controllers\Interfaces\ClientArea;
+use \RWH\ProductsReseller\Server\rwhservers\Core\App\Controllers\Interfaces\DefaultController;
+use RWH\ProductsReseller\Server\rwhservers\Core\App\Controllers\ResponseResolver;
+use RWH\ProductsReseller\Server\rwhservers\Core\App\Controllers\Router;
+use \RWH\ProductsReseller\Server\rwhservers\Core\DependencyInjection;
+use RWH\ProductsReseller\Server\rwhservers\Core\ModuleConstants;
 
 abstract class HttpController implements DefaultController
 {
-    use \ModulesGarden\ProductsReseller\Server\rwhservers\Core\Traits\Lang;
-    use \ModulesGarden\ProductsReseller\Server\rwhservers\Core\Traits\Smarty;
-    use \ModulesGarden\ProductsReseller\Server\rwhservers\Core\Traits\OutputBuffer;
-    use \ModulesGarden\ProductsReseller\Server\rwhservers\Core\Traits\IsAdmin;
-    use \ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Traits\RequestObjectHandler;
-    use \ModulesGarden\ProductsReseller\Server\rwhservers\Core\Traits\ErrorCodesLibrary;
-    use \ModulesGarden\ProductsReseller\Server\rwhservers\Core\Traits\Params;
-    use \ModulesGarden\ProductsReseller\Server\rwhservers\Core\Traits\AppParams;
+    use \RWH\ProductsReseller\Server\rwhservers\Core\Traits\Lang;
+    use \RWH\ProductsReseller\Server\rwhservers\Core\Traits\Smarty;
+    use \RWH\ProductsReseller\Server\rwhservers\Core\Traits\OutputBuffer;
+    use \RWH\ProductsReseller\Server\rwhservers\Core\Traits\IsAdmin;
+    use \RWH\ProductsReseller\Server\rwhservers\Core\UI\Traits\RequestObjectHandler;
+    use \RWH\ProductsReseller\Server\rwhservers\Core\Traits\ErrorCodesLibrary;
+    use \RWH\ProductsReseller\Server\rwhservers\Core\Traits\Params;
+    use \RWH\ProductsReseller\Server\rwhservers\Core\Traits\AppParams;
 
     const ADMIN  = 'admin';
     const CLIENT = 'client';

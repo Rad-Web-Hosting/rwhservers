@@ -1,6 +1,6 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\Core\Models\Whmcs;
+namespace RWH\ProductsReseller\Server\rwhservers\Core\Models\Whmcs;
 
 use \Illuminate\Database\Eloquent\Model as EloquentModel;
 use Michelf\Markdown;
@@ -58,6 +58,6 @@ class TicketReply extends EloquentModel
      */
     public function client()
     {
-        return $this->belongsTo("ModulesGarden\ProductsReseller\Server\rwhservers\Core\Models\Whmcs\Client", "userid");
+        return $this->belongsTo("RWH\ProductsReseller\Server\rwhservers\Core\Models\Whmcs\Client", "userid");
     }
 }

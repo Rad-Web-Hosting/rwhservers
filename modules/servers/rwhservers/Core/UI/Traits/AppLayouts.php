@@ -1,10 +1,10 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Traits;
+namespace RWH\ProductsReseller\Server\rwhservers\Core\UI\Traits;
 
-use \ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Helpers\AppLayoutConstants;
-use \ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Helpers\TemplateConstants;
-use \ModulesGarden\ProductsReseller\Server\rwhservers\Core\Helper;
+use \RWH\ProductsReseller\Server\rwhservers\Core\UI\Helpers\AppLayoutConstants;
+use \RWH\ProductsReseller\Server\rwhservers\Core\UI\Helpers\TemplateConstants;
+use \RWH\ProductsReseller\Server\rwhservers\Core\Helper;
 
 /**
  * App Layouts related functions
@@ -39,7 +39,7 @@ trait AppLayouts
 
     public function getAppLayoutTemplateDir()
     {
-        return \ModulesGarden\ProductsReseller\Server\rwhservers\Core\ModuleConstants::getTemplateDir() . DIRECTORY_SEPARATOR
+        return \RWH\ProductsReseller\Server\rwhservers\Core\ModuleConstants::getTemplateDir() . DIRECTORY_SEPARATOR
                . (Helper\isAdmin() ? TemplateConstants::ADMIN_PATH : TemplateConstants::CLIENT_PATH . DIRECTORY_SEPARATOR) .
                TemplateConstants::MAIN_DIR . DIRECTORY_SEPARATOR . 'Core' . DIRECTORY_SEPARATOR . 'default' . DIRECTORY_SEPARATOR . 'appLayouts';
     }

@@ -1,9 +1,9 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\ResponseTemplates;
+namespace RWH\ProductsReseller\Server\rwhservers\Core\UI\ResponseTemplates;
 
-use \ModulesGarden\ProductsReseller\Server\rwhservers\Core\Helper;
-use \ModulesGarden\ProductsReseller\Server\rwhservers\Core\ServiceLocator;
+use \RWH\ProductsReseller\Server\rwhservers\Core\Helper;
+use \RWH\ProductsReseller\Server\rwhservers\Core\ServiceLocator;
 
 /**
  *  Abstract Ajax Response Model

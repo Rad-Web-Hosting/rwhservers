@@ -1,8 +1,8 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI;
+namespace RWH\ProductsReseller\Server\rwhservers\Core\UI;
 
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\DependencyInjection;
+use RWH\ProductsReseller\Server\rwhservers\Core\DependencyInjection;
 
 /**
  * Description of Conteiner
@@ -34,7 +34,7 @@ class DatatableTabsContainer extends Container
         if (!isset($this->elements[$id]))
         {
             $this->elements[$id] = $element;
-            if ($element instanceof \ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Interfaces\AjaxElementInterface)
+            if ($element instanceof \RWH\ProductsReseller\Server\rwhservers\Core\UI\Interfaces\AjaxElementInterface)
             {
                 $this->mainContainer->addAjaxElement($this->elements[$id]);
             }

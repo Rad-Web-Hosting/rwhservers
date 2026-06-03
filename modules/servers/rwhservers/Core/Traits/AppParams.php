@@ -1,8 +1,8 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\Core\Traits;
+namespace RWH\ProductsReseller\Server\rwhservers\Core\Traits;
 
-use function ModulesGarden\ProductsReseller\Server\rwhservers\Core\Helper\di;
+use function RWH\ProductsReseller\Server\rwhservers\Core\Helper\di;
 
 /**
  * Description of AppParams
@@ -13,7 +13,7 @@ trait AppParams
 {
     /**
      *
-     * @var type \ModulesGarden\ProductsReseller\Server\rwhservers\Core\App\AppParamsContainer
+     * @var type \RWH\ProductsReseller\Server\rwhservers\Core\App\AppParamsContainer
      */
     protected $appParams = null;
 

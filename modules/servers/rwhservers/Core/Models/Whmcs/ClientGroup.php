@@ -1,6 +1,6 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\Core\Models\Whmcs;
+namespace RWH\ProductsReseller\Server\rwhservers\Core\Models\Whmcs;
 
 use \Illuminate\Database\Eloquent\Model as EloquentModel;
 
@@ -65,6 +65,6 @@ class ClientGroup extends EloquentModel
      */
     public function clients()
     {
-        return $this->hasMany("ModulesGarden\ProductsReseller\Server\rwhservers\Core\Models\Whmcs\Clients", 'groupid');
+        return $this->hasMany("RWH\ProductsReseller\Server\rwhservers\Core\Models\Whmcs\Clients", 'groupid');
     }
 }

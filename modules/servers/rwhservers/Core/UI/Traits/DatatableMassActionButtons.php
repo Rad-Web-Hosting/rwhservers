@@ -1,8 +1,8 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Traits;
+namespace RWH\ProductsReseller\Server\rwhservers\Core\UI\Traits;
 
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\ServiceLocator;
+use RWH\ProductsReseller\Server\rwhservers\Core\ServiceLocator;
 
 trait DatatableMassActionButtons
 {
@@ -20,7 +20,7 @@ trait DatatableMassActionButtons
         if (!isset($this->massActionButtons[$id]))
         {
             $this->massActionButtons[$id] = $button;
-            if ($button instanceof \ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Interfaces\AjaxElementInterface)
+            if ($button instanceof \RWH\ProductsReseller\Server\rwhservers\Core\UI\Interfaces\AjaxElementInterface)
             {
                 $this->mainContainer->addAjaxElement($this->massActionButtons[$id]);
             }

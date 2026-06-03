@@ -1,8 +1,8 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Widget\Buttons\ModalActionButtons;
+namespace RWH\ProductsReseller\Server\rwhservers\Core\UI\Widget\Buttons\ModalActionButtons;
 
-use \ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Builder\BaseContainer;
+use \RWH\ProductsReseller\Server\rwhservers\Core\UI\Builder\BaseContainer;
 
 /**
  * Base Modal Cancel Button

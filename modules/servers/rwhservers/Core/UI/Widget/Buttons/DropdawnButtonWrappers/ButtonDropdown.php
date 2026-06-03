@@ -1,15 +1,15 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Widget\Buttons\DropdawnButtonWrappers;
+namespace RWH\ProductsReseller\Server\rwhservers\Core\UI\Widget\Buttons\DropdawnButtonWrappers;
 
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Interfaces\DropdownItemInterface;
+use RWH\ProductsReseller\Server\rwhservers\Core\UI\Interfaces\DropdownItemInterface;
 
 /**
  * base button controller
  *
  * @author Sławomir Miśkowicz <slawomir@modulesgarden.com>
  */
-class ButtonDropdown extends \ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Widget\Buttons\ButtonBase
+class ButtonDropdown extends \RWH\ProductsReseller\Server\rwhservers\Core\UI\Widget\Buttons\ButtonBase
 {
     protected $id = 'dropdownButton';
     protected $class = ['lu-btn lu-btn--primary'];

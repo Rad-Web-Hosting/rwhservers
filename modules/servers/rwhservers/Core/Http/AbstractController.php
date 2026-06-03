@@ -1,6 +1,6 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\Core\Http;
+namespace RWH\ProductsReseller\Server\rwhservers\Core\Http;
 
 /**
  * Description of AbstractController
@@ -9,9 +9,9 @@ namespace ModulesGarden\ProductsReseller\Server\rwhservers\Core\Http;
  */
 class AbstractController
 {
-    use \ModulesGarden\ProductsReseller\Server\rwhservers\Core\Traits\OutputBuffer;
-    use \ModulesGarden\ProductsReseller\Server\rwhservers\Core\Traits\IsAdmin;
-    use \ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Traits\RequestObjectHandler;
+    use \RWH\ProductsReseller\Server\rwhservers\Core\Traits\OutputBuffer;
+    use \RWH\ProductsReseller\Server\rwhservers\Core\Traits\IsAdmin;
+    use \RWH\ProductsReseller\Server\rwhservers\Core\UI\Traits\RequestObjectHandler;
 
     public function __construct()
     {

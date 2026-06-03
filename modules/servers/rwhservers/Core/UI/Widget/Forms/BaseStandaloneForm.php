@@ -1,15 +1,15 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Widget\Forms;
+namespace RWH\ProductsReseller\Server\rwhservers\Core\UI\Widget\Forms;
 
-use \ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Widget\Buttons\ButtonSubmitForm;
+use \RWH\ProductsReseller\Server\rwhservers\Core\UI\Widget\Buttons\ButtonSubmitForm;
 
 /**
  * BaseForm controler
  *
  * @author Sławomir Miśkowicz <slawomir@modulesgarden.com>
  */
-class BaseStandaloneForm extends BaseForm implements \ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Interfaces\AjaxElementInterface, \ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Interfaces\FormInterface
+class BaseStandaloneForm extends BaseForm implements \RWH\ProductsReseller\Server\rwhservers\Core\UI\Interfaces\AjaxElementInterface, \RWH\ProductsReseller\Server\rwhservers\Core\UI\Interfaces\FormInterface
 {
     protected $id = 'baseStandaloneForm';
     protected $name = 'baseStandaloneForm';

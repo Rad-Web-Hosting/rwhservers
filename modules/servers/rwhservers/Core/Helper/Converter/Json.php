@@ -1,6 +1,6 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\Core\Helper\Converter;
+namespace RWH\ProductsReseller\Server\rwhservers\Core\Helper\Converter;
 
 class Json
 {

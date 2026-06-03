@@ -1,9 +1,9 @@
 <?php
 
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Widget\Sidebar;
+namespace RWH\ProductsReseller\Server\rwhservers\Core\UI\Widget\Sidebar;
 
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Builder\BaseContainer;
+use RWH\ProductsReseller\Server\rwhservers\Core\UI\Builder\BaseContainer;
 
 /**
  * Description of Sidebar

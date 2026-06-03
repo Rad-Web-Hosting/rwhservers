@@ -1,17 +1,17 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Widget\Graphs;
+namespace RWH\ProductsReseller\Server\rwhservers\Core\UI\Widget\Graphs;
 
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Builder\BaseContainer;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Interfaces\AjaxElementInterface;
-use \ModulesGarden\ProductsReseller\Server\rwhservers\Core\HandlerError\Exceptions\Exception;
-use \ModulesGarden\ProductsReseller\Server\rwhservers\Core\HandlerError\ErrorCodes\ErrorCodesLib;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\Models\ModuleSettings\Model;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\ResponseTemplates;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Widget\Graphs\Models\Data;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Widget\Graphs\Models\DataSet;
-use \ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Widget\Forms\Fields\Hidden;
-use function ModulesGarden\ProductsReseller\Server\rwhservers\Core\Helper\sl;
+use RWH\ProductsReseller\Server\rwhservers\Core\UI\Builder\BaseContainer;
+use RWH\ProductsReseller\Server\rwhservers\Core\UI\Interfaces\AjaxElementInterface;
+use \RWH\ProductsReseller\Server\rwhservers\Core\HandlerError\Exceptions\Exception;
+use \RWH\ProductsReseller\Server\rwhservers\Core\HandlerError\ErrorCodes\ErrorCodesLib;
+use RWH\ProductsReseller\Server\rwhservers\Core\Models\ModuleSettings\Model;
+use RWH\ProductsReseller\Server\rwhservers\Core\UI\ResponseTemplates;
+use RWH\ProductsReseller\Server\rwhservers\Core\UI\Widget\Graphs\Models\Data;
+use RWH\ProductsReseller\Server\rwhservers\Core\UI\Widget\Graphs\Models\DataSet;
+use \RWH\ProductsReseller\Server\rwhservers\Core\UI\Widget\Forms\Fields\Hidden;
+use function RWH\ProductsReseller\Server\rwhservers\Core\Helper\sl;
 
 /**
  * Description of EmptyGraph
@@ -20,9 +20,9 @@ use function ModulesGarden\ProductsReseller\Server\rwhservers\Core\Helper\sl;
  */
 class EmptyGraph extends BaseContainer implements AjaxElementInterface
 {
-    use \ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Traits\TableRowCol;
-    use \ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Traits\Icon;
-    use \ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Traits\TitleButtons;
+    use \RWH\ProductsReseller\Server\rwhservers\Core\UI\Traits\TableRowCol;
+    use \RWH\ProductsReseller\Server\rwhservers\Core\UI\Traits\Icon;
+    use \RWH\ProductsReseller\Server\rwhservers\Core\UI\Traits\TitleButtons;
 
     const GRAPH_FILTER_TYPE_INT    = 'int';
     const GRAPH_FILTER_TYPE_STRING = 'string';

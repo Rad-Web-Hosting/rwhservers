@@ -8,11 +8,13 @@ $baseDir = dirname($vendorDir);
 return array(
     'Symfony\\Polyfill\\Apcu\\' => array($vendorDir . '/symfony/polyfill-apcu'),
     'Symfony\\Component\\Cache\\' => array($vendorDir . '/symfony/cache'),
+    'RWH\\ProductsReseller\\Server\\rwhservers\\Packages\\' => array($baseDir . '/Packages'),
+    'RWH\\ProductsReseller\\Server\\rwhservers\\Core\\' => array($baseDir . '/Core'),
+    'RWH\\ProductsReseller\\Server\\rwhservers\\App\\' => array($baseDir . '/App'),
     'Psr\\SimpleCache\\' => array($vendorDir . '/psr/simple-cache/src'),
     'Psr\\Log\\' => array($vendorDir . '/psr/log/Psr/Log'),
     'Psr\\Cache\\' => array($vendorDir . '/psr/cache/src'),
     'Piwik\\Ini\\' => array($vendorDir . '/piwik/ini/src'),
     'Mso\\IdnaConvert\\' => array($vendorDir . '/mso/idna-convert/src'),
-    'ModulesGarden\\ProductsReseller\\Server\\rwhservers\\Packages\\' => array($baseDir . '/Packages'),
     'Adbar\\' => array($vendorDir . '/adbario/php-dot-notation/src'),
 );

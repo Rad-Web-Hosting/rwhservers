@@ -1,6 +1,6 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Helpers;
+namespace RWH\ProductsReseller\Server\rwhservers\Core\UI\Helpers;
 
 /**
  * Breadcrumb
@@ -9,9 +9,9 @@ namespace ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Helpers;
  */
 class Breadcrumb
 {
-    use \ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Traits\Title;
-    use \ModulesGarden\ProductsReseller\Server\rwhservers\Core\Traits\Lang;
-    use \ModulesGarden\ProductsReseller\Server\rwhservers\Core\Traits\IsAdmin;
+    use \RWH\ProductsReseller\Server\rwhservers\Core\UI\Traits\Title;
+    use \RWH\ProductsReseller\Server\rwhservers\Core\Traits\Lang;
+    use \RWH\ProductsReseller\Server\rwhservers\Core\Traits\IsAdmin;
 
     protected $url = null;
     protected $order = 100;

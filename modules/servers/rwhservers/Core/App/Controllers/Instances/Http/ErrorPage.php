@@ -1,10 +1,10 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\Core\App\Controllers\Instances\Http;
+namespace RWH\ProductsReseller\Server\rwhservers\Core\App\Controllers\Instances\Http;
 
-use \ModulesGarden\ProductsReseller\Server\rwhservers\Core\App\Controllers\Interfaces\AdminArea;
-use \ModulesGarden\ProductsReseller\Server\rwhservers\Core\App\Controllers\Interfaces\ClientArea;
-use \ModulesGarden\ProductsReseller\Server\rwhservers\Core\App\Controllers\Instances\HttpController;
+use \RWH\ProductsReseller\Server\rwhservers\Core\App\Controllers\Interfaces\AdminArea;
+use \RWH\ProductsReseller\Server\rwhservers\Core\App\Controllers\Interfaces\ClientArea;
+use \RWH\ProductsReseller\Server\rwhservers\Core\App\Controllers\Instances\HttpController;
 
 class ErrorPage extends HttpController implements AdminArea, ClientArea
 {
@@ -26,7 +26,7 @@ class ErrorPage extends HttpController implements AdminArea, ClientArea
             return $this->resolveResponseAjax();
         }
 
-        return $this->responseResolver->setResponse(\ModulesGarden\ProductsReseller\Server\rwhservers\Core\Helper\view())
+        return $this->responseResolver->setResponse(\RWH\ProductsReseller\Server\rwhservers\Core\Helper\view())
             ->setTemplateName($this->getTemplateName())
             ->setTemplateDir($this->getTemplateDir())
             ->setPageController($this)
@@ -41,9 +41,9 @@ class ErrorPage extends HttpController implements AdminArea, ClientArea
             return null;
         }
 
-        if (!($err instanceof \ModulesGarden\ProductsReseller\Server\rwhservers\Core\HandlerError\Exceptions\Exception))
+        if (!($err instanceof \RWH\ProductsReseller\Server\rwhservers\Core\HandlerError\Exceptions\Exception))
         {
-            $nErr = new \ModulesGarden\ProductsReseller\Server\rwhservers\Core\HandlerError\Exceptions\Exception(null, null, null, $err);
+            $nErr = new \RWH\ProductsReseller\Server\rwhservers\Core\HandlerError\Exceptions\Exception(null, null, null, $err);
 
             $this->setParam('mgErrorDetails', $nErr);
         }
@@ -56,9 +56,9 @@ class ErrorPage extends HttpController implements AdminArea, ClientArea
         $err = $this->getParam('mgErrorDetails');
 
         /**
-         * \ModulesGarden\ProductsReseller\Server\rwhservers\Core\HandlerError\WhmcsLogsHandler
+         * \RWH\ProductsReseller\Server\rwhservers\Core\HandlerError\WhmcsLogsHandler
          */
-        $logger = \ModulesGarden\ProductsReseller\Server\rwhservers\Core\ServiceLocator::call('whmcsLogger');
+        $logger = \RWH\ProductsReseller\Server\rwhservers\Core\ServiceLocator::call('whmcsLogger');
 
         $logger->addModuleLogError($err);
     }
@@ -71,7 +71,7 @@ class ErrorPage extends HttpController implements AdminArea, ClientArea
             return null;
         }
 
-        $ajaxData = (new \ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\ResponseTemplates\DataJsonResponse($err->getDetailsToDisplay()))->setStatusError();
+        $ajaxData = (new \RWH\ProductsReseller\Server\rwhservers\Core\UI\ResponseTemplates\DataJsonResponse($err->getDetailsToDisplay()))->setStatusError();
 
         return $this->responseResolver->setResponse($ajaxData->getFormatedResponse())
             ->setTemplateName($this->getTemplateName())

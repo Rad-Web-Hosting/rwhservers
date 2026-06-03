@@ -1,14 +1,14 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\Core\App\Controllers\Instances\Addon;
+namespace RWH\ProductsReseller\Server\rwhservers\Core\App\Controllers\Instances\Addon;
 
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\App\Controllers\Interfaces\AddonController;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\ServiceLocator;
+use RWH\ProductsReseller\Server\rwhservers\Core\App\Controllers\Interfaces\AddonController;
+use RWH\ProductsReseller\Server\rwhservers\Core\ServiceLocator;
 
 /**
  * Deactivate module action
  */
-class Deactivate extends \ModulesGarden\ProductsReseller\Server\rwhservers\Core\App\Controllers\Instances\AddonController implements AddonController
+class Deactivate extends \RWH\ProductsReseller\Server\rwhservers\Core\App\Controllers\Instances\AddonController implements AddonController
 {
 
     /**
@@ -20,7 +20,7 @@ class Deactivate extends \ModulesGarden\ProductsReseller\Server\rwhservers\Core\
         try
         {
             // before
-            $return = ServiceLocator::call(\ModulesGarden\ProductsReseller\Server\rwhservers\Core\Configuration\Addon\Deactivate\Before::class)->execute($params);
+            $return = ServiceLocator::call(\RWH\ProductsReseller\Server\rwhservers\Core\Configuration\Addon\Deactivate\Before::class)->execute($params);
 
             if (!isset($return['status']))
             {
@@ -28,13 +28,13 @@ class Deactivate extends \ModulesGarden\ProductsReseller\Server\rwhservers\Core\
             }
 
             // after
-            $return = ServiceLocator::call(\ModulesGarden\ProductsReseller\Server\rwhservers\Core\Configuration\Addon\Deactivate\After::class)->execute($return);
+            $return = ServiceLocator::call(\RWH\ProductsReseller\Server\rwhservers\Core\Configuration\Addon\Deactivate\After::class)->execute($return);
 
             return $return;
         }
         catch (\Exception $exc)
         {
-            ServiceLocator::call(\ModulesGarden\ProductsReseller\Server\rwhservers\Core\HandlerError\ErrorManager::class)->addError(self::class, $exc->getMessage(), $return);
+            ServiceLocator::call(\RWH\ProductsReseller\Server\rwhservers\Core\HandlerError\ErrorManager::class)->addError(self::class, $exc->getMessage(), $return);
             return [
                 'status'      => 'error',
                 'description' => $exc->getMessage()

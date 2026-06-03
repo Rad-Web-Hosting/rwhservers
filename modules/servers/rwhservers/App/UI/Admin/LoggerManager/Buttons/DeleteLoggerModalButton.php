@@ -1,10 +1,10 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\App\UI\Admin\LoggerManager\Buttons;
+namespace RWH\ProductsReseller\Server\rwhservers\App\UI\Admin\LoggerManager\Buttons;
 
-use \ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Widget\Buttons\ButtonDataTableModalAction;
-use \ModulesGarden\ProductsReseller\Server\rwhservers\App\UI\Admin\LoggerManager\Modals\DeleteLoggerModal;
-use \ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Interfaces\AdminArea;
+use \RWH\ProductsReseller\Server\rwhservers\Core\UI\Widget\Buttons\ButtonDataTableModalAction;
+use \RWH\ProductsReseller\Server\rwhservers\App\UI\Admin\LoggerManager\Modals\DeleteLoggerModal;
+use \RWH\ProductsReseller\Server\rwhservers\Core\UI\Interfaces\AdminArea;
 
 /**
  * Description of DeleteLabelModalButton

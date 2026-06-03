@@ -1,16 +1,16 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\Helpers;
+namespace RWH\ProductsReseller\Server\rwhservers\Helpers;
 
 
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\ModuleConstants;
+use RWH\ProductsReseller\Server\rwhservers\Core\ModuleConstants;
 
 class ActionsFileGenerator
 {
     /**
      * @var string
      */
-    private $content = "<?php\n" . 'use ModulesGarden\ProductsReseller\Server\rwhservers\Submodules\SubmoduleController;' . "\n\n";
+    private $content = "<?php\n" . 'use RWH\ProductsReseller\Server\rwhservers\Submodules\SubmoduleController;' . "\n\n";
 
     /**
      * @param string $actionName

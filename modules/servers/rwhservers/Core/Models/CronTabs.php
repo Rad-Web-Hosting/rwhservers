@@ -1,6 +1,6 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\Core\Models;
+namespace RWH\ProductsReseller\Server\rwhservers\Core\Models;
 
 /**
  * Description of Crontabs

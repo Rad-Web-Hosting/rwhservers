@@ -1,16 +1,16 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\Core\App\Controllers\Instances\Addon;
+namespace RWH\ProductsReseller\Server\rwhservers\Core\App\Controllers\Instances\Addon;
 
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\App\Controllers\Interfaces\AddonController;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\Configuration\Data;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\DependencyInjection;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\ServiceLocator;
+use RWH\ProductsReseller\Server\rwhservers\Core\App\Controllers\Interfaces\AddonController;
+use RWH\ProductsReseller\Server\rwhservers\Core\Configuration\Data;
+use RWH\ProductsReseller\Server\rwhservers\Core\DependencyInjection;
+use RWH\ProductsReseller\Server\rwhservers\Core\ServiceLocator;
 
 /**
  * Module configuration wrapper
  */
-class Config extends \ModulesGarden\ProductsReseller\Server\rwhservers\Core\App\Controllers\Instances\AddonController implements AddonController
+class Config extends \RWH\ProductsReseller\Server\rwhservers\Core\App\Controllers\Instances\AddonController implements AddonController
 {
     /**
      * @var array
@@ -25,7 +25,7 @@ class Config extends \ModulesGarden\ProductsReseller\Server\rwhservers\Core\App\
     protected $config = [];
 
     /**
-     * @var null|\ModulesGarden\ProductsReseller\Server\rwhservers\Core\Configuration\Data
+     * @var null|\RWH\ProductsReseller\Server\rwhservers\Core\Configuration\Data
      *
      */
     protected $data = null;
@@ -99,7 +99,7 @@ class Config extends \ModulesGarden\ProductsReseller\Server\rwhservers\Core\App\
         {
             //Before loading the config
             $params = [];
-            $return = ServiceLocator::call(\ModulesGarden\ProductsReseller\Server\rwhservers\Core\Configuration\Addon\Config\Before::class)->execute($params);
+            $return = ServiceLocator::call(\RWH\ProductsReseller\Server\rwhservers\Core\Configuration\Addon\Config\Before::class)->execute($params);
 
             foreach ($this->configFields as $field)
             {
@@ -118,7 +118,7 @@ class Config extends \ModulesGarden\ProductsReseller\Server\rwhservers\Core\App\
             }
 
             //After loading the config
-            $return = ServiceLocator::call(\ModulesGarden\ProductsReseller\Server\rwhservers\Core\Configuration\Addon\Config\After::class)->execute($return);
+            $return = ServiceLocator::call(\RWH\ProductsReseller\Server\rwhservers\Core\Configuration\Addon\Config\After::class)->execute($return);
 
             $this->config = $return;
 
@@ -126,7 +126,7 @@ class Config extends \ModulesGarden\ProductsReseller\Server\rwhservers\Core\App\
         }
         catch (\Exception $ex)
         {
-            ServiceLocator::call(\ModulesGarden\ProductsReseller\Server\rwhservers\Core\HandlerError\ErrorManager::class)->addError(self::class, $ex->getMessage(), $return);
+            ServiceLocator::call(\RWH\ProductsReseller\Server\rwhservers\Core\HandlerError\ErrorManager::class)->addError(self::class, $ex->getMessage(), $return);
 
             return $return ?: [];
         }

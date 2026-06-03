@@ -1,13 +1,13 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\Submodules\EasyDCIM;
+namespace RWH\ProductsReseller\Server\rwhservers\Submodules\EasyDCIM;
 
-use ModulesGarden\ProductsReseller\Server\rwhservers\Calls\ServiceGraphsRequest;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\Configuration;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\HostingCustomField;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\ModuleConstants;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Helpers\Dispatcher;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Submodules\DefaultSubmodule;
+use RWH\ProductsReseller\Server\rwhservers\Calls\ServiceGraphsRequest;
+use RWH\ProductsReseller\Server\rwhservers\Core\Configuration;
+use RWH\ProductsReseller\Server\rwhservers\Core\HostingCustomField;
+use RWH\ProductsReseller\Server\rwhservers\Core\ModuleConstants;
+use RWH\ProductsReseller\Server\rwhservers\Helpers\Dispatcher;
+use RWH\ProductsReseller\Server\rwhservers\Submodules\DefaultSubmodule;
 use \Carbon\Carbon;
 
 /**
@@ -48,7 +48,7 @@ class EasyDCIM extends DefaultSubmodule
                 [
                     "id" => $params['customfields'][HostingCustomField::SERVICE_ID],
                 ];
-            $class      = "ModulesGarden\\ProductsReseller\\Server\\rwhservers\\Calls\\" . $requestClass;
+            $class      = "RWH\\ProductsReseller\\Server\\rwhservers\\Calls\\" . $requestClass;
             $call       = new  $class(Configuration::create($params), $postfields);
             $result     = $call->process();
         }

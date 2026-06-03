@@ -1,8 +1,8 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Widget\DataTable\Filters;
+namespace RWH\ProductsReseller\Server\rwhservers\Core\UI\Widget\DataTable\Filters;
 
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Widget\DataTable\Filters;
+use RWH\ProductsReseller\Server\rwhservers\Core\UI\Widget\DataTable\Filters;
 
 /**
  * Description of Select

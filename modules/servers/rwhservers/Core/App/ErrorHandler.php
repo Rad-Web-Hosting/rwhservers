@@ -1,6 +1,6 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\Core\App;
+namespace RWH\ProductsReseller\Server\rwhservers\Core\App;
 
 class ErrorHandler
 {

@@ -1,9 +1,9 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\Core\Http;
+namespace RWH\ProductsReseller\Server\rwhservers\Core\Http;
 
 use Symfony\Component\HttpFoundation\RedirectResponse as SymfonyRedirectResponse;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\Helper\BuildUrl;
+use RWH\ProductsReseller\Server\rwhservers\Core\Helper\BuildUrl;
 
 /**
  * Description of RedirectResponse

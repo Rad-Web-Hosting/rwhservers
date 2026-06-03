@@ -1,9 +1,9 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\Core\Helper;
+namespace RWH\ProductsReseller\Server\rwhservers\Core\Helper;
 
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\FileReader\Reader;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\ServiceLocator;
+use RWH\ProductsReseller\Server\rwhservers\Core\FileReader\Reader;
+use RWH\ProductsReseller\Server\rwhservers\Core\ServiceLocator;
 use Illuminate\Database\Capsule\Manager;
 
 /**

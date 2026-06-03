@@ -1,8 +1,8 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\Core\Configuration\Addon\Deactivate;
+namespace RWH\ProductsReseller\Server\rwhservers\Core\Configuration\Addon\Deactivate;
 
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\Configuration\Addon\AbstractBefore;
+use RWH\ProductsReseller\Server\rwhservers\Core\Configuration\Addon\AbstractBefore;
 
 /**
  * Runs before addon deactivation

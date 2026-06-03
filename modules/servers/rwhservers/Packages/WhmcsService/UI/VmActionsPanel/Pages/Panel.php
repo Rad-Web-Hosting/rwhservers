@@ -1,7 +1,7 @@
 <?php
 
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\Packages\WhmcsService\UI\VmActionsPanel;
+namespace RWH\ProductsReseller\Server\rwhservers\Packages\WhmcsService\UI\VmActionsPanel;
 
 
 class Panel

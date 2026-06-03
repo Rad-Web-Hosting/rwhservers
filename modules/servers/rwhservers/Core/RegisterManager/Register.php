@@ -1,9 +1,9 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\Core\RegisterManager;
+namespace RWH\ProductsReseller\Server\rwhservers\Core\RegisterManager;
 
-use \ModulesGarden\ProductsReseller\Server\rwhservers\Core\HandlerError\Exceptions\Exception;
-use \ModulesGarden\ProductsReseller\Server\rwhservers\Core\HandlerError\ErrorCodes\ErrorCodesLib;
+use \RWH\ProductsReseller\Server\rwhservers\Core\HandlerError\Exceptions\Exception;
+use \RWH\ProductsReseller\Server\rwhservers\Core\HandlerError\ErrorCodes\ErrorCodesLib;
 
 /**
  * Description of Register

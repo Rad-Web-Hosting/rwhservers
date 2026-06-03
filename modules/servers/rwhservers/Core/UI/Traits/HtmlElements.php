@@ -1,8 +1,8 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Traits;
+namespace RWH\ProductsReseller\Server\rwhservers\Core\UI\Traits;
 
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\Helper;
+use RWH\ProductsReseller\Server\rwhservers\Core\Helper;
 
 trait HtmlElements
 {

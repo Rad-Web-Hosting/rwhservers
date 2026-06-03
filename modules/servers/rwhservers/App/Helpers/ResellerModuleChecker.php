@@ -1,10 +1,10 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\App\Helpers;
+namespace RWH\ProductsReseller\Server\rwhservers\App\Helpers;
 
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\Models\ProductSettings\Repository;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\Models\Whmcs\Product;
-use function ModulesGarden\ProductsReseller\Server\rwhservers\Core\Helper\sl;
+use RWH\ProductsReseller\Server\rwhservers\Core\Models\ProductSettings\Repository;
+use RWH\ProductsReseller\Server\rwhservers\Core\Models\Whmcs\Product;
+use function RWH\ProductsReseller\Server\rwhservers\Core\Helper\sl;
 
 class ResellerModuleChecker
 {
@@ -18,7 +18,7 @@ class ResellerModuleChecker
         $moduleName = self::extractResellerModuleFromDir($dir);
         $request = sl('request');
 
-        $hosting = \ModulesGarden\ProductsReseller\Server\rwhservers\Core\Models\Whmcs\Hosting::where('id', $request->get('id'))->first();
+        $hosting = \RWH\ProductsReseller\Server\rwhservers\Core\Models\Whmcs\Hosting::where('id', $request->get('id'))->first();
         if (!$hosting)
         {
             return false;

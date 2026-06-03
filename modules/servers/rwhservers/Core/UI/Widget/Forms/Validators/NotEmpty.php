@@ -1,6 +1,6 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Widget\Forms\Validators;
+namespace RWH\ProductsReseller\Server\rwhservers\Core\UI\Widget\Forms\Validators;
 
 /**
  * NotEmpty form data validator

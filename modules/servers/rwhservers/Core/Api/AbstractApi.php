@@ -1,9 +1,9 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\Core\Api;
+namespace RWH\ProductsReseller\Server\rwhservers\Core\Api;
 
-use \ModulesGarden\ProductsReseller\Server\rwhservers\Core\Api\AbstractApi\Curl\Request;
-use \ModulesGarden\ProductsReseller\Server\rwhservers\Core\DependencyInjection;
+use \RWH\ProductsReseller\Server\rwhservers\Core\Api\AbstractApi\Curl\Request;
+use \RWH\ProductsReseller\Server\rwhservers\Core\DependencyInjection;
 
 /**
  * Description of AbstractApi

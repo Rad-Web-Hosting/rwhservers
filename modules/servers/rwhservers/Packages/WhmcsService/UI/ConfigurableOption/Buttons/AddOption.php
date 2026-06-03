@@ -1,11 +1,11 @@
 <?php
 
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\Packages\WhmcsService\UI\ConfigurableOption\Buttons;
+namespace RWH\ProductsReseller\Server\rwhservers\Packages\WhmcsService\UI\ConfigurableOption\Buttons;
 
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Interfaces\AdminArea;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Widget\Buttons\ButtonDataTableModalAction;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Packages\WhmcsService\UI\ConfigurableOption\Modals\AddOption as AddOptionModal;
+use RWH\ProductsReseller\Server\rwhservers\Core\UI\Interfaces\AdminArea;
+use RWH\ProductsReseller\Server\rwhservers\Core\UI\Widget\Buttons\ButtonDataTableModalAction;
+use RWH\ProductsReseller\Server\rwhservers\Packages\WhmcsService\UI\ConfigurableOption\Modals\AddOption as AddOptionModal;
 
 class AddOption extends ButtonDataTableModalAction implements AdminArea
 {

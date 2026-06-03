@@ -1,11 +1,11 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\Core\Api\AbstractApi;
+namespace RWH\ProductsReseller\Server\rwhservers\Core\Api\AbstractApi;
 
-use \ModulesGarden\ProductsReseller\Server\rwhservers\Core\Api\AbstractApi\Curl\Response;
-use \ModulesGarden\ProductsReseller\Server\rwhservers\Core\DependencyInjection;
-use \ModulesGarden\ProductsReseller\Server\rwhservers\Core\HandlerError\Exceptions\Exception;
-use \ModulesGarden\ProductsReseller\Server\rwhservers\Core\HandlerError\ErrorCodes\ErrorCodesLib;
+use \RWH\ProductsReseller\Server\rwhservers\Core\Api\AbstractApi\Curl\Response;
+use \RWH\ProductsReseller\Server\rwhservers\Core\DependencyInjection;
+use \RWH\ProductsReseller\Server\rwhservers\Core\HandlerError\Exceptions\Exception;
+use \RWH\ProductsReseller\Server\rwhservers\Core\HandlerError\ErrorCodes\ErrorCodesLib;
 
 /**
  * Description of Curl
@@ -72,7 +72,7 @@ abstract class Curl
 
     /**
      * @return Response
-     * @throws \ModulesGarden\ProductsReseller\Server\rwhservers\Core\HandlerError\Exceptions\Exception
+     * @throws \RWH\ProductsReseller\Server\rwhservers\Core\HandlerError\Exceptions\Exception
      */
     protected function send()
     {

@@ -1,8 +1,8 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Traits;
+namespace RWH\ProductsReseller\Server\rwhservers\Core\UI\Traits;
 
-use \ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Interfaces\FormInterface;
+use \RWH\ProductsReseller\Server\rwhservers\Core\UI\Interfaces\FormInterface;
 
 /**
  * Forms Elements related functions
@@ -27,7 +27,7 @@ trait Forms
         $form->setMainContainer($this->mainContainer);
         $this->forms[$form->getId()] = $form;
 
-        if ($form instanceof \ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Interfaces\AjaxElementInterface)
+        if ($form instanceof \RWH\ProductsReseller\Server\rwhservers\Core\UI\Interfaces\AjaxElementInterface)
         {
             $this->mainContainer->addAjaxElement($form);
         }

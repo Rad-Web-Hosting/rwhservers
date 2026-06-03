@@ -1,13 +1,13 @@
 <?php
 
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\Models\ProductSettings\Repository;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\Models\Whmcs\Hosting;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\Models\Whmcs\SslOrders;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Submodules\SSLCENTERWHMCS\Libs\GenerateCSR;
+use RWH\ProductsReseller\Server\rwhservers\Core\Models\ProductSettings\Repository;
+use RWH\ProductsReseller\Server\rwhservers\Core\Models\Whmcs\Hosting;
+use RWH\ProductsReseller\Server\rwhservers\Core\Models\Whmcs\SslOrders;
+use RWH\ProductsReseller\Server\rwhservers\Submodules\SSLCENTERWHMCS\Libs\GenerateCSR;
 use WHMCS\Database\Capsule as DB;
 
 $hookManager->register(function ($vars) {
-    $request = \ModulesGarden\ProductsReseller\Server\rwhservers\Core\Helper\sl('request');
+    $request = \RWH\ProductsReseller\Server\rwhservers\Core\Helper\sl('request');
 
     if ($request->get('action') == 'generateCsr')
     {
@@ -52,7 +52,7 @@ $hookManager->register(function ($vars) {
 
 
     $file = dirname(__DIR__, 4) . DIRECTORY_SEPARATOR . "templates" . DIRECTORY_SEPARATOR . "assets" . DIRECTORY_SEPARATOR . "tpl" . DIRECTORY_SEPARATOR . "SSLCENTERWHMCS" . DIRECTORY_SEPARATOR . "stepTwo.tpl";
-    $data = \ModulesGarden\ProductsReseller\Server\rwhservers\Helpers\DataSingleton::getInstance();
+    $data = \RWH\ProductsReseller\Server\rwhservers\Helpers\DataSingleton::getInstance();
 
     $fetchData['brand']                     = json_encode($data->getBrand());
     $fetchData['disabledValidationMethods'] = json_encode([]);
@@ -62,5 +62,5 @@ $hookManager->register(function ($vars) {
     $fetchData['fillVars']        = json_encode([]);
     $fetchData['sanEmails']       = $fetchData['approvalEmails'];
 //    $fetchData['errorMessage'] = $data->getErrorMessage();
-    return \ModulesGarden\ProductsReseller\Server\rwhservers\Helpers\Smarty::fetch($file, $fetchData);
+    return \RWH\ProductsReseller\Server\rwhservers\Helpers\Smarty::fetch($file, $fetchData);
 }, 100);

@@ -1,10 +1,10 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\App\UI\Admin\LoggerManager\Buttons;
+namespace RWH\ProductsReseller\Server\rwhservers\App\UI\Admin\LoggerManager\Buttons;
 
-use \ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Widget\Buttons\ButtonModal;
-use \ModulesGarden\ProductsReseller\Server\rwhservers\App\UI\Admin\LoggerManager\Modals\DeleteAllLoggersModal;
-use \ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Interfaces\AdminArea;
+use \RWH\ProductsReseller\Server\rwhservers\Core\UI\Widget\Buttons\ButtonModal;
+use \RWH\ProductsReseller\Server\rwhservers\App\UI\Admin\LoggerManager\Modals\DeleteAllLoggersModal;
+use \RWH\ProductsReseller\Server\rwhservers\Core\UI\Interfaces\AdminArea;
 
 /**
  * Description of AssignTldButton

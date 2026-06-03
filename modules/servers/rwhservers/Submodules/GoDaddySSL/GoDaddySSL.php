@@ -1,13 +1,13 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\Submodules\GoDaddySSL;
+namespace RWH\ProductsReseller\Server\rwhservers\Submodules\GoDaddySSL;
 
-use ModulesGarden\ProductsReseller\Server\rwhservers\Calls\GetInfo;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\Configuration;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\HostingCustomField;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\Models\Whmcs\SslOrders;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Helpers\Dispatcher;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Submodules\DefaultSSLSubmodule;
+use RWH\ProductsReseller\Server\rwhservers\Calls\GetInfo;
+use RWH\ProductsReseller\Server\rwhservers\Core\Configuration;
+use RWH\ProductsReseller\Server\rwhservers\Core\HostingCustomField;
+use RWH\ProductsReseller\Server\rwhservers\Core\Models\Whmcs\SslOrders;
+use RWH\ProductsReseller\Server\rwhservers\Helpers\Dispatcher;
+use RWH\ProductsReseller\Server\rwhservers\Submodules\DefaultSSLSubmodule;
 use WHMCS\Product\Product;
 
 class GoDaddySSL extends DefaultSSLSubmodule

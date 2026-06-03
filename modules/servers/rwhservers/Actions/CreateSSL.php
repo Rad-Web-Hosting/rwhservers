@@ -1,10 +1,10 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\Actions;
+namespace RWH\ProductsReseller\Server\rwhservers\Actions;
 
 use Exception;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\Models\Whmcs\SslOrders;
-use function ModulesGarden\ProductsReseller\Server\rwhservers\Core\Helper\sl;
+use RWH\ProductsReseller\Server\rwhservers\Core\Models\Whmcs\SslOrders;
+use function RWH\ProductsReseller\Server\rwhservers\Core\Helper\sl;
 
 class CreateSSL
 {

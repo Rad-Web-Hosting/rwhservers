@@ -1,6 +1,6 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\Core\Traits;
+namespace RWH\ProductsReseller\Server\rwhservers\Core\Traits;
 
 trait IsAdmin
 {
@@ -17,7 +17,7 @@ trait IsAdmin
     {
         if ($this->isAdminStatus === null)
         {
-            $this->isAdminStatus = \ModulesGarden\ProductsReseller\Server\rwhservers\Core\Helper\isAdmin();
+            $this->isAdminStatus = \RWH\ProductsReseller\Server\rwhservers\Core\Helper\isAdmin();
         }
 
         return $this->isAdminStatus;

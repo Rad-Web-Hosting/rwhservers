@@ -1,8 +1,8 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Widget\DataTable;
+namespace RWH\ProductsReseller\Server\rwhservers\Core\UI\Widget\DataTable;
 
-use \ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Widget\DataTable\DataProviders\DataProvider;
+use \RWH\ProductsReseller\Server\rwhservers\Core\UI\Widget\DataTable\DataProviders\DataProvider;
 
 /**
  * Description of Configuration
@@ -79,7 +79,7 @@ class Column
         return $this;
     }
 
-    public function setFilter(\ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Widget\DataTable\Filters $filter)
+    public function setFilter(\RWH\ProductsReseller\Server\rwhservers\Core\UI\Widget\DataTable\Filters $filter)
     {
         $this->filter = $filter;
 

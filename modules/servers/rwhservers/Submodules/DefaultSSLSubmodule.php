@@ -1,21 +1,21 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\Submodules;
+namespace RWH\ProductsReseller\Server\rwhservers\Submodules;
 
-use ModulesGarden\ProductsReseller\Server\rwhservers\App\Http\Actions\Synchronize;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Calls\ServiceDetailsRequest;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\Cache\Services\DatabaseCache;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\Configuration;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\Facades\Cache;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\HostingCustomField;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\Models\Whmcs\SslOrders;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Helpers\DataSingleton;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Helpers\Dispatcher;
+use RWH\ProductsReseller\Server\rwhservers\App\Http\Actions\Synchronize;
+use RWH\ProductsReseller\Server\rwhservers\Calls\ServiceDetailsRequest;
+use RWH\ProductsReseller\Server\rwhservers\Core\Cache\Services\DatabaseCache;
+use RWH\ProductsReseller\Server\rwhservers\Core\Configuration;
+use RWH\ProductsReseller\Server\rwhservers\Core\Facades\Cache;
+use RWH\ProductsReseller\Server\rwhservers\Core\HostingCustomField;
+use RWH\ProductsReseller\Server\rwhservers\Core\Models\Whmcs\SslOrders;
+use RWH\ProductsReseller\Server\rwhservers\Helpers\DataSingleton;
+use RWH\ProductsReseller\Server\rwhservers\Helpers\Dispatcher;
 use WHMCS\Product\Product;
 
 class DefaultSSLSubmodule implements SSLSubmodule
 {
-    use \ModulesGarden\ProductsReseller\Server\rwhservers\Core\Traits\Lang;
+    use \RWH\ProductsReseller\Server\rwhservers\Core\Traits\Lang;
 
     public function __construct()
     {
@@ -34,7 +34,7 @@ class DefaultSSLSubmodule implements SSLSubmodule
         $postfields       = $params;
         $postfields['id'] = $params['customfields'][HostingCustomField::SERVICE_ID];
 
-        $call = new  \ModulesGarden\ProductsReseller\Server\rwhservers\Calls\StepOne(Configuration::create($params), $postfields);
+        $call = new  \RWH\ProductsReseller\Server\rwhservers\Calls\StepOne(Configuration::create($params), $postfields);
         try
         {
             $result = $call->process();
@@ -57,7 +57,7 @@ class DefaultSSLSubmodule implements SSLSubmodule
         $postfields       = $params;
         $postfields['id'] = $params['customfields'][HostingCustomField::SERVICE_ID];
 
-        $call = new  \ModulesGarden\ProductsReseller\Server\rwhservers\Calls\StepTwo(Configuration::create($params), $postfields);
+        $call = new  \RWH\ProductsReseller\Server\rwhservers\Calls\StepTwo(Configuration::create($params), $postfields);
 
         try
         {
@@ -81,7 +81,7 @@ class DefaultSSLSubmodule implements SSLSubmodule
         $postfields       = $params;
         $postfields['id'] = $params['customfields'][HostingCustomField::SERVICE_ID];
 
-        $call = new  \ModulesGarden\ProductsReseller\Server\rwhservers\Calls\StepThree(Configuration::create($params), $postfields);
+        $call = new  \RWH\ProductsReseller\Server\rwhservers\Calls\StepThree(Configuration::create($params), $postfields);
         try
         {
             $result = $call->process();

@@ -1,18 +1,18 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\App\UI\Admin\LoggerManager\Pages;
+namespace RWH\ProductsReseller\Server\rwhservers\App\UI\Admin\LoggerManager\Pages;
 
-use \ModulesGarden\ProductsReseller\Server\rwhservers\Core\Helper;
-use \ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Interfaces\AdminArea;
-use \ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Widget\DataTable\DataTable;
-use \ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Widget\DataTable\Column;
-use \ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Widget\DataTable\DataProviders\DataProvider;
-use \ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Widget\DataTable\DataProviders\Providers\ArrayDataProvider;
-use \ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Widget\Others;
-use \ModulesGarden\ProductsReseller\Server\rwhservers\Core\Logger\Entity;
+use \RWH\ProductsReseller\Server\rwhservers\Core\Helper;
+use \RWH\ProductsReseller\Server\rwhservers\Core\UI\Interfaces\AdminArea;
+use \RWH\ProductsReseller\Server\rwhservers\Core\UI\Widget\DataTable\DataTable;
+use \RWH\ProductsReseller\Server\rwhservers\Core\UI\Widget\DataTable\Column;
+use \RWH\ProductsReseller\Server\rwhservers\Core\UI\Widget\DataTable\DataProviders\DataProvider;
+use \RWH\ProductsReseller\Server\rwhservers\Core\UI\Widget\DataTable\DataProviders\Providers\ArrayDataProvider;
+use \RWH\ProductsReseller\Server\rwhservers\Core\UI\Widget\Others;
+use \RWH\ProductsReseller\Server\rwhservers\Core\Logger\Entity;
 
-use \ModulesGarden\ProductsReseller\Server\rwhservers\App\UI\Admin\LoggerManager\Buttons\DeleteLoggerModalButton;
-use \ModulesGarden\ProductsReseller\Server\rwhservers\App\UI\Admin\LoggerManager\Buttons\MassDeleteLoggerButton;
+use \RWH\ProductsReseller\Server\rwhservers\App\UI\Admin\LoggerManager\Buttons\DeleteLoggerModalButton;
+use \RWH\ProductsReseller\Server\rwhservers\App\UI\Admin\LoggerManager\Buttons\MassDeleteLoggerButton;
 
 /**
  * Description of Filters

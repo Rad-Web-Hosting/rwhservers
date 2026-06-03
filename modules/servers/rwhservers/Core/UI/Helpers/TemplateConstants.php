@@ -1,6 +1,6 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Helpers;
+namespace RWH\ProductsReseller\Server\rwhservers\Core\UI\Helpers;
 
 /**
  * Constants vars for template paths

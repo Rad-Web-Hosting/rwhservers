@@ -1,6 +1,6 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\Core\Http\View;
+namespace RWH\ProductsReseller\Server\rwhservers\Core\Http\View;
 
 /**
  * Description of Breadcrumb

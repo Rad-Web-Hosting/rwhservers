@@ -1,9 +1,9 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Traits;
+namespace RWH\ProductsReseller\Server\rwhservers\Core\UI\Traits;
 
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Widget\Forms\Fields\BaseField;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Helpers\ContainerElementsConstants;
+use RWH\ProductsReseller\Server\rwhservers\Core\UI\Widget\Forms\Fields\BaseField;
+use RWH\ProductsReseller\Server\rwhservers\Core\UI\Helpers\ContainerElementsConstants;
 
 /**
  * Fields Elements related functions

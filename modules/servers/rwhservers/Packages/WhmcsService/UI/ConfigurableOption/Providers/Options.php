@@ -1,10 +1,10 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\Packages\WhmcsService\UI\ConfigurableOption\Providers;
+namespace RWH\ProductsReseller\Server\rwhservers\Packages\WhmcsService\UI\ConfigurableOption\Providers;
 
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\ResponseTemplates\HtmlDataJsonResponse;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Widget\Forms\DataProviders\BaseDataProvider;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Packages\WhmcsService\Product;
+use RWH\ProductsReseller\Server\rwhservers\Core\UI\ResponseTemplates\HtmlDataJsonResponse;
+use RWH\ProductsReseller\Server\rwhservers\Core\UI\Widget\Forms\DataProviders\BaseDataProvider;
+use RWH\ProductsReseller\Server\rwhservers\Packages\WhmcsService\Product;
 
 class Options extends BaseDataProvider
 {

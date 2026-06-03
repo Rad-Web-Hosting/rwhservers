@@ -1,8 +1,8 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Widget\Forms\Fields\AutoSaveFields;
+namespace RWH\ProductsReseller\Server\rwhservers\Core\UI\Widget\Forms\Fields\AutoSaveFields;
 
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Widget\Forms\Fields\Select;
+use RWH\ProductsReseller\Server\rwhservers\Core\UI\Widget\Forms\Fields\Select;
 
 /**
  * Select2vue field controler

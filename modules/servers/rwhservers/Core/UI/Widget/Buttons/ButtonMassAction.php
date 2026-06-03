@@ -1,8 +1,8 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Widget\Buttons;
+namespace RWH\ProductsReseller\Server\rwhservers\Core\UI\Widget\Buttons;
 
-use \ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Widget\Modals\ExampleModal;
+use \RWH\ProductsReseller\Server\rwhservers\Core\UI\Widget\Modals\ExampleModal;
 
 /**
  * base button controller

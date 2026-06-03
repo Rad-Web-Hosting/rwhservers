@@ -1,6 +1,6 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\Core\Hook;
+namespace RWH\ProductsReseller\Server\rwhservers\Core\Hook;
 
 /**
  * a base class for every hook integration controller

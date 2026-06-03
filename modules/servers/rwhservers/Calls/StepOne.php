@@ -1,10 +1,10 @@
 <?php
 
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\Calls;
+namespace RWH\ProductsReseller\Server\rwhservers\Calls;
 
 
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\Call;
+use RWH\ProductsReseller\Server\rwhservers\Core\Call;
 
 class StepOne extends Call
 {

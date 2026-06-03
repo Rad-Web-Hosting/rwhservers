@@ -1,11 +1,11 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\App\Http\Actions;
+namespace RWH\ProductsReseller\Server\rwhservers\App\Http\Actions;
 
-use ModulesGarden\ProductsReseller\Server\rwhservers\App\UI\Admin\ProductConfig\Pages\ConfigForm;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Calls\TestConnectionRequest;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\App\Controllers\Instances\AddonController;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\Configuration;
+use RWH\ProductsReseller\Server\rwhservers\App\UI\Admin\ProductConfig\Pages\ConfigForm;
+use RWH\ProductsReseller\Server\rwhservers\Calls\TestConnectionRequest;
+use RWH\ProductsReseller\Server\rwhservers\Core\App\Controllers\Instances\AddonController;
+use RWH\ProductsReseller\Server\rwhservers\Core\Configuration;
 use WHMCS\Product\Product;
 
 class ConfigOptions extends AddonController
@@ -17,7 +17,7 @@ class ConfigOptions extends AddonController
         try
         {
             $productId = $this->getRequestValue('id');
-            $product   = \ModulesGarden\ProductsReseller\Server\rwhservers\Core\Models\Whmcs\Product::findOrFail($productId);
+            $product   = \RWH\ProductsReseller\Server\rwhservers\Core\Models\Whmcs\Product::findOrFail($productId);
 
             if (!$this->productsInfoList)
             {
@@ -26,7 +26,7 @@ class ConfigOptions extends AddonController
             }
             if (($this->getRequestValue('action') === 'module-settings' || ($this->getRequestValue('loadData') && $this->getRequestValue('ajax') == '1')))
             {
-                return [\ModulesGarden\ProductsReseller\Server\rwhservers\App\Http\Admin\ProductConfig::class, 'index'];
+                return [\RWH\ProductsReseller\Server\rwhservers\App\Http\Admin\ProductConfig::class, 'index'];
             }
             else
             {

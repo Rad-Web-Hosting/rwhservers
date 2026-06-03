@@ -1,10 +1,10 @@
 <?php
 
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\App\UI\Admin\CustomFields\Buttons;
+namespace RWH\ProductsReseller\Server\rwhservers\App\UI\Admin\CustomFields\Buttons;
 
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Interfaces\AdminArea;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Widget\Buttons\ButtonDataTableModalAction;
+use RWH\ProductsReseller\Server\rwhservers\Core\UI\Interfaces\AdminArea;
+use RWH\ProductsReseller\Server\rwhservers\Core\UI\Widget\Buttons\ButtonDataTableModalAction;
 
 class AddCustomField extends ButtonDataTableModalAction implements AdminArea
 {

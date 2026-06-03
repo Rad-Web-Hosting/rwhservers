@@ -1,12 +1,12 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\Core\Api;
+namespace RWH\ProductsReseller\Server\rwhservers\Core\Api;
 
-use ModulesGarden\ProductsReseller\Server\rwhservers\App\Libs\Exceptions\WhmcsApiException;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\ModuleConstants;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\Traits\IsDebugOn;
+use RWH\ProductsReseller\Server\rwhservers\App\Libs\Exceptions\WhmcsApiException;
+use RWH\ProductsReseller\Server\rwhservers\Core\ModuleConstants;
+use RWH\ProductsReseller\Server\rwhservers\Core\Traits\IsDebugOn;
 
-use ModulesGarden\ProductsReseller\Server\rwhservers\App\Libs\Exceptions\ApiException;
+use RWH\ProductsReseller\Server\rwhservers\App\Libs\Exceptions\ApiException;
 
 
 /**
@@ -111,7 +111,7 @@ class Http
      */
     protected function getController($classname)
     {
-        $classname = "\\ModulesGarden\\ProductsReseller\\Server\\rwhservers\\App\\Http\\Api\\{$classname}";
+        $classname = "\\RWH\\ProductsReseller\\Server\\rwhservers\\App\\Http\\Api\\{$classname}";
         return new $classname;
     }
 

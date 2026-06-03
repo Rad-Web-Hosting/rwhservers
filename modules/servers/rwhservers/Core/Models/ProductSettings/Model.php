@@ -1,8 +1,8 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\Core\Models\ProductSettings;
+namespace RWH\ProductsReseller\Server\rwhservers\Core\Models\ProductSettings;
 
-use \ModulesGarden\ProductsReseller\Server\rwhservers\Core\Models\ExtendedEloquentModel;
+use \RWH\ProductsReseller\Server\rwhservers\Core\Models\ExtendedEloquentModel;
 
 /**
  * Description of ModuleSettings

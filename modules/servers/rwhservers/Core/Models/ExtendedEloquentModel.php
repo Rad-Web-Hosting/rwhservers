@@ -1,9 +1,9 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\Core\Models;
+namespace RWH\ProductsReseller\Server\rwhservers\Core\Models;
 
 use \Illuminate\Database\Eloquent\Model as EloquentModel;
-use \ModulesGarden\ProductsReseller\Server\rwhservers\Core\ModuleConstants;
+use \RWH\ProductsReseller\Server\rwhservers\Core\ModuleConstants;
 
 /**
  * Wrapper for EloquentModel

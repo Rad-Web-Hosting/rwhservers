@@ -1,11 +1,11 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\App\UI\Admin\ProductConfig\Fields;
+namespace RWH\ProductsReseller\Server\rwhservers\App\UI\Admin\ProductConfig\Fields;
 
-use ModulesGarden\ProductsReseller\Server\rwhservers\App\Libs\AwsIntegration\ClientWrapper;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\Models\ProductSettings\Repository;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Interfaces\AdminArea;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Widget\Forms\AjaxFields\Select;
+use RWH\ProductsReseller\Server\rwhservers\App\Libs\AwsIntegration\ClientWrapper;
+use RWH\ProductsReseller\Server\rwhservers\Core\Models\ProductSettings\Repository;
+use RWH\ProductsReseller\Server\rwhservers\Core\UI\Interfaces\AdminArea;
+use RWH\ProductsReseller\Server\rwhservers\Core\UI\Widget\Forms\AjaxFields\Select;
 
 class Blueprint extends Select implements AdminArea
 {

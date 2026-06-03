@@ -1,9 +1,9 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\Core\App\Requirements\Instances;
+namespace RWH\ProductsReseller\Server\rwhservers\Core\App\Requirements\Instances;
 
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\App\Requirements\RequirementsList;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\App\Requirements\RequirementInterface;
+use RWH\ProductsReseller\Server\rwhservers\Core\App\Requirements\RequirementsList;
+use RWH\ProductsReseller\Server\rwhservers\Core\App\Requirements\RequirementInterface;
 
 /**
  * Description of Files
@@ -25,6 +25,6 @@ abstract class Files extends RequirementsList implements RequirementInterface
 
     final public function getHandler()
     {
-        return \ModulesGarden\ProductsReseller\Server\rwhservers\Core\App\Requirements\Handlers\Files::class;
+        return \RWH\ProductsReseller\Server\rwhservers\Core\App\Requirements\Handlers\Files::class;
     }
 }

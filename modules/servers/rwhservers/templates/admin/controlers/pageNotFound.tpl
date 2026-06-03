@@ -31,7 +31,7 @@
                 </a>
                 <a class="lu-navbar__brand lu-brand lu-is-right" href="https://www.modulesgarden.com" target="_blank">
                     <div class="lu-brand__logo">
-                        <img src="{$assetsURL}/img/logo.png" alt="ModulesGarden" width="150">
+                        <img src="{$assetsURL}/img/logo.png" alt="RWH" width="150">
                     </div>
                 </a>
             </div>

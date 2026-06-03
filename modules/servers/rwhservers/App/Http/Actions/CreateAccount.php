@@ -1,13 +1,13 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\App\Http\Actions;
+namespace RWH\ProductsReseller\Server\rwhservers\App\Http\Actions;
 
-use ModulesGarden\ProductsReseller\Server\rwhservers\Actions\CreateSSL;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\HostingCustomField;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Calls;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\Configuration;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\Models\ProductSettings\Repository;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Helpers\SSLSubmoduleChecker;
+use RWH\ProductsReseller\Server\rwhservers\Actions\CreateSSL;
+use RWH\ProductsReseller\Server\rwhservers\Core\HostingCustomField;
+use RWH\ProductsReseller\Server\rwhservers\Calls;
+use RWH\ProductsReseller\Server\rwhservers\Core\Configuration;
+use RWH\ProductsReseller\Server\rwhservers\Core\Models\ProductSettings\Repository;
+use RWH\ProductsReseller\Server\rwhservers\Helpers\SSLSubmoduleChecker;
 use WHMCS\Product\Product;
 
 class CreateAccount implements AbstractAction

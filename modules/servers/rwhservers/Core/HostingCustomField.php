@@ -1,7 +1,7 @@
 <?php
 
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\Core;
+namespace RWH\ProductsReseller\Server\rwhservers\Core;
 
 use Illuminate\Database\Capsule\Manager as DB;
 

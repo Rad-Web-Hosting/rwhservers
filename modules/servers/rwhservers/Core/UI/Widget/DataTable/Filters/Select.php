@@ -1,11 +1,11 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Widget\DataTable\Filters;
+namespace RWH\ProductsReseller\Server\rwhservers\Core\UI\Widget\DataTable\Filters;
 
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Widget\DataTable\Filters\Helpers\Filter;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Widget\DataTable\Filters\Helpers\FilterInterface;
+use RWH\ProductsReseller\Server\rwhservers\Core\UI\Widget\DataTable\Filters\Helpers\Filter;
+use RWH\ProductsReseller\Server\rwhservers\Core\UI\Widget\DataTable\Filters\Helpers\FilterInterface;
 
-class Select extends \ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Widget\Forms\Fields\Select implements FilterInterface
+class Select extends \RWH\ProductsReseller\Server\rwhservers\Core\UI\Widget\Forms\Fields\Select implements FilterInterface
 {
     protected $id = 'selectFilter';
     protected $name = 'selectFilter';

@@ -1,8 +1,8 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Widget\TabsWidget;
+namespace RWH\ProductsReseller\Server\rwhservers\Core\UI\Widget\TabsWidget;
 
-use \ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Builder\BaseContainer;
+use \RWH\ProductsReseller\Server\rwhservers\Core\UI\Builder\BaseContainer;
 
 class TabsWidget extends BaseContainer
 {

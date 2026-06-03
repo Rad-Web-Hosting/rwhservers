@@ -1,9 +1,9 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\Core\DependencyInjection;
+namespace RWH\ProductsReseller\Server\rwhservers\Core\DependencyInjection;
 
 use Illuminate\Contracts\Container\Container as ContainerContract;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\Helper\WhmcsVersionComparator;
+use RWH\ProductsReseller\Server\rwhservers\Core\Helper\WhmcsVersionComparator;
 
 class Container extends \Illuminate\Container\Container
 {
@@ -88,7 +88,7 @@ class Container extends \Illuminate\Container\Container
     {
         /* If $abstract contains namespace without slash at the begging, we need to add it */
         $explodedAbstract = explode('\\', $abstract);
-        if ($explodedAbstract[0] == 'ModulesGarden' && count($explodedAbstract) > 1)
+        if ($explodedAbstract[0] == 'RWH' && count($explodedAbstract) > 1)
         {
             $abstract = '\\' . $abstract;
         }

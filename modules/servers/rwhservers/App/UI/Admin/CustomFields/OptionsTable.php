@@ -1,17 +1,17 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\App\UI\Admin\CustomFields;
+namespace RWH\ProductsReseller\Server\rwhservers\App\UI\Admin\CustomFields;
 
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\App\Packages\PackageManager;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\Traits\Lang;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Widget\DataTable\DataTable;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Widget\DataTable\Column;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Widget\DataTable\DataProviders\Providers\ArrayDataProvider;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Packages\WhmcsService\Config\Enum;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Packages\WhmcsService\Config\PackageConfiguration;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Packages\WhmcsService\Product;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Packages\WhmcsService\UI\ConfigurableOption\Buttons\AddOption;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Packages\WhmcsService\UI\ConfigurableOption\Buttons\OptionDetails;
+use RWH\ProductsReseller\Server\rwhservers\Core\App\Packages\PackageManager;
+use RWH\ProductsReseller\Server\rwhservers\Core\Traits\Lang;
+use RWH\ProductsReseller\Server\rwhservers\Core\UI\Widget\DataTable\DataTable;
+use RWH\ProductsReseller\Server\rwhservers\Core\UI\Widget\DataTable\Column;
+use RWH\ProductsReseller\Server\rwhservers\Core\UI\Widget\DataTable\DataProviders\Providers\ArrayDataProvider;
+use RWH\ProductsReseller\Server\rwhservers\Packages\WhmcsService\Config\Enum;
+use RWH\ProductsReseller\Server\rwhservers\Packages\WhmcsService\Config\PackageConfiguration;
+use RWH\ProductsReseller\Server\rwhservers\Packages\WhmcsService\Product;
+use RWH\ProductsReseller\Server\rwhservers\Packages\WhmcsService\UI\ConfigurableOption\Buttons\AddOption;
+use RWH\ProductsReseller\Server\rwhservers\Packages\WhmcsService\UI\ConfigurableOption\Buttons\OptionDetails;
 
 class OptionsTable extends DataTable
 {

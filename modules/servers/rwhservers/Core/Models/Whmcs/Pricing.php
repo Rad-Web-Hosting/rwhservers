@@ -1,6 +1,6 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\Core\Models\Whmcs;
+namespace RWH\ProductsReseller\Server\rwhservers\Core\Models\Whmcs;
 
 use \Illuminate\Database\Eloquent\Model as EloquentModel;
 
@@ -63,6 +63,6 @@ class Pricing extends EloquentModel
 
     public function currencyModel()
     {
-        return $this->belongsTo("ModulesGarden\ProductsReseller\Server\rwhservers\Core\Models\Whmcs\Currency", "currency");
+        return $this->belongsTo("RWH\ProductsReseller\Server\rwhservers\Core\Models\Whmcs\Currency", "currency");
     }
 }

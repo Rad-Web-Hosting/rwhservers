@@ -1,9 +1,9 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Traits;
+namespace RWH\ProductsReseller\Server\rwhservers\Core\UI\Traits;
 
-use \ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Interfaces\FormDataProviderInterface;
-use \ModulesGarden\ProductsReseller\Server\rwhservers\Core\Helper;
+use \RWH\ProductsReseller\Server\rwhservers\Core\UI\Interfaces\FormDataProviderInterface;
+use \RWH\ProductsReseller\Server\rwhservers\Core\Helper;
 
 /**
  * Form DataProvider related functions
@@ -15,7 +15,7 @@ trait FormDataProvider
 
     /**
      * Providing save and load data functionalities for Forms
-     * @var \ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Interfaces\FormDataProviderInterface
+     * @var \RWH\ProductsReseller\Server\rwhservers\Core\UI\Interfaces\FormDataProviderInterface
      */
     protected $dataProvider = null;
     protected $providerClass = '';

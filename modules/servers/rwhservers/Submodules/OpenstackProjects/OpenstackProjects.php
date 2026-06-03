@@ -1,15 +1,15 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\Submodules\OpenstackProjects;
+namespace RWH\ProductsReseller\Server\rwhservers\Submodules\OpenstackProjects;
 
 
-use ModulesGarden\ProductsReseller\Server\rwhservers\Calls\GetInfo;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\Configuration;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\HostingCustomField;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\Lang\Lang;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\ModuleConstants;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Helpers\Dispatcher;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Submodules\DefaultSubmodule;
+use RWH\ProductsReseller\Server\rwhservers\Calls\GetInfo;
+use RWH\ProductsReseller\Server\rwhservers\Core\Configuration;
+use RWH\ProductsReseller\Server\rwhservers\Core\HostingCustomField;
+use RWH\ProductsReseller\Server\rwhservers\Core\Lang\Lang;
+use RWH\ProductsReseller\Server\rwhservers\Core\ModuleConstants;
+use RWH\ProductsReseller\Server\rwhservers\Helpers\Dispatcher;
+use RWH\ProductsReseller\Server\rwhservers\Submodules\DefaultSubmodule;
 
 class OpenstackProjects extends DefaultSubmodule
 {

@@ -1,8 +1,8 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Widget\Buttons;
+namespace RWH\ProductsReseller\Server\rwhservers\Core\UI\Widget\Buttons;
 
-use \ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Builder\BaseContainer;
+use \RWH\ProductsReseller\Server\rwhservers\Core\UI\Builder\BaseContainer;
 
 /**
  * base button for submiting standalone forms
@@ -11,7 +11,7 @@ use \ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Builder\BaseContai
  */
 class ButtonSubmitForm extends BaseContainer
 {
-    use \ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Traits\SubmitButton;
+    use \RWH\ProductsReseller\Server\rwhservers\Core\UI\Traits\SubmitButton;
 
     protected $id = 'baseSubmitButton';
     protected $class = ['lu-btn lu-btn--success mg-submit-form'];

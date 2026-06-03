@@ -1,6 +1,6 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\Core\Configuration\Data;
+namespace RWH\ProductsReseller\Server\rwhservers\Core\Configuration\Data;
 
 /**
  * Description of Version

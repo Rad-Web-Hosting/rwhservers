@@ -1,9 +1,9 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\Packages\WhmcsService\Config;
+namespace RWH\ProductsReseller\Server\rwhservers\Packages\WhmcsService\Config;
 
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\App\Packages\BasePackageConfiguration;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\App\Packages\PackageConfigurationConst;
+use RWH\ProductsReseller\Server\rwhservers\Core\App\Packages\BasePackageConfiguration;
+use RWH\ProductsReseller\Server\rwhservers\Core\App\Packages\PackageConfigurationConst;
 
 class PackageConfiguration extends BasePackageConfiguration
 {

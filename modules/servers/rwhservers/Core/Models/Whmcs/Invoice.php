@@ -1,6 +1,6 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\Core\Models\Whmcs;
+namespace RWH\ProductsReseller\Server\rwhservers\Core\Models\Whmcs;
 
 use \Illuminate\Database\Eloquent\Model as EloquentModel;
 
@@ -59,22 +59,22 @@ class Invoice extends EloquentModel
      */
     public function items()
     {
-        return $this->hasMany("ModulesGarden\ProductsReseller\Server\rwhservers\Core\Models\Whmcs\InvoiceItem", "invoiceid");
+        return $this->hasMany("RWH\ProductsReseller\Server\rwhservers\Core\Models\Whmcs\InvoiceItem", "invoiceid");
     }
 
     public function transactions()
     {
-        return $this->hasMany("ModulesGarden\ProductsReseller\Server\rwhservers\Core\Models\Whmcs\Transaction", "invoiceid");
+        return $this->hasMany("RWH\ProductsReseller\Server\rwhservers\Core\Models\Whmcs\Transaction", "invoiceid");
     }
 
     public function client()
     {
-        return $this->belongsTo("ModulesGarden\ProductsReseller\Server\rwhservers\Core\Models\Whmcs\Client", "userid");
+        return $this->belongsTo("RWH\ProductsReseller\Server\rwhservers\Core\Models\Whmcs\Client", "userid");
     }
 
     public function order()
     {
-        return $this->belongsTo("ModulesGarden\ProductsReseller\Server\rwhservers\Core\Models\Whmcs\Order", "id", "invoiceid");
+        return $this->belongsTo("RWH\ProductsReseller\Server\rwhservers\Core\Models\Whmcs\Order", "id", "invoiceid");
     }
 
     public function getAmountpaidAttribute()

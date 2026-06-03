@@ -1,12 +1,12 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\App\UI\Admin\ProductConfig\Fields;
+namespace RWH\ProductsReseller\Server\rwhservers\App\UI\Admin\ProductConfig\Fields;
 
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\Models\ProductSettings\Repository;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\Models\Whmcs\EmailTemplate;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\Traits\Lang;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Interfaces\AdminArea;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Widget\Forms\AjaxFields\Select;
+use RWH\ProductsReseller\Server\rwhservers\Core\Models\ProductSettings\Repository;
+use RWH\ProductsReseller\Server\rwhservers\Core\Models\Whmcs\EmailTemplate;
+use RWH\ProductsReseller\Server\rwhservers\Core\Traits\Lang;
+use RWH\ProductsReseller\Server\rwhservers\Core\UI\Interfaces\AdminArea;
+use RWH\ProductsReseller\Server\rwhservers\Core\UI\Widget\Forms\AjaxFields\Select;
 
 class EmailTemplates extends Select implements AdminArea
 {

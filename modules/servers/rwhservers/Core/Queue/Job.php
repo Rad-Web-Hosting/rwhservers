@@ -1,13 +1,13 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\Core\Queue;
+namespace RWH\ProductsReseller\Server\rwhservers\Core\Queue;
 
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\Queue\Job\ChildrenTrait;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\Queue\Services\Log;
+use RWH\ProductsReseller\Server\rwhservers\Core\Queue\Job\ChildrenTrait;
+use RWH\ProductsReseller\Server\rwhservers\Core\Queue\Services\Log;
 
 /**
  * Class Job
- * @package ModulesGarden\ProductsReseller\Server\rwhservers\Core\Queue
+ * @package RWH\ProductsReseller\Server\rwhservers\Core\Queue
  */
 class Job implements \Illuminate\Contracts\Queue\ShouldQueue
 {

@@ -1,14 +1,14 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\Core\Hook;
+namespace RWH\ProductsReseller\Server\rwhservers\Core\Hook;
 
-use \ModulesGarden\ProductsReseller\Server\rwhservers\Core\ModuleConstants;
+use \RWH\ProductsReseller\Server\rwhservers\Core\ModuleConstants;
 
 class HookIntegrationsWrapper
 {
-    use \ModulesGarden\ProductsReseller\Server\rwhservers\Core\Traits\IsAdmin;
-    use \ModulesGarden\ProductsReseller\Server\rwhservers\Core\Traits\Lang;
-    use \ModulesGarden\ProductsReseller\Server\rwhservers\Core\Traits\Smarty;
+    use \RWH\ProductsReseller\Server\rwhservers\Core\Traits\IsAdmin;
+    use \RWH\ProductsReseller\Server\rwhservers\Core\Traits\Lang;
+    use \RWH\ProductsReseller\Server\rwhservers\Core\Traits\Smarty;
 
     protected $integrations = [];
 

@@ -1,12 +1,12 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\App\UI\Admin\CustomFields\Providers;
+namespace RWH\ProductsReseller\Server\rwhservers\App\UI\Admin\CustomFields\Providers;
 
-use ModulesGarden\ProductsReseller\Server\rwhservers\App\UI\Admin\ProductConfig\Providers\Config;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\ProductCustomField;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\ResponseTemplates\HtmlDataJsonResponse;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Widget\Forms\DataProviders\BaseDataProvider;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Packages\WhmcsService\Product;
+use RWH\ProductsReseller\Server\rwhservers\App\UI\Admin\ProductConfig\Providers\Config;
+use RWH\ProductsReseller\Server\rwhservers\Core\ProductCustomField;
+use RWH\ProductsReseller\Server\rwhservers\Core\UI\ResponseTemplates\HtmlDataJsonResponse;
+use RWH\ProductsReseller\Server\rwhservers\Core\UI\Widget\Forms\DataProviders\BaseDataProvider;
+use RWH\ProductsReseller\Server\rwhservers\Packages\WhmcsService\Product;
 
 class CustomFields extends BaseDataProvider
 {

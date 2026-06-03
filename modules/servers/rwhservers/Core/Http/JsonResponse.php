@@ -1,10 +1,10 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\Core\Http;
+namespace RWH\ProductsReseller\Server\rwhservers\Core\Http;
 
 use Symfony\Component\HttpFoundation\JsonResponse as SymfonyJsonResponse;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\ServiceLocator;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\Helper\Converter\Json;
+use RWH\ProductsReseller\Server\rwhservers\Core\ServiceLocator;
+use RWH\ProductsReseller\Server\rwhservers\Core\Helper\Converter\Json;
 
 /**
  * Description of Json

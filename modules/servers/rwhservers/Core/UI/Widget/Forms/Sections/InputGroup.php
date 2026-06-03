@@ -1,10 +1,10 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Widget\Forms\Sections;
+namespace RWH\ProductsReseller\Server\rwhservers\Core\UI\Widget\Forms\Sections;
 
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Traits\Description;
-use \ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Widget\Forms\Fields\InputGroupElements;
-use \ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Widget\Forms\Validators\BaseValidator;
+use RWH\ProductsReseller\Server\rwhservers\Core\UI\Traits\Description;
+use \RWH\ProductsReseller\Server\rwhservers\Core\UI\Widget\Forms\Fields\InputGroupElements;
+use \RWH\ProductsReseller\Server\rwhservers\Core\UI\Widget\Forms\Validators\BaseValidator;
 
 /**
  * InputGroup section controler

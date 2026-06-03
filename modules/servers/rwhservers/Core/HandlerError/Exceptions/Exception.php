@@ -1,6 +1,6 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\Core\HandlerError\Exceptions;
+namespace RWH\ProductsReseller\Server\rwhservers\Core\HandlerError\Exceptions;
 
 /**
  * Base module Exception type
@@ -9,10 +9,10 @@ namespace ModulesGarden\ProductsReseller\Server\rwhservers\Core\HandlerError\Exc
  */
 class Exception extends \Exception
 {
-    use \ModulesGarden\ProductsReseller\Server\rwhservers\Core\Traits\ErrorCodesLibrary;
-    use \ModulesGarden\ProductsReseller\Server\rwhservers\Core\Traits\Lang;
-    use \ModulesGarden\ProductsReseller\Server\rwhservers\Core\Traits\IsDebugOn;
-    use \ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Traits\RequestObjectHandler;
+    use \RWH\ProductsReseller\Server\rwhservers\Core\Traits\ErrorCodesLibrary;
+    use \RWH\ProductsReseller\Server\rwhservers\Core\Traits\Lang;
+    use \RWH\ProductsReseller\Server\rwhservers\Core\Traits\IsDebugOn;
+    use \RWH\ProductsReseller\Server\rwhservers\Core\UI\Traits\RequestObjectHandler;
 
     /**
      * A default error code number, selected when no code number provided
@@ -22,7 +22,7 @@ class Exception extends \Exception
     /**
      * An error code object
      *
-     * @var type \ModulesGarden\ProductsReseller\Server\rwhservers\Core\HandlerError\ErrorCodes\ErrorCode
+     * @var type \RWH\ProductsReseller\Server\rwhservers\Core\HandlerError\ErrorCodes\ErrorCode
      */
     protected $errorCode = null;
 

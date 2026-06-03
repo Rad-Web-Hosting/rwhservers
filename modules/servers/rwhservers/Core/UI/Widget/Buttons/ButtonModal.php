@@ -1,11 +1,11 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Widget\Buttons;
+namespace RWH\ProductsReseller\Server\rwhservers\Core\UI\Widget\Buttons;
 
-use \ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Builder\BaseContainer;
-use \ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Interfaces\AjaxElementInterface;
-use \ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Widget\Modals\ExampleModal;
-use \ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\ResponseTemplates;
+use \RWH\ProductsReseller\Server\rwhservers\Core\UI\Builder\BaseContainer;
+use \RWH\ProductsReseller\Server\rwhservers\Core\UI\Interfaces\AjaxElementInterface;
+use \RWH\ProductsReseller\Server\rwhservers\Core\UI\Widget\Modals\ExampleModal;
+use \RWH\ProductsReseller\Server\rwhservers\Core\UI\ResponseTemplates;
 
 /**
  * base button controller
@@ -44,7 +44,7 @@ class ButtonModal extends BaseContainer implements AjaxElementInterface
     {
         $modal->setMainContainer($this->mainContainer);
         $this->modal = $modal;
-        if ($modal instanceof \ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Interfaces\AjaxElementInterface)
+        if ($modal instanceof \RWH\ProductsReseller\Server\rwhservers\Core\UI\Interfaces\AjaxElementInterface)
         {
             $this->mainContainer->addAjaxElement($this->modal->runInitContentProcess());
         }

@@ -1,9 +1,9 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\Core\SL;
+namespace RWH\ProductsReseller\Server\rwhservers\Core\SL;
 
 use Symfony\Component\Yaml\Yaml;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\ModuleConstants;
+use RWH\ProductsReseller\Server\rwhservers\Core\ModuleConstants;
 
 /**
  * Description of Register

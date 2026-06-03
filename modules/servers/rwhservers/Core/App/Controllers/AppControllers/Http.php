@@ -1,13 +1,13 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\Core\App\Controllers\AppControllers;
+namespace RWH\ProductsReseller\Server\rwhservers\Core\App\Controllers\AppControllers;
 
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\App\Controllers\Interfaces\AppController;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\App\Controllers\Instances\Http\AdminPageController;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\App\Controllers\Instances\Http\ClientPageController;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\Traits\AppParams;
+use RWH\ProductsReseller\Server\rwhservers\Core\App\Controllers\Interfaces\AppController;
+use RWH\ProductsReseller\Server\rwhservers\Core\App\Controllers\Instances\Http\AdminPageController;
+use RWH\ProductsReseller\Server\rwhservers\Core\App\Controllers\Instances\Http\ClientPageController;
+use RWH\ProductsReseller\Server\rwhservers\Core\Traits\AppParams;
 
-class Http extends \ModulesGarden\ProductsReseller\Server\rwhservers\Core\App\Controllers\AppController implements AppController
+class Http extends \RWH\ProductsReseller\Server\rwhservers\Core\App\Controllers\AppController implements AppController
 {
     use AppParams;
 

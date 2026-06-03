@@ -1,15 +1,15 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\Packages\WhmcsService\UI\ConfigurableOption;
+namespace RWH\ProductsReseller\Server\rwhservers\Packages\WhmcsService\UI\ConfigurableOption;
 
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Helpers\AlertTypesConstants;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Interfaces\AdminArea;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Widget\Buttons\ButtonBase;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Widget\Buttons\ButtonModal;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Widget\Others\ConfigurableOptionsWidget;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Packages\WhmcsService\Config\PackageConfiguration;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Packages\WhmcsService\Traits\ConfigurableOptionsConfig;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Packages\WhmcsService\UI\ConfigurableOption\Buttons\AddOptions;
+use RWH\ProductsReseller\Server\rwhservers\Core\UI\Helpers\AlertTypesConstants;
+use RWH\ProductsReseller\Server\rwhservers\Core\UI\Interfaces\AdminArea;
+use RWH\ProductsReseller\Server\rwhservers\Core\UI\Widget\Buttons\ButtonBase;
+use RWH\ProductsReseller\Server\rwhservers\Core\UI\Widget\Buttons\ButtonModal;
+use RWH\ProductsReseller\Server\rwhservers\Core\UI\Widget\Others\ConfigurableOptionsWidget;
+use RWH\ProductsReseller\Server\rwhservers\Packages\WhmcsService\Config\PackageConfiguration;
+use RWH\ProductsReseller\Server\rwhservers\Packages\WhmcsService\Traits\ConfigurableOptionsConfig;
+use RWH\ProductsReseller\Server\rwhservers\Packages\WhmcsService\UI\ConfigurableOption\Buttons\AddOptions;
 
 class OptionsWidget extends ConfigurableOptionsWidget implements AdminArea
 {

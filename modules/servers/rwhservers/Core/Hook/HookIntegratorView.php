@@ -1,12 +1,12 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\Core\Hook;
+namespace RWH\ProductsReseller\Server\rwhservers\Core\Hook;
 
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\App\Controllers\Instances\Http\Integration;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\DependencyInjection;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Traits\RequestObjectHandler;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\Traits\Lang;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\Traits\Smarty;
+use RWH\ProductsReseller\Server\rwhservers\Core\App\Controllers\Instances\Http\Integration;
+use RWH\ProductsReseller\Server\rwhservers\Core\DependencyInjection;
+use RWH\ProductsReseller\Server\rwhservers\Core\UI\Traits\RequestObjectHandler;
+use RWH\ProductsReseller\Server\rwhservers\Core\Traits\Lang;
+use RWH\ProductsReseller\Server\rwhservers\Core\Traits\Smarty;
 
 /**
  *  class HookIntegratorView
@@ -20,7 +20,7 @@ class HookIntegratorView
     use Smarty;
 
     /**
-     * @var null|string|\ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\View
+     * @var null|string|\RWH\ProductsReseller\Server\rwhservers\Core\UI\View
      * integration data
      */
     protected $view = null;
@@ -51,7 +51,7 @@ class HookIntegratorView
      */
     protected function viewToHtml()
     {
-        if ($this->view instanceof \ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\View)
+        if ($this->view instanceof \RWH\ProductsReseller\Server\rwhservers\Core\UI\View)
         {
             $resp                      = $this->view->getResponse();
             $integrationPageController = DependencyInjection::call(Integration::class);

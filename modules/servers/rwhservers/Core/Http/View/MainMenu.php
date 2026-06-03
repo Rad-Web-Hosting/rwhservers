@@ -1,11 +1,11 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\Core\Http\View;
+namespace RWH\ProductsReseller\Server\rwhservers\Core\Http\View;
 
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\FileReader\Reader;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\Helper\BuildUrl;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\ModuleConstants;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\Helper;
+use RWH\ProductsReseller\Server\rwhservers\Core\FileReader\Reader;
+use RWH\ProductsReseller\Server\rwhservers\Core\Helper\BuildUrl;
+use RWH\ProductsReseller\Server\rwhservers\Core\ModuleConstants;
+use RWH\ProductsReseller\Server\rwhservers\Core\Helper;
 
 /**
  * Description of MainMenu

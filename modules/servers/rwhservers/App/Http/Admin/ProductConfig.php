@@ -1,13 +1,13 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\App\Http\Admin;
+namespace RWH\ProductsReseller\Server\rwhservers\App\Http\Admin;
 
-use ModulesGarden\ProductsReseller\Server\rwhservers\App\UI\Admin\ProductConfig\Pages\ConfigForm;
-use ModulesGarden\ProductsReseller\Server\rwhservers\App\UI\Admin\ProductConfig\Sections\CustomFieldsWidget;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\Helper;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\Http\AbstractController;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Packages\WhmcsService\Config\PackageConfiguration;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Packages\WhmcsService\UI\ConfigurableOption\OptionsWidget;
+use RWH\ProductsReseller\Server\rwhservers\App\UI\Admin\ProductConfig\Pages\ConfigForm;
+use RWH\ProductsReseller\Server\rwhservers\App\UI\Admin\ProductConfig\Sections\CustomFieldsWidget;
+use RWH\ProductsReseller\Server\rwhservers\Core\Helper;
+use RWH\ProductsReseller\Server\rwhservers\Core\Http\AbstractController;
+use RWH\ProductsReseller\Server\rwhservers\Packages\WhmcsService\Config\PackageConfiguration;
+use RWH\ProductsReseller\Server\rwhservers\Packages\WhmcsService\UI\ConfigurableOption\OptionsWidget;
 
 class ProductConfig extends AbstractController
 {

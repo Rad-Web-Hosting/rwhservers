@@ -1,10 +1,10 @@
 <?php
 use WHMCS\View\Menu\Item as MenuItem;
-use ModulesGarden\ProductsReseller\Server\rwhservers\App\Helpers\ResellerModuleChecker;
+use RWH\ProductsReseller\Server\rwhservers\App\Helpers\ResellerModuleChecker;
 
 $hookManager->register(
     function (MenuItem $primarySidebar) {
-        $request = \ModulesGarden\ProductsReseller\Server\rwhservers\Core\Helper\sl('request');
+        $request = \RWH\ProductsReseller\Server\rwhservers\Core\Helper\sl('request');
 
         $isProperModule = ResellerModuleChecker::isProperModule(__DIR__);
         if(!$isProperModule)

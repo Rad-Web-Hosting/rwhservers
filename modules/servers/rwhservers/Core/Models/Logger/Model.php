@@ -1,8 +1,8 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\Core\Models\Logger;
+namespace RWH\ProductsReseller\Server\rwhservers\Core\Models\Logger;
 
-use \ModulesGarden\ProductsReseller\Server\rwhservers\Core\Models\ExtendedEloquentModel;
+use \RWH\ProductsReseller\Server\rwhservers\Core\Models\ExtendedEloquentModel;
 
 /**
  * Description of Model

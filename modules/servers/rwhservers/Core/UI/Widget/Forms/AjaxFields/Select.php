@@ -1,18 +1,18 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Widget\Forms\AjaxFields;
+namespace RWH\ProductsReseller\Server\rwhservers\Core\UI\Widget\Forms\AjaxFields;
 
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Interfaces\AjaxElementInterface;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\ResponseTemplates;
+use RWH\ProductsReseller\Server\rwhservers\Core\UI\Interfaces\AjaxElementInterface;
+use RWH\ProductsReseller\Server\rwhservers\Core\UI\ResponseTemplates;
 
 /**
  * Select field controler
  *
  * @author Sławomir Miśkowicz <slawomir@modulesgarden.com>
  */
-class Select extends \ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Widget\Forms\Fields\Select implements AjaxElementInterface
+class Select extends \RWH\ProductsReseller\Server\rwhservers\Core\UI\Widget\Forms\Fields\Select implements AjaxElementInterface
 {
-    use \ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Traits\HideByDefaultIfNoData;
+    use \RWH\ProductsReseller\Server\rwhservers\Core\UI\Traits\HideByDefaultIfNoData;
 
     protected $id = 'ajaxSelect';
     protected $name = 'ajaxSelect';
@@ -29,7 +29,7 @@ class Select extends \ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\W
 
     /**
      * do not overwrite this function
-     * @return type \ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\ResponseTemplates\RawDataJsonResponse
+     * @return type \RWH\ProductsReseller\Server\rwhservers\Core\UI\ResponseTemplates\RawDataJsonResponse
      */
     public function returnAjaxData()
     {

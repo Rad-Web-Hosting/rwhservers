@@ -1,8 +1,8 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\Packages\WhmcsService\Traits;
+namespace RWH\ProductsReseller\Server\rwhservers\Packages\WhmcsService\Traits;
 
-use ModulesGarden\ProductsReseller\Server\rwhservers\Packages\WhmcsService\Helpers\AdminAreaServicePage;
+use RWH\ProductsReseller\Server\rwhservers\Packages\WhmcsService\Helpers\AdminAreaServicePage;
 
 trait AdminAreaServicePageHelper
 {

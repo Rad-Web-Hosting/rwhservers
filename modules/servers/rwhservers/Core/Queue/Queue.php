@@ -1,10 +1,10 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\Core\Queue;
+namespace RWH\ProductsReseller\Server\rwhservers\Core\Queue;
 
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\DependencyInjection;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\Queue\Models\Job as JobModel;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\Queue\Services\Log;
+use RWH\ProductsReseller\Server\rwhservers\Core\DependencyInjection;
+use RWH\ProductsReseller\Server\rwhservers\Core\Queue\Models\Job as JobModel;
+use RWH\ProductsReseller\Server\rwhservers\Core\Queue\Services\Log;
 
 class Queue
 {

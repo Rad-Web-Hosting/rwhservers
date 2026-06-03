@@ -1,12 +1,12 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Builder;
+namespace RWH\ProductsReseller\Server\rwhservers\Core\UI\Builder;
 
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\Helper\BuildUrl;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\ServiceLocator;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\MainContainer;
+use RWH\ProductsReseller\Server\rwhservers\Core\Helper\BuildUrl;
+use RWH\ProductsReseller\Server\rwhservers\Core\ServiceLocator;
+use RWH\ProductsReseller\Server\rwhservers\Core\UI\MainContainer;
 
-use function ModulesGarden\ProductsReseller\Server\rwhservers\Core\Helper\sl;
+use function RWH\ProductsReseller\Server\rwhservers\Core\Helper\sl;
 
 /**
  * Description of Context
@@ -15,23 +15,23 @@ use function ModulesGarden\ProductsReseller\Server\rwhservers\Core\Helper\sl;
  */
 class Context
 {
-    use \ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Traits\Title;
-    use \ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Traits\HtmlElements;
-    use \ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Traits\Template;
-    use \ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Traits\Searchable;
-    use \ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Traits\Buttons;
-    use \ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Traits\Icon;
-    use \ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Traits\VueComponent;
-    use \ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Traits\HtmlAttributes;
-    use \ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Traits\ACL;
-    use \ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Traits\CallBackFunction;
-    use \ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Traits\Alerts;
-    use \ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Traits\RefreshAction;
-    use \ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Traits\WidgetView;
-    use \ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Traits\RequestObjectHandler;
-    use \ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Traits\AjaxComponent;
-    use \ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Traits\ContainerElements;
-    use \ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Traits\WhmcsParams;
+    use \RWH\ProductsReseller\Server\rwhservers\Core\UI\Traits\Title;
+    use \RWH\ProductsReseller\Server\rwhservers\Core\UI\Traits\HtmlElements;
+    use \RWH\ProductsReseller\Server\rwhservers\Core\UI\Traits\Template;
+    use \RWH\ProductsReseller\Server\rwhservers\Core\UI\Traits\Searchable;
+    use \RWH\ProductsReseller\Server\rwhservers\Core\UI\Traits\Buttons;
+    use \RWH\ProductsReseller\Server\rwhservers\Core\UI\Traits\Icon;
+    use \RWH\ProductsReseller\Server\rwhservers\Core\UI\Traits\VueComponent;
+    use \RWH\ProductsReseller\Server\rwhservers\Core\UI\Traits\HtmlAttributes;
+    use \RWH\ProductsReseller\Server\rwhservers\Core\UI\Traits\ACL;
+    use \RWH\ProductsReseller\Server\rwhservers\Core\UI\Traits\CallBackFunction;
+    use \RWH\ProductsReseller\Server\rwhservers\Core\UI\Traits\Alerts;
+    use \RWH\ProductsReseller\Server\rwhservers\Core\UI\Traits\RefreshAction;
+    use \RWH\ProductsReseller\Server\rwhservers\Core\UI\Traits\WidgetView;
+    use \RWH\ProductsReseller\Server\rwhservers\Core\UI\Traits\RequestObjectHandler;
+    use \RWH\ProductsReseller\Server\rwhservers\Core\UI\Traits\AjaxComponent;
+    use \RWH\ProductsReseller\Server\rwhservers\Core\UI\Traits\ContainerElements;
+    use \RWH\ProductsReseller\Server\rwhservers\Core\UI\Traits\WhmcsParams;
 
     protected $html = '';
     protected $customTplVars = [];
@@ -96,7 +96,7 @@ class Context
     }
 
     /**
-     * @param \ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Builder\Context $object
+     * @param \RWH\ProductsReseller\Server\rwhservers\Core\UI\Builder\Context $object
      * @return string
      */
     public static function generate(Context $object)

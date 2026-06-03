@@ -1,9 +1,9 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Widget\Forms;
+namespace RWH\ProductsReseller\Server\rwhservers\Core\UI\Widget\Forms;
 
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Interfaces\AjaxElementInterface;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Interfaces\FormInterface;
+use RWH\ProductsReseller\Server\rwhservers\Core\UI\Interfaces\AjaxElementInterface;
+use RWH\ProductsReseller\Server\rwhservers\Core\UI\Interfaces\FormInterface;
 
 /**
  * BaseForm controler

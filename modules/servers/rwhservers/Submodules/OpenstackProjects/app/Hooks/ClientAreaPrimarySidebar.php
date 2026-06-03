@@ -1,13 +1,13 @@
 <?php
 
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\Models\ProductSettings\Repository;
+use RWH\ProductsReseller\Server\rwhservers\Core\Models\ProductSettings\Repository;
 use WHMCS\View\Menu\Item as MenuItem;
-use function ModulesGarden\ProductsReseller\Server\rwhservers\Core\Helper\sl;
+use function RWH\ProductsReseller\Server\rwhservers\Core\Helper\sl;
 
 
 $hookManager->register(
     function (MenuItem $primarySidebar) {
-        $isProperModule = \ModulesGarden\ProductsReseller\Server\rwhservers\App\Helpers\ResellerModuleChecker::isProperModule(__DIR__);
+        $isProperModule = \RWH\ProductsReseller\Server\rwhservers\App\Helpers\ResellerModuleChecker::isProperModule(__DIR__);
         if (!$isProperModule)
         {
             return;
@@ -20,7 +20,7 @@ $hookManager->register(
             $actions->removeChild('Change Password');
         }
 
-        $hosting = \ModulesGarden\ProductsReseller\Server\rwhservers\Core\Models\Whmcs\Hosting::where('id', $_REQUEST['id'])->first();
+        $hosting = \RWH\ProductsReseller\Server\rwhservers\Core\Models\Whmcs\Hosting::where('id', $_REQUEST['id'])->first();
         if (!$hosting)
         {
             return;

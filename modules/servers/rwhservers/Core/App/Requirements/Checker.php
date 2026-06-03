@@ -1,6 +1,6 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\Core\App\Requirements;
+namespace RWH\ProductsReseller\Server\rwhservers\Core\App\Requirements;
 
 /**
  * Description of Handler
@@ -10,8 +10,8 @@ namespace ModulesGarden\ProductsReseller\Server\rwhservers\Core\App\Requirements
 class Checker
 {
     /**
-     * \ModulesGarden\ProductsReseller\Server\rwhservers\Core\FileReader\PathValidator
-     * @var type null|\ModulesGarden\ProductsReseller\Server\rwhservers\Core\FileReader\|\ModulesGarden\ProductsReseller\Server\rwhservers\Core\FileReader\Directory
+     * \RWH\ProductsReseller\Server\rwhservers\Core\FileReader\PathValidator
+     * @var type null|\RWH\ProductsReseller\Server\rwhservers\Core\FileReader\|\RWH\ProductsReseller\Server\rwhservers\Core\FileReader\Directory
      */
     protected $directoryHandler = null;
 
@@ -30,7 +30,7 @@ class Checker
 
     public function __construct()
     {
-        $this->directoryHandler = new \ModulesGarden\ProductsReseller\Server\rwhservers\Core\FileReader\Directory();
+        $this->directoryHandler = new \RWH\ProductsReseller\Server\rwhservers\Core\FileReader\Directory();
 
         $this->loadRequirements();
 
@@ -47,7 +47,7 @@ class Checker
 
     protected function loadClassesByPath($path)
     {
-        $fullPath       = \ModulesGarden\ProductsReseller\Server\rwhservers\Core\ModuleConstants::getModuleRootDir() . DIRECTORY_SEPARATOR . $path;
+        $fullPath       = \RWH\ProductsReseller\Server\rwhservers\Core\ModuleConstants::getModuleRootDir() . DIRECTORY_SEPARATOR . $path;
         $files          = $this->directoryHandler->getFilesList($fullPath, '.php', true);
         $classNamespace = $this->getClassNamespaceByPath($path);
         foreach ($files as $file)
@@ -82,7 +82,7 @@ class Checker
     {
         foreach ($this->requirementsList as $requirement)
         {
-            $instance = \ModulesGarden\ProductsReseller\Server\rwhservers\Core\DependencyInjection\DependencyInjection::call($requirement);
+            $instance = \RWH\ProductsReseller\Server\rwhservers\Core\DependencyInjection\DependencyInjection::call($requirement);
             $handler  = $instance->getHandlerInstance();
 
             $this->checkResaults = array_merge($this->checkResaults, $handler->getUnfulfilledRequirements());

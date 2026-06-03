@@ -1,6 +1,6 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\Core\Events;
+namespace RWH\ProductsReseller\Server\rwhservers\Core\Events;
 
 class Event
 {

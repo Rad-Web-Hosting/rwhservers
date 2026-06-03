@@ -1,11 +1,11 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\Core\Lang;
+namespace RWH\ProductsReseller\Server\rwhservers\Core\Lang;
 
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\ModuleConstants;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\Models\Whmcs as wModels;
+use RWH\ProductsReseller\Server\rwhservers\Core\ModuleConstants;
+use RWH\ProductsReseller\Server\rwhservers\Core\Models\Whmcs as wModels;
 
-use function ModulesGarden\ProductsReseller\Server\rwhservers\Core\Helper\sl;
+use function RWH\ProductsReseller\Server\rwhservers\Core\Helper\sl;
 
 /**
  * Simple class to translating languages

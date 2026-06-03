@@ -1,8 +1,8 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Widget\Forms;
+namespace RWH\ProductsReseller\Server\rwhservers\Core\UI\Widget\Forms;
 
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Widget\Forms\Fields\Hidden;
+use RWH\ProductsReseller\Server\rwhservers\Core\UI\Widget\Forms\Fields\Hidden;
 
 /**
  * FormIntegration controller

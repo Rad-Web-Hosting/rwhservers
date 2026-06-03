@@ -1,8 +1,8 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\Core\Models;
+namespace RWH\ProductsReseller\Server\rwhservers\Core\Models;
 
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\Helper\BuildUrl;
+use RWH\ProductsReseller\Server\rwhservers\Core\Helper\BuildUrl;
 
 /**
  * Description of Breadcrumb

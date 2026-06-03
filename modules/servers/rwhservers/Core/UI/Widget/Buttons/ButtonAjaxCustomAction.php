@@ -1,9 +1,9 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Widget\Buttons;
+namespace RWH\ProductsReseller\Server\rwhservers\Core\UI\Widget\Buttons;
 
-use \ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Interfaces\AjaxElementInterface;
-use \ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\ResponseTemplates;
+use \RWH\ProductsReseller\Server\rwhservers\Core\UI\Interfaces\AjaxElementInterface;
+use \RWH\ProductsReseller\Server\rwhservers\Core\UI\ResponseTemplates;
 
 class ButtonAjaxCustomAction extends ButtonCustomAction implements AjaxElementInterface
 {

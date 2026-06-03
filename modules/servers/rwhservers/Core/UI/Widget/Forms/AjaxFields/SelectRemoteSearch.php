@@ -1,8 +1,8 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Widget\Forms\AjaxFields;
+namespace RWH\ProductsReseller\Server\rwhservers\Core\UI\Widget\Forms\AjaxFields;
 
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\ResponseTemplates;
+use RWH\ProductsReseller\Server\rwhservers\Core\UI\ResponseTemplates;
 
 /**
  * Select field controler
@@ -20,7 +20,7 @@ class SelectRemoteSearch extends Select
 
     /**
      * do not overwrite this function
-     * @return type \ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\ResponseTemplates\RawDataJsonResponse
+     * @return type \RWH\ProductsReseller\Server\rwhservers\Core\UI\ResponseTemplates\RawDataJsonResponse
      */
     public function returnAjaxData()
     {

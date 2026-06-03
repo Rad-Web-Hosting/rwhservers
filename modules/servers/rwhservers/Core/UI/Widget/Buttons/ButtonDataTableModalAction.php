@@ -1,9 +1,9 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Widget\Buttons;
+namespace RWH\ProductsReseller\Server\rwhservers\Core\UI\Widget\Buttons;
 
-use \ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Interfaces\AjaxElementInterface;
-use \ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Widget\Modals\ExampleModal;
+use \RWH\ProductsReseller\Server\rwhservers\Core\UI\Interfaces\AjaxElementInterface;
+use \RWH\ProductsReseller\Server\rwhservers\Core\UI\Widget\Modals\ExampleModal;
 
 /**
  * base button controller
@@ -12,7 +12,7 @@ use \ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Widget\Modals\Exam
  */
 class ButtonDataTableModalAction extends ButtonModal implements AjaxElementInterface
 {
-    use \ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Traits\DisableButtonByColumnValue;
+    use \RWH\ProductsReseller\Server\rwhservers\Core\UI\Traits\DisableButtonByColumnValue;
 
     protected $id = 'baseModalDataTableActionButton';
     protected $class = ['lu-btn lu-btn--sm lu-btn lu-btn--link lu-btn--icon lu-btn--plain lu-btn--default'];

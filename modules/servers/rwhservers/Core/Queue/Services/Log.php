@@ -1,9 +1,9 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\Core\Queue\Services;
+namespace RWH\ProductsReseller\Server\rwhservers\Core\Queue\Services;
 
 
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\Queue\Models\JobLog;
+use RWH\ProductsReseller\Server\rwhservers\Core\Queue\Models\JobLog;
 
 class Log
 {
@@ -16,7 +16,7 @@ class Log
      */
     protected $job;
 
-    public function __construct(\ModulesGarden\ProductsReseller\Server\rwhservers\Core\Queue\Models\Job $job)
+    public function __construct(\RWH\ProductsReseller\Server\rwhservers\Core\Queue\Models\Job $job)
     {
         $this->job = $job;
     }

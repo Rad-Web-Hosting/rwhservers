@@ -1,18 +1,18 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\Core\Helper;
+namespace RWH\ProductsReseller\Server\rwhservers\Core\Helper;
 
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\Events\Dispatcher;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\Http\JsonResponse;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\Http\RedirectResponse;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\Http\Response;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\ServiceLocator;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\DependencyInjection;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\ModuleConstants;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\Cache\CacheManager;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\Logger\Entity;
+use RWH\ProductsReseller\Server\rwhservers\Core\Events\Dispatcher;
+use RWH\ProductsReseller\Server\rwhservers\Core\Http\JsonResponse;
+use RWH\ProductsReseller\Server\rwhservers\Core\Http\RedirectResponse;
+use RWH\ProductsReseller\Server\rwhservers\Core\Http\Response;
+use RWH\ProductsReseller\Server\rwhservers\Core\ServiceLocator;
+use RWH\ProductsReseller\Server\rwhservers\Core\DependencyInjection;
+use RWH\ProductsReseller\Server\rwhservers\Core\ModuleConstants;
+use RWH\ProductsReseller\Server\rwhservers\Core\Cache\CacheManager;
+use RWH\ProductsReseller\Server\rwhservers\Core\Logger\Entity;
 
-if (!function_exists('\ModulesGarden\ProductsReseller\Server\rwhservers\Core\Helper\json'))
+if (!function_exists('\RWH\ProductsReseller\Server\rwhservers\Core\Helper\json'))
 {
 
     /**
@@ -25,11 +25,11 @@ if (!function_exists('\ModulesGarden\ProductsReseller\Server\rwhservers\Core\Hel
     }
 }
 
-if (!function_exists('\ModulesGarden\ProductsReseller\Server\rwhservers\Core\Helper\response'))
+if (!function_exists('\RWH\ProductsReseller\Server\rwhservers\Core\Helper\response'))
 {
     /**
      * @param array $data
-     * @return \ModulesGarden\ProductsReseller\Server\rwhservers\Core\Http\Response
+     * @return \RWH\ProductsReseller\Server\rwhservers\Core\Http\Response
      */
     function response(array $data = [])
     {
@@ -37,11 +37,11 @@ if (!function_exists('\ModulesGarden\ProductsReseller\Server\rwhservers\Core\Hel
     }
 }
 
-if (!function_exists('\ModulesGarden\ProductsReseller\Server\rwhservers\Core\Helper\cache'))
+if (!function_exists('\RWH\ProductsReseller\Server\rwhservers\Core\Helper\cache'))
 {
     /**
      * @param array $data
-     * @return \ModulesGarden\ProductsReseller\Server\rwhservers\Core\Interfaces\CacheManagerInterface
+     * @return \RWH\ProductsReseller\Server\rwhservers\Core\Interfaces\CacheManagerInterface
      */
     function cache($key = null)
     {
@@ -49,7 +49,7 @@ if (!function_exists('\ModulesGarden\ProductsReseller\Server\rwhservers\Core\Hel
     }
 }
 
-if (!function_exists('\ModulesGarden\ProductsReseller\Server\rwhservers\Core\Helper\redirect'))
+if (!function_exists('\RWH\ProductsReseller\Server\rwhservers\Core\Helper\redirect'))
 {
     /**
      * @param array $data
@@ -61,7 +61,7 @@ if (!function_exists('\ModulesGarden\ProductsReseller\Server\rwhservers\Core\Hel
     }
 }
 
-if (!function_exists('\ModulesGarden\ProductsReseller\Server\rwhservers\Core\Helper\redirectByUrl'))
+if (!function_exists('\RWH\ProductsReseller\Server\rwhservers\Core\Helper\redirectByUrl'))
 {
     /**
      * @param array $data
@@ -73,7 +73,7 @@ if (!function_exists('\ModulesGarden\ProductsReseller\Server\rwhservers\Core\Hel
     }
 }
 
-if (!function_exists('\ModulesGarden\ProductsReseller\Server\rwhservers\Core\Helper\t'))
+if (!function_exists('\RWH\ProductsReseller\Server\rwhservers\Core\Helper\t'))
 {
     /**
      * @param array $data
@@ -85,7 +85,7 @@ if (!function_exists('\ModulesGarden\ProductsReseller\Server\rwhservers\Core\Hel
     }
 }
 
-if (!function_exists('\ModulesGarden\ProductsReseller\Server\rwhservers\Core\Helper\errorLog'))
+if (!function_exists('\RWH\ProductsReseller\Server\rwhservers\Core\Helper\errorLog'))
 {
 
     function errorLog($message = "", $request = [], $response = [], $vars = [], $beforeVars = [], $level = Entity::LEVEL_HIGHT, $reference = [])
@@ -104,7 +104,7 @@ if (!function_exists('\ModulesGarden\ProductsReseller\Server\rwhservers\Core\Hel
     }
 }
 
-if (!function_exists('\ModulesGarden\ProductsReseller\Server\rwhservers\Core\Helper\successLog'))
+if (!function_exists('\RWH\ProductsReseller\Server\rwhservers\Core\Helper\successLog'))
 {
 
     function successLog($message = "", $request = [], $response = [], $vars = [], $beforeVars = [], $level = Entity::LEVEL_LOW, $reference = [])
@@ -123,7 +123,7 @@ if (!function_exists('\ModulesGarden\ProductsReseller\Server\rwhservers\Core\Hel
     }
 }
 
-if (!function_exists('\ModulesGarden\ProductsReseller\Server\rwhservers\Core\Helper\infoLog'))
+if (!function_exists('\RWH\ProductsReseller\Server\rwhservers\Core\Helper\infoLog'))
 {
 
     function infoLog($message = "", $request = [], $response = [], $vars = [], $beforeVars = [], $level = Entity::LEVEL_LOW, $reference = [])
@@ -142,7 +142,7 @@ if (!function_exists('\ModulesGarden\ProductsReseller\Server\rwhservers\Core\Hel
     }
 }
 
-if (!function_exists('\ModulesGarden\ProductsReseller\Server\rwhservers\Core\Helper\criticalLog'))
+if (!function_exists('\RWH\ProductsReseller\Server\rwhservers\Core\Helper\criticalLog'))
 {
 
     function criticalLog($message = "", $request = [], $response = [], $vars = [], $beforeVars = [], $level = Entity::LEVEL_LOW, $reference = [])
@@ -161,7 +161,7 @@ if (!function_exists('\ModulesGarden\ProductsReseller\Server\rwhservers\Core\Hel
     }
 }
 
-if (!function_exists('\ModulesGarden\ProductsReseller\Server\rwhservers\Core\Helper\debugLog'))
+if (!function_exists('\RWH\ProductsReseller\Server\rwhservers\Core\Helper\debugLog'))
 {
 
     function debugLog($message = "", $request = [], $response = [], $vars = [], $beforeVars = [], $level = Entity::LEVEL_LOW, $reference = [])
@@ -180,7 +180,7 @@ if (!function_exists('\ModulesGarden\ProductsReseller\Server\rwhservers\Core\Hel
     }
 }
 
-if (!function_exists('\ModulesGarden\ProductsReseller\Server\rwhservers\Core\Helper\sl'))
+if (!function_exists('\RWH\ProductsReseller\Server\rwhservers\Core\Helper\sl'))
 {
 
     /**
@@ -203,7 +203,7 @@ if (!function_exists('\ModulesGarden\ProductsReseller\Server\rwhservers\Core\Hel
         return $return;
     }
 }
-if (!function_exists('\ModulesGarden\ProductsReseller\Server\rwhservers\Core\Helper\di'))
+if (!function_exists('\RWH\ProductsReseller\Server\rwhservers\Core\Helper\di'))
 {
     /**
      * @param string|null $class
@@ -229,7 +229,7 @@ if (!function_exists('\ModulesGarden\ProductsReseller\Server\rwhservers\Core\Hel
     }
 }
 
-if (!function_exists('\ModulesGarden\ProductsReseller\Server\rwhservers\Core\Helper\isAdmin'))
+if (!function_exists('\RWH\ProductsReseller\Server\rwhservers\Core\Helper\isAdmin'))
 {
 
     /**
@@ -250,7 +250,7 @@ if (!function_exists('\ModulesGarden\ProductsReseller\Server\rwhservers\Core\Hel
     }
 }
 
-if (!function_exists('\ModulesGarden\ProductsReseller\Server\rwhservers\Core\Helper\getAdminDirName'))
+if (!function_exists('\RWH\ProductsReseller\Server\rwhservers\Core\Helper\getAdminDirName'))
 {
 
     /**
@@ -276,7 +276,7 @@ if (!function_exists('\ModulesGarden\ProductsReseller\Server\rwhservers\Core\Hel
     }
 }
 
-if (!function_exists('\ModulesGarden\ProductsReseller\Server\rwhservers\Core\Helper\getModuleName'))
+if (!function_exists('\RWH\ProductsReseller\Server\rwhservers\Core\Helper\getModuleName'))
 {
 
     /**
@@ -297,13 +297,13 @@ if (!function_exists('\ModulesGarden\ProductsReseller\Server\rwhservers\Core\Hel
     }
 }
 
-if (!function_exists('\ModulesGarden\ProductsReseller\Server\rwhservers\Core\Helper\view'))
+if (!function_exists('\RWH\ProductsReseller\Server\rwhservers\Core\Helper\view'))
 {
 
     /**
      * main View Controler
      *
-     * @return \ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\View
+     * @return \RWH\ProductsReseller\Server\rwhservers\Core\UI\View
      */
     function view($template = null)
     {
@@ -329,12 +329,12 @@ if (!function_exists('\ModulesGarden\ProductsReseller\Server\rwhservers\Core\Hel
     }
 }
 
-if (!function_exists('\ModulesGarden\ProductsReseller\Server\rwhservers\Core\Helper\viewIntegrationAddon'))
+if (!function_exists('\RWH\ProductsReseller\Server\rwhservers\Core\Helper\viewIntegrationAddon'))
 {
     /**
      * View Integration Addon Controler
      *
-     * @return \ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\ViewIntegrationAddon
+     * @return \RWH\ProductsReseller\Server\rwhservers\Core\UI\ViewIntegrationAddon
      */
     function viewIntegrationAddon($wrapperTemplate = null, $viewTemplate = null)
     {
@@ -365,7 +365,7 @@ if (!function_exists('\ModulesGarden\ProductsReseller\Server\rwhservers\Core\Hel
     }
 }
 
-if (!function_exists('\ModulesGarden\ProductsReseller\Server\rwhservers\Core\Helper\convertStringToNamespace'))
+if (!function_exists('\RWH\ProductsReseller\Server\rwhservers\Core\Helper\convertStringToNamespace'))
 {
     function convertStringToNamespace($string)
     {
@@ -373,15 +373,15 @@ if (!function_exists('\ModulesGarden\ProductsReseller\Server\rwhservers\Core\Hel
     }
 }
 
-if (!function_exists('\ModulesGarden\ProductsReseller\Server\rwhservers\Core\Helper\getRequest'))
+if (!function_exists('\RWH\ProductsReseller\Server\rwhservers\Core\Helper\getRequest'))
 {
     function getRequest()
     {
-        return sl(\ModulesGarden\ProductsReseller\Server\rwhservers\Core\Http\Request::class);
+        return sl(\RWH\ProductsReseller\Server\rwhservers\Core\Http\Request::class);
     }
 }
 
-if (!function_exists('\ModulesGarden\ProductsReseller\Server\rwhservers\Core\Helper\isInRootNamespace'))
+if (!function_exists('\RWH\ProductsReseller\Server\rwhservers\Core\Helper\isInRootNamespace'))
 {
     function isInRootNamespace(string $namespace, int $level = 2): bool
     {
@@ -391,7 +391,7 @@ if (!function_exists('\ModulesGarden\ProductsReseller\Server\rwhservers\Core\Hel
     }
 }
 
-if (!function_exists('\ModulesGarden\ProductsReseller\Server\rwhservers\Core\Helper\fire'))
+if (!function_exists('\RWH\ProductsReseller\Server\rwhservers\Core\Helper\fire'))
 {
     /**
      * Fire event!
@@ -408,7 +408,7 @@ if (!function_exists('\ModulesGarden\ProductsReseller\Server\rwhservers\Core\Hel
     }
 }
 
-if (!function_exists('\ModulesGarden\ProductsReseller\Server\rwhservers\Core\Helper\queue'))
+if (!function_exists('\RWH\ProductsReseller\Server\rwhservers\Core\Helper\queue'))
 {
     function queue($job, $arguments, $parentId = null, $relType = null, $relId = null, $customId = null)
     {
@@ -417,7 +417,7 @@ if (!function_exists('\ModulesGarden\ProductsReseller\Server\rwhservers\Core\Hel
 }
 
 
-if (!function_exists('\ModulesGarden\ProductsReseller\Server\rwhservers\Core\Helper\isValidNamespace'))
+if (!function_exists('\RWH\ProductsReseller\Server\rwhservers\Core\Helper\isValidNamespace'))
 {
     function isValidNamespace($namespace)
     {

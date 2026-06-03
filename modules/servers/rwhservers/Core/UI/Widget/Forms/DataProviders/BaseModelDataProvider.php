@@ -1,9 +1,9 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Widget\Forms\DataProviders;
+namespace RWH\ProductsReseller\Server\rwhservers\Core\UI\Widget\Forms\DataProviders;
 
-use \ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\ResponseTemplates;
-use \ModulesGarden\ProductsReseller\Server\rwhservers\Core\DependencyInjection;
+use \RWH\ProductsReseller\Server\rwhservers\Core\UI\ResponseTemplates;
+use \RWH\ProductsReseller\Server\rwhservers\Core\DependencyInjection;
 
 /**
  * Description of BaseModelDataProvider
@@ -40,7 +40,7 @@ class BaseModelDataProvider extends BaseDataProvider
     protected function isModelProper($model)
     {
         if (in_array(get_parent_class($model), [
-            'ModulesGarden\ProductsReseller\Server\rwhservers\Core\Models\ExtendedEloquentModel',
+            'RWH\ProductsReseller\Server\rwhservers\Core\Models\ExtendedEloquentModel',
             'Illuminate\Database\Eloquent\Model'
         ]))
         {

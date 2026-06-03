@@ -1,19 +1,19 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\App\UI\Admin\ProductConfig\Providers;
+namespace RWH\ProductsReseller\Server\rwhservers\App\UI\Admin\ProductConfig\Providers;
 
 
-use ModulesGarden\ProductsReseller\Server\rwhservers\App\Http\Actions\ConfigOptions;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Calls\ProductsListRequest;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\Configuration;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\Facades\Cache;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\Models\ProductSettings\Repository;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\Models\Whmcs\Product;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\Traits\Lang;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Interfaces\AdminArea;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\ResponseTemplates\HtmlDataJsonResponse;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Widget\Forms\DataProviders\BaseDataProvider;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Helpers\ActionsFileGenerator;
+use RWH\ProductsReseller\Server\rwhservers\App\Http\Actions\ConfigOptions;
+use RWH\ProductsReseller\Server\rwhservers\Calls\ProductsListRequest;
+use RWH\ProductsReseller\Server\rwhservers\Core\Configuration;
+use RWH\ProductsReseller\Server\rwhservers\Core\Facades\Cache;
+use RWH\ProductsReseller\Server\rwhservers\Core\Models\ProductSettings\Repository;
+use RWH\ProductsReseller\Server\rwhservers\Core\Models\Whmcs\Product;
+use RWH\ProductsReseller\Server\rwhservers\Core\Traits\Lang;
+use RWH\ProductsReseller\Server\rwhservers\Core\UI\Interfaces\AdminArea;
+use RWH\ProductsReseller\Server\rwhservers\Core\UI\ResponseTemplates\HtmlDataJsonResponse;
+use RWH\ProductsReseller\Server\rwhservers\Core\UI\Widget\Forms\DataProviders\BaseDataProvider;
+use RWH\ProductsReseller\Server\rwhservers\Helpers\ActionsFileGenerator;
 
 class Config extends BaseDataProvider implements AdminArea
 {

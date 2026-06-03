@@ -1,23 +1,23 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\Core\App\Controllers\Instances\Addon;
+namespace RWH\ProductsReseller\Server\rwhservers\Core\App\Controllers\Instances\Addon;
 
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\App\Controllers\ResponseResolver;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\App\Installer\ModuleInstaller;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\Helper\WhmcsVersionComparator;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\Http\JsonResponse;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\Models\Whmcs\Product;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\Models\Whmcs\Server;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\ModuleConstants;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\ServiceLocator;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\Traits\AppParams;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\Traits\OutputBuffer;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Traits\RequestObjectHandler;
+use RWH\ProductsReseller\Server\rwhservers\Core\App\Controllers\ResponseResolver;
+use RWH\ProductsReseller\Server\rwhservers\Core\App\Installer\ModuleInstaller;
+use RWH\ProductsReseller\Server\rwhservers\Core\Helper\WhmcsVersionComparator;
+use RWH\ProductsReseller\Server\rwhservers\Core\Http\JsonResponse;
+use RWH\ProductsReseller\Server\rwhservers\Core\Models\Whmcs\Product;
+use RWH\ProductsReseller\Server\rwhservers\Core\Models\Whmcs\Server;
+use RWH\ProductsReseller\Server\rwhservers\Core\ModuleConstants;
+use RWH\ProductsReseller\Server\rwhservers\Core\ServiceLocator;
+use RWH\ProductsReseller\Server\rwhservers\Core\Traits\AppParams;
+use RWH\ProductsReseller\Server\rwhservers\Core\Traits\OutputBuffer;
+use RWH\ProductsReseller\Server\rwhservers\Core\UI\Traits\RequestObjectHandler;
 
 /**
  * ConfigOptions module actions
  */
-class ConfigOptions extends \ModulesGarden\ProductsReseller\Server\rwhservers\Core\App\Controllers\Instances\AddonController
+class ConfigOptions extends \RWH\ProductsReseller\Server\rwhservers\Core\App\Controllers\Instances\AddonController
 {
     use AppParams;
     use RequestObjectHandler;
@@ -43,7 +43,7 @@ class ConfigOptions extends \ModulesGarden\ProductsReseller\Server\rwhservers\Co
                     return $this->getInvalidServerTypeError();
                 }
 
-                $requirementsHandler = new \ModulesGarden\ProductsReseller\Server\rwhservers\Core\App\Requirements\Checker();
+                $requirementsHandler = new \RWH\ProductsReseller\Server\rwhservers\Core\App\Requirements\Checker();
 
                 if ($requirementsHandler->getUnfulfilledRequirements())
                 {
@@ -73,10 +73,10 @@ class ConfigOptions extends \ModulesGarden\ProductsReseller\Server\rwhservers\Co
 
             try
             {
-                $this->setAppParam('IntegrationControlerName', \ModulesGarden\ProductsReseller\Server\rwhservers\App\Http\Actions\ConfigOptions::class);
+                $this->setAppParam('IntegrationControlerName', \RWH\ProductsReseller\Server\rwhservers\App\Http\Actions\ConfigOptions::class);
                 $this->setAppParam('IntegrationControlerMethod', 'runExecuteProcess');
 
-                $configOptionsController = new \ModulesGarden\ProductsReseller\Server\rwhservers\App\Http\Actions\ConfigOptions();
+                $configOptionsController = new \RWH\ProductsReseller\Server\rwhservers\App\Http\Actions\ConfigOptions();
 
                 $result = $configOptionsController->execute();
 
@@ -104,7 +104,7 @@ class ConfigOptions extends \ModulesGarden\ProductsReseller\Server\rwhservers\Co
                     return [];
                 }
 
-                return [\ModulesGarden\ProductsReseller\Server\rwhservers\App\Http\Actions\ConfigOptions::class, 'runExecuteProcess'];
+                return [\RWH\ProductsReseller\Server\rwhservers\App\Http\Actions\ConfigOptions::class, 'runExecuteProcess'];
             }
         }
 
@@ -170,9 +170,9 @@ class ConfigOptions extends \ModulesGarden\ProductsReseller\Server\rwhservers\Co
     {
         try
         {
-            if (class_exists('\ModulesGarden\ProductsReseller\Server\rwhservers\App\Http\Actions\MetaData'))
+            if (class_exists('\RWH\ProductsReseller\Server\rwhservers\App\Http\Actions\MetaData'))
             {
-                $metaDataController = new \ModulesGarden\ProductsReseller\Server\rwhservers\App\Http\Actions\MetaData();
+                $metaDataController = new \RWH\ProductsReseller\Server\rwhservers\App\Http\Actions\MetaData();
                 $details            = $metaDataController->execute(null);
                 if ($details['RequiresServer'] !== true)
                 {
@@ -306,7 +306,7 @@ class ConfigOptions extends \ModulesGarden\ProductsReseller\Server\rwhservers\Co
             return;
         }
 
-        $product = new \ModulesGarden\ProductsReseller\Server\rwhservers\Packages\WhmcsService\Product($pid);
+        $product = new \RWH\ProductsReseller\Server\rwhservers\Packages\WhmcsService\Product($pid);
 
         $product->createCustomFieldsFromConfig();
     }

@@ -1,11 +1,11 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\App\Helpers;
+namespace RWH\ProductsReseller\Server\rwhservers\App\Helpers;
 
-use ModulesGarden\ProductsReseller\Server\rwhservers\App\Traits\HostingComponent;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\Traits\Lang;
-use function ModulesGarden\ProductsReseller\Server\rwhservers\Core\Helper\di;
-use function ModulesGarden\ProductsReseller\Server\rwhservers\Core\Helper\sl;
+use RWH\ProductsReseller\Server\rwhservers\App\Traits\HostingComponent;
+use RWH\ProductsReseller\Server\rwhservers\Core\Traits\Lang;
+use function RWH\ProductsReseller\Server\rwhservers\Core\Helper\di;
+use function RWH\ProductsReseller\Server\rwhservers\Core\Helper\sl;
 
 class ClientAreaSidebar
 {

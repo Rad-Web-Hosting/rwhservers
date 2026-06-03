@@ -1,20 +1,20 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\Core\App\Controllers;
+namespace RWH\ProductsReseller\Server\rwhservers\Core\App\Controllers;
 
-use \ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\View;
-use \ModulesGarden\ProductsReseller\Server\rwhservers\Core\Http\JsonResponse;
-use \ModulesGarden\ProductsReseller\Server\rwhservers\Core\Http\RedirectResponse;
-use \ModulesGarden\ProductsReseller\Server\rwhservers\Core\Http\Response;
+use \RWH\ProductsReseller\Server\rwhservers\Core\UI\View;
+use \RWH\ProductsReseller\Server\rwhservers\Core\Http\JsonResponse;
+use \RWH\ProductsReseller\Server\rwhservers\Core\Http\RedirectResponse;
+use \RWH\ProductsReseller\Server\rwhservers\Core\Http\Response;
 
 class ResponseResolver
 {
-    use \ModulesGarden\ProductsReseller\Server\rwhservers\Core\Traits\Lang;
-    use \ModulesGarden\ProductsReseller\Server\rwhservers\Core\Traits\Smarty;
-    use \ModulesGarden\ProductsReseller\Server\rwhservers\Core\Traits\OutputBuffer;
-    use \ModulesGarden\ProductsReseller\Server\rwhservers\Core\Traits\IsAdmin;
-    use \ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Traits\RequestObjectHandler;
-    use \ModulesGarden\ProductsReseller\Server\rwhservers\Core\Traits\Template;
+    use \RWH\ProductsReseller\Server\rwhservers\Core\Traits\Lang;
+    use \RWH\ProductsReseller\Server\rwhservers\Core\Traits\Smarty;
+    use \RWH\ProductsReseller\Server\rwhservers\Core\Traits\OutputBuffer;
+    use \RWH\ProductsReseller\Server\rwhservers\Core\Traits\IsAdmin;
+    use \RWH\ProductsReseller\Server\rwhservers\Core\UI\Traits\RequestObjectHandler;
+    use \RWH\ProductsReseller\Server\rwhservers\Core\Traits\Template;
 
     protected $response = null;
 
@@ -77,7 +77,7 @@ class ResponseResolver
     public function resolveView()
     {
         /**
-         * @var $this- >response \ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\View
+         * @var $this- >response \RWH\ProductsReseller\Server\rwhservers\Core\UI\View
          */
         $this->response->validateAcl($this->isAdmin());
 
@@ -93,13 +93,13 @@ class ResponseResolver
     }
 
     /**
-     * resolve \ModulesGarden\ProductsReseller\Server\rwhservers\Core\Http\JsonResponse
+     * resolve \RWH\ProductsReseller\Server\rwhservers\Core\Http\JsonResponse
      */
     public function resolveJson()
     {
         $this->cleanOutputBuffer();
         /**
-         * @var \ModulesGarden\ProductsReseller\Server\rwhservers\Core\Http\JsonResponse
+         * @var \RWH\ProductsReseller\Server\rwhservers\Core\Http\JsonResponse
          */
         $this->response->send();
         die();
@@ -108,7 +108,7 @@ class ResponseResolver
     public function resolveRedirect()
     {
         /**
-         * @var \ModulesGarden\ProductsReseller\Server\rwhservers\Core\Http\RedirectResponse
+         * @var \RWH\ProductsReseller\Server\rwhservers\Core\Http\RedirectResponse
          */
         die($this->response->send());
     }

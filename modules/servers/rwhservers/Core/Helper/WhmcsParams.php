@@ -1,6 +1,6 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\Core\Helper;
+namespace RWH\ProductsReseller\Server\rwhservers\Core\Helper;
 
 /**
  * Wrapper for WHMCS params passed to controler functions

@@ -1,8 +1,8 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\Submodules;
+namespace RWH\ProductsReseller\Server\rwhservers\Submodules;
 
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\Models\ProductSettings\Repository;
+use RWH\ProductsReseller\Server\rwhservers\Core\Models\ProductSettings\Repository;
 
 class SubmoduleController
 {
@@ -16,7 +16,7 @@ class SubmoduleController
     {
         $resellerProductType = (new Repository())->getProductSettings($params['pid'])['resellerProductType'];
         $submodule           = str_replace(' ', '', $resellerProductType);
-        $className           = "\\ModulesGarden\\ProductsReseller\\Server\\rwhservers\\Submodules\\{$submodule}\\{$submodule}";
+        $className           = "\\RWH\\ProductsReseller\\Server\\rwhservers\\Submodules\\{$submodule}\\{$submodule}";
 
         if (class_exists($className))
         {

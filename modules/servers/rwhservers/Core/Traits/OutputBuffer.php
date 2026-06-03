@@ -1,6 +1,6 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\Core\Traits;
+namespace RWH\ProductsReseller\Server\rwhservers\Core\Traits;
 
 trait OutputBuffer
 {

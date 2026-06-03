@@ -1,20 +1,20 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\Submodules\EasyDCIMv2;
+namespace RWH\ProductsReseller\Server\rwhservers\Submodules\EasyDCIMv2;
 
-use ModulesGarden\ProductsReseller\Server\rwhservers\Calls\ServiceGraphsRequest;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\Cache\Services\DatabaseCache;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\Configuration;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\Facades\Cache;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\Helper\BuildUrl;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\HostingCustomField;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\Models\ProductSettings\Repository;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\ModuleConstants;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Helpers\Dispatcher;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Submodules\DefaultSubmodule;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Submodules\EasyDCIMv2\app\UI\Client\Pages\ServerInformation;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Submodules\EasyDCIMv2\app\UI\Client\Pages\GeneralInformation;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Submodules\EasyDCIMv2\app\UI\Client\Pages\LocationInformation;
+use RWH\ProductsReseller\Server\rwhservers\Calls\ServiceGraphsRequest;
+use RWH\ProductsReseller\Server\rwhservers\Core\Cache\Services\DatabaseCache;
+use RWH\ProductsReseller\Server\rwhservers\Core\Configuration;
+use RWH\ProductsReseller\Server\rwhservers\Core\Facades\Cache;
+use RWH\ProductsReseller\Server\rwhservers\Core\Helper\BuildUrl;
+use RWH\ProductsReseller\Server\rwhservers\Core\HostingCustomField;
+use RWH\ProductsReseller\Server\rwhservers\Core\Models\ProductSettings\Repository;
+use RWH\ProductsReseller\Server\rwhservers\Core\ModuleConstants;
+use RWH\ProductsReseller\Server\rwhservers\Helpers\Dispatcher;
+use RWH\ProductsReseller\Server\rwhservers\Submodules\DefaultSubmodule;
+use RWH\ProductsReseller\Server\rwhservers\Submodules\EasyDCIMv2\app\UI\Client\Pages\ServerInformation;
+use RWH\ProductsReseller\Server\rwhservers\Submodules\EasyDCIMv2\app\UI\Client\Pages\GeneralInformation;
+use RWH\ProductsReseller\Server\rwhservers\Submodules\EasyDCIMv2\app\UI\Client\Pages\LocationInformation;
 
 class EasyDCIMv2 extends DefaultSubmodule
 {
@@ -94,7 +94,7 @@ class EasyDCIMv2 extends DefaultSubmodule
                 [
                     "id" => $params['customfields'][HostingCustomField::SERVICE_ID],
                 ];
-            $class      = "ModulesGarden\\ProductsReseller\\Server\\rwhservers\\Calls\\" . $requestClass;
+            $class      = "RWH\\ProductsReseller\\Server\\rwhservers\\Calls\\" . $requestClass;
             $call       = new  $class(Configuration::create($params), $postfields);
             $result     = $call->process();
         }

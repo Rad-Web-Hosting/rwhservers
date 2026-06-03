@@ -1,6 +1,6 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\Core\Models\Whmcs;
+namespace RWH\ProductsReseller\Server\rwhservers\Core\Models\Whmcs;
 
 use \Illuminate\Database\Eloquent\Model as EloquentModel;
 
@@ -54,31 +54,31 @@ class InvoiceItem extends EloquentModel
 
     public function client()
     {
-        return $this->hasOne("ModulesGarden\ProductsReseller\Server\rwhservers\Core\Models\Whmcs\Client", "id", "userid");
+        return $this->hasOne("RWH\ProductsReseller\Server\rwhservers\Core\Models\Whmcs\Client", "id", "userid");
     }
 
     public function invoice()
     {
-        return $this->belongsTo("ModulesGarden\ProductsReseller\Server\rwhservers\Core\Models\Whmcs\Invoice", "invoiceid");
+        return $this->belongsTo("RWH\ProductsReseller\Server\rwhservers\Core\Models\Whmcs\Invoice", "invoiceid");
     }
 
     public function hosting()
     {
-        return $this->hasOne("ModulesGarden\ProductsReseller\Server\rwhservers\Core\Models\Whmcs\Hosting", "id", "relid");
+        return $this->hasOne("RWH\ProductsReseller\Server\rwhservers\Core\Models\Whmcs\Hosting", "id", "relid");
     }
 
     public function hostingAddon()
     {
-        return $this->hasOne("ModulesGarden\ProductsReseller\Server\rwhservers\Core\Models\Whmcs\HostingAddon", "id", "relid");
+        return $this->hasOne("RWH\ProductsReseller\Server\rwhservers\Core\Models\Whmcs\HostingAddon", "id", "relid");
     }
 
     public function domain()
     {
-        return $this->hasOne("ModulesGarden\ProductsReseller\Server\rwhservers\Core\Models\Whmcs\Domain", "id", "relid");
+        return $this->hasOne("RWH\ProductsReseller\Server\rwhservers\Core\Models\Whmcs\Domain", "id", "relid");
     }
 
     public function upgrade()
     {
-        return $this->hasOne("ModulesGarden\ProductsReseller\Server\rwhservers\Core\Models\Whmcs\Upgrade", "id", "relid");
+        return $this->hasOne("RWH\ProductsReseller\Server\rwhservers\Core\Models\Whmcs\Upgrade", "id", "relid");
     }
 }

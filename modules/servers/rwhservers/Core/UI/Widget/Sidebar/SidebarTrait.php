@@ -1,7 +1,7 @@
 <?php
 
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Widget\Sidebar;
+namespace RWH\ProductsReseller\Server\rwhservers\Core\UI\Widget\Sidebar;
 
 /**
  * Description of SidebarTrait
@@ -20,8 +20,8 @@ trait SidebarTrait
 
     /**
      * Add Sidebar
-     * @param \ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Widget\Sidebar\Sidebar $sidebar
-     * @return \ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Widget\Sidebar\Sidebar
+     * @param \RWH\ProductsReseller\Server\rwhservers\Core\UI\Widget\Sidebar\Sidebar $sidebar
+     * @return \RWH\ProductsReseller\Server\rwhservers\Core\UI\Widget\Sidebar\Sidebar
      */
     public function add($sidebar)
     {

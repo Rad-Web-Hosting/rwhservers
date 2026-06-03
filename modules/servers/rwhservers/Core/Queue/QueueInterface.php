@@ -1,10 +1,10 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\Core\Queue;
+namespace RWH\ProductsReseller\Server\rwhservers\Core\Queue;
 
 /**
  * Interface QueueInterface
- * @package ModulesGarden\ProductsReseller\Server\rwhservers\Core\Queue
+ * @package RWH\ProductsReseller\Server\rwhservers\Core\Queue
  */
 interface QueueInterface
 {

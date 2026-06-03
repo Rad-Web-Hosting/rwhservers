@@ -1,9 +1,9 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Widget\Forms\Validators;
+namespace RWH\ProductsReseller\Server\rwhservers\Core\UI\Widget\Forms\Validators;
 
-use \ModulesGarden\ProductsReseller\Server\rwhservers\Core\ServiceLocator;
-use \ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Interfaces\BaseValidatorInterface;
+use \RWH\ProductsReseller\Server\rwhservers\Core\ServiceLocator;
+use \RWH\ProductsReseller\Server\rwhservers\Core\UI\Interfaces\BaseValidatorInterface;
 
 /**
  * BaseValidator

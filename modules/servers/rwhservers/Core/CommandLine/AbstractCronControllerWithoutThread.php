@@ -1,9 +1,9 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\Core\CommandLine;
+namespace RWH\ProductsReseller\Server\rwhservers\Core\CommandLine;
 
-use \ModulesGarden\ProductsReseller\Server\rwhservers\Core\ModuleConstants;
-use \ModulesGarden\ProductsReseller\Server\rwhservers\Core\Models\CronTabs;
+use \RWH\ProductsReseller\Server\rwhservers\Core\ModuleConstants;
+use \RWH\ProductsReseller\Server\rwhservers\Core\Models\CronTabs;
 
 /**
  * Description of AbstractCronController

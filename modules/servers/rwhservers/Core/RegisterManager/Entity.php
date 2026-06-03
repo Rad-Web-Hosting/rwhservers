@@ -1,6 +1,6 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\Core\RegisterManager;
+namespace RWH\ProductsReseller\Server\rwhservers\Core\RegisterManager;
 
 /**
  * Description of Entity

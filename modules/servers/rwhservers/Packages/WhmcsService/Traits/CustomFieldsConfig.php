@@ -1,10 +1,10 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\Packages\WhmcsService\Traits;
+namespace RWH\ProductsReseller\Server\rwhservers\Packages\WhmcsService\Traits;
 
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\App\Packages\PackageManager;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Packages\WhmcsService\Config\Enum;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Packages\WhmcsService\Config\PackageConfiguration;
+use RWH\ProductsReseller\Server\rwhservers\Core\App\Packages\PackageManager;
+use RWH\ProductsReseller\Server\rwhservers\Packages\WhmcsService\Config\Enum;
+use RWH\ProductsReseller\Server\rwhservers\Packages\WhmcsService\Config\PackageConfiguration;
 use WHMCS\Database\Capsule;
 
 trait CustomFieldsConfig

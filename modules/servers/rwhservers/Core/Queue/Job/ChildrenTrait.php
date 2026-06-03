@@ -1,12 +1,12 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\Core\Queue\Job;
+namespace RWH\ProductsReseller\Server\rwhservers\Core\Queue\Job;
 
-use function ModulesGarden\ProductsReseller\Server\rwhservers\Core\Helper\queue;
+use function RWH\ProductsReseller\Server\rwhservers\Core\Helper\queue;
 
 /**
  * Trait ChildrenTrait
- * @package ModulesGarden\ProductsReseller\Server\rwhservers\Core\Queue\Children
+ * @package RWH\ProductsReseller\Server\rwhservers\Core\Queue\Children
  * @version 1.0.0
  */
 trait ChildrenTrait

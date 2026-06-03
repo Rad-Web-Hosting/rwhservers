@@ -1,8 +1,8 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Traits;
+namespace RWH\ProductsReseller\Server\rwhservers\Core\UI\Traits;
 
-use \ModulesGarden\ProductsReseller\Server\rwhservers\Core\Http\Request;
+use \RWH\ProductsReseller\Server\rwhservers\Core\Http\Request;
 
 /**
  * Adds methods to handle requests data
@@ -11,7 +11,7 @@ trait RequestObjectHandler
 {
     /**
      * request object variable
-     * @var \ModulesGarden\ProductsReseller\Server\rwhservers\Core\Http\Request
+     * @var \RWH\ProductsReseller\Server\rwhservers\Core\Http\Request
      */
     protected $request = null;
 

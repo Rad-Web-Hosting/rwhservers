@@ -1,7 +1,7 @@
 <?php
 
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\Submodules;
+namespace RWH\ProductsReseller\Server\rwhservers\Submodules;
 
 
 interface SSLSubmodule extends Submodule

@@ -1,15 +1,15 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\Submodules\Virtualizor;
+namespace RWH\ProductsReseller\Server\rwhservers\Submodules\Virtualizor;
 
-use ModulesGarden\ProductsReseller\Server\rwhservers\Calls\ServiceDetailsRequest;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Calls\ServiceGraphsRequest;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Calls\ServiceVncConsoleRequest;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\Configuration;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\HostingCustomField;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\ModuleConstants;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Helpers\Dispatcher;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Submodules\DefaultSubmodule;
+use RWH\ProductsReseller\Server\rwhservers\Calls\ServiceDetailsRequest;
+use RWH\ProductsReseller\Server\rwhservers\Calls\ServiceGraphsRequest;
+use RWH\ProductsReseller\Server\rwhservers\Calls\ServiceVncConsoleRequest;
+use RWH\ProductsReseller\Server\rwhservers\Core\Configuration;
+use RWH\ProductsReseller\Server\rwhservers\Core\HostingCustomField;
+use RWH\ProductsReseller\Server\rwhservers\Core\ModuleConstants;
+use RWH\ProductsReseller\Server\rwhservers\Helpers\Dispatcher;
+use RWH\ProductsReseller\Server\rwhservers\Submodules\DefaultSubmodule;
 
 
 class Virtualizor extends DefaultSubmodule
@@ -47,7 +47,7 @@ class Virtualizor extends DefaultSubmodule
                 [
                     "id" => $params['customfields'][HostingCustomField::SERVICE_ID],
                 ];
-            $class      = 'ModulesGarden\ProductsReseller\Server\rwhservers\Calls\\' . $requestClass;
+            $class      = 'RWH\ProductsReseller\Server\rwhservers\Calls\\' . $requestClass;
             $call       = new  $class(Configuration::create($params), $postfields);
             $result     = $call->process();
         }

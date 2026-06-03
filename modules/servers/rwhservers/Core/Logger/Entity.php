@@ -1,8 +1,8 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\Core\Logger;
+namespace RWH\ProductsReseller\Server\rwhservers\Core\Logger;
 
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\Models\Logger\Model as LoggerModel;
+use RWH\ProductsReseller\Server\rwhservers\Core\Models\Logger\Model as LoggerModel;
 use \Carbon\Carbon;
 
 /**

@@ -1,6 +1,6 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\Core;
+namespace RWH\ProductsReseller\Server\rwhservers\Core;
 
 /**
  * Description of Loader
@@ -25,7 +25,7 @@ class Loader
             if (strpos($className, $namespace) === 0)
             {
                 $className = str_replace("\\", DIRECTORY_SEPARATOR, $className);
-                $file      = str_replace("ModulesGarden" . DIRECTORY_SEPARATOR . "ProductsReseller" . DIRECTORY_SEPARATOR . "Server" . DIRECTORY_SEPARATOR . "rwhservers", $this->rootdir, $className) . '.php';
+                $file      = str_replace("RWH" . DIRECTORY_SEPARATOR . "ProductsReseller" . DIRECTORY_SEPARATOR . "Server" . DIRECTORY_SEPARATOR . "rwhservers", $this->rootdir, $className) . '.php';
 
                 if (file_exists($file))
                 {

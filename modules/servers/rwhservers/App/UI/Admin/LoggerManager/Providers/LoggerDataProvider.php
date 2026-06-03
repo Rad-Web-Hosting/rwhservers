@@ -1,10 +1,10 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\App\UI\Admin\LoggerManager\Providers;
+namespace RWH\ProductsReseller\Server\rwhservers\App\UI\Admin\LoggerManager\Providers;
 
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Interfaces\AdminArea;
-use \ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Widget\Forms\DataProviders\BaseModelDataProvider;
-use \ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\ResponseTemplates;
+use RWH\ProductsReseller\Server\rwhservers\Core\UI\Interfaces\AdminArea;
+use \RWH\ProductsReseller\Server\rwhservers\Core\UI\Widget\Forms\DataProviders\BaseModelDataProvider;
+use \RWH\ProductsReseller\Server\rwhservers\Core\UI\ResponseTemplates;
 
 /**
  * CategoryDataProvider
@@ -16,7 +16,7 @@ class LoggerDataProvider extends BaseModelDataProvider implements AdminArea
 
     public function __construct()
     {
-        parent::__construct('\ModulesGarden\ProductsReseller\Server\rwhservers\Core\Models\Logger\Model');
+        parent::__construct('\RWH\ProductsReseller\Server\rwhservers\Core\Models\Logger\Model');
     }
 
     public function delete()

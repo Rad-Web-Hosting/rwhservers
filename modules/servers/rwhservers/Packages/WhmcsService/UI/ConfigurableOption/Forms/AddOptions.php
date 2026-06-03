@@ -1,17 +1,17 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\Packages\WhmcsService\UI\ConfigurableOption\Forms;
+namespace RWH\ProductsReseller\Server\rwhservers\Packages\WhmcsService\UI\ConfigurableOption\Forms;
 
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\Traits\Lang;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Helpers\AlertTypesConstants;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Interfaces\AdminArea;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Widget\Forms\BaseForm;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Widget\Forms\Fields\Switcher;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Widget\Forms\FormConstants;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Packages\WhmcsService\Config\Enum;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Packages\WhmcsService\Config\PackageConfiguration;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Packages\WhmcsService\UI\ConfigurableOption\Providers\Options;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Packages\WhmcsService\Traits\ConfigurableOptionsConfig;
+use RWH\ProductsReseller\Server\rwhservers\Core\Traits\Lang;
+use RWH\ProductsReseller\Server\rwhservers\Core\UI\Helpers\AlertTypesConstants;
+use RWH\ProductsReseller\Server\rwhservers\Core\UI\Interfaces\AdminArea;
+use RWH\ProductsReseller\Server\rwhservers\Core\UI\Widget\Forms\BaseForm;
+use RWH\ProductsReseller\Server\rwhservers\Core\UI\Widget\Forms\Fields\Switcher;
+use RWH\ProductsReseller\Server\rwhservers\Core\UI\Widget\Forms\FormConstants;
+use RWH\ProductsReseller\Server\rwhservers\Packages\WhmcsService\Config\Enum;
+use RWH\ProductsReseller\Server\rwhservers\Packages\WhmcsService\Config\PackageConfiguration;
+use RWH\ProductsReseller\Server\rwhservers\Packages\WhmcsService\UI\ConfigurableOption\Providers\Options;
+use RWH\ProductsReseller\Server\rwhservers\Packages\WhmcsService\Traits\ConfigurableOptionsConfig;
 
 class AddOptions extends BaseForm implements AdminArea
 {

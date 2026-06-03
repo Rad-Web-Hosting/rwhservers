@@ -1,8 +1,8 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Traits;
+namespace RWH\ProductsReseller\Server\rwhservers\Core\UI\Traits;
 
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Helpers\ContainerElementsConstants;
+use RWH\ProductsReseller\Server\rwhservers\Core\UI\Helpers\ContainerElementsConstants;
 
 /**
  * Form Sections Elements related functions

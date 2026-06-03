@@ -1,13 +1,13 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\Core\Traits;
+namespace RWH\ProductsReseller\Server\rwhservers\Core\Traits;
 
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\ServiceLocator;
+use RWH\ProductsReseller\Server\rwhservers\Core\ServiceLocator;
 
 trait Lang
 {
     /**
-     * @var null|\ModulesGarden\ProductsReseller\Server\rwhservers\Core\Lang\Lang
+     * @var null|\RWH\ProductsReseller\Server\rwhservers\Core\Lang\Lang
      */
     protected $lang = null;
 

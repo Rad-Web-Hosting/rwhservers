@@ -1,6 +1,6 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\Core\CommandLine;
+namespace RWH\ProductsReseller\Server\rwhservers\Core\CommandLine;
 
 use Symfony\Component\Console\Input\InputInterface;
 use Symfony\Component\Console\Output\OutputInterface;
@@ -8,7 +8,7 @@ use Symfony\Component\Console\Style\SymfonyStyle;
 
 /**
  * Class Command
- * @package ModulesGarden\ProductsReseller\Server\rwhservers\Core\CommandLine
+ * @package RWH\ProductsReseller\Server\rwhservers\Core\CommandLine
  */
 class Command extends AbstractCommand
 {

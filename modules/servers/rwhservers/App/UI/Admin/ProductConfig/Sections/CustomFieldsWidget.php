@@ -1,13 +1,13 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\App\UI\Admin\ProductConfig\Sections;
+namespace RWH\ProductsReseller\Server\rwhservers\App\UI\Admin\ProductConfig\Sections;
 
-use ModulesGarden\ProductsReseller\Server\rwhservers\App\UI\Admin\CustomFields\Buttons\AddCustomFields;
-use ModulesGarden\ProductsReseller\Server\rwhservers\App\UI\Admin\ProductConfig\Providers\Config;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Helpers\AlertTypesConstants;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Interfaces\AdminArea;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Widget\Others\CustomFieldsWidget as CustomFieldsWidgetBase;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Packages\WhmcsService\UI\ConfigurableOption\Buttons\AddOptions;
+use RWH\ProductsReseller\Server\rwhservers\App\UI\Admin\CustomFields\Buttons\AddCustomFields;
+use RWH\ProductsReseller\Server\rwhservers\App\UI\Admin\ProductConfig\Providers\Config;
+use RWH\ProductsReseller\Server\rwhservers\Core\UI\Helpers\AlertTypesConstants;
+use RWH\ProductsReseller\Server\rwhservers\Core\UI\Interfaces\AdminArea;
+use RWH\ProductsReseller\Server\rwhservers\Core\UI\Widget\Others\CustomFieldsWidget as CustomFieldsWidgetBase;
+use RWH\ProductsReseller\Server\rwhservers\Packages\WhmcsService\UI\ConfigurableOption\Buttons\AddOptions;
 
 class CustomFieldsWidget extends CustomFieldsWidgetBase implements AdminArea
 {

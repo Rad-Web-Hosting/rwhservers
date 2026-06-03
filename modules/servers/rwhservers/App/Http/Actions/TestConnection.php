@@ -1,11 +1,11 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\App\Http\Actions;
+namespace RWH\ProductsReseller\Server\rwhservers\App\Http\Actions;
 
-use ModulesGarden\ProductsReseller\Server\rwhservers\Calls\TestConnectionRequest;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\App\Controllers\Instances\AddonController;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\Configuration;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\Traits\Lang;
+use RWH\ProductsReseller\Server\rwhservers\Calls\TestConnectionRequest;
+use RWH\ProductsReseller\Server\rwhservers\Core\App\Controllers\Instances\AddonController;
+use RWH\ProductsReseller\Server\rwhservers\Core\Configuration;
+use RWH\ProductsReseller\Server\rwhservers\Core\Traits\Lang;
 
 /**
  * Class MetaData

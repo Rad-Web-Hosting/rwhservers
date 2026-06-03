@@ -1,8 +1,8 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Traits;
+namespace RWH\ProductsReseller\Server\rwhservers\Core\UI\Traits;
 
-use function \ModulesGarden\ProductsReseller\Server\rwhservers\Core\Helper\di;
+use function \RWH\ProductsReseller\Server\rwhservers\Core\Helper\di;
 
 /**
  * WhmcsParams related functions
@@ -13,7 +13,7 @@ trait WhmcsParams
 {
     /**
      *
-     * @var type ModulesGarden\ProductsReseller\Server\rwhservers\Core\Helper\WhmcsParams
+     * @var type RWH\ProductsReseller\Server\rwhservers\Core\Helper\WhmcsParams
      */
     private $whmcsParams = null;
 

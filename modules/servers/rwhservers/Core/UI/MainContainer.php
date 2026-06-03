@@ -1,11 +1,11 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI;
+namespace RWH\ProductsReseller\Server\rwhservers\Core\UI;
 
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\Http\Request;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\DependencyInjection;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Builder\Context;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\Helper;
+use RWH\ProductsReseller\Server\rwhservers\Core\Http\Request;
+use RWH\ProductsReseller\Server\rwhservers\Core\DependencyInjection;
+use RWH\ProductsReseller\Server\rwhservers\Core\UI\Builder\Context;
+use RWH\ProductsReseller\Server\rwhservers\Core\Helper;
 
 /**
  * Description of Conteiner
@@ -48,7 +48,7 @@ class MainContainer extends Container
         {
             $element->setMainContainer($this);
             $this->{$container}[$id] = $element;
-            if ($element instanceof \ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Interfaces\AjaxElementInterface)
+            if ($element instanceof \RWH\ProductsReseller\Server\rwhservers\Core\UI\Interfaces\AjaxElementInterface)
             {
                 $this->ajaxElements[] = &$this->{$container}[$id];
             }
@@ -65,7 +65,7 @@ class MainContainer extends Container
     {
         if ($this->vueInstanceName === null)
         {
-            $randomGen             = new \ModulesGarden\ProductsReseller\Server\rwhservers\Core\Helper\RandomStringGenerator(32);
+            $randomGen             = new \RWH\ProductsReseller\Server\rwhservers\Core\Helper\RandomStringGenerator(32);
             $this->vueInstanceName = $randomGen->genRandomString('mc');
         }
 
@@ -156,7 +156,7 @@ class MainContainer extends Container
             if ($request->get('loadData', false) === $aElem->getId())
             {
                 $response = $aElem->returnAjaxData();
-                if ($response instanceof \ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Interfaces\ResponseInterface)
+                if ($response instanceof \RWH\ProductsReseller\Server\rwhservers\Core\UI\Interfaces\ResponseInterface)
                 {
                     return $response->getFormatedResponse();
                 }

@@ -1,6 +1,6 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\Core\App;
+namespace RWH\ProductsReseller\Server\rwhservers\Core\App;
 
 class LowLevelLog
 {
@@ -75,9 +75,9 @@ class LowLevelLog
         if (!$this->moduleName)
         {
             $className = trim(self::class, '\\');
-            if (strpos($className, 'ModulesGarden') === 0)
+            if (strpos($className, 'RWH') === 0)
             {
-                $pt1 = str_replace('ModulesGarden\\', '', $className);
+                $pt1 = str_replace('RWH\\', '', $className);
                 if (strpos($pt1, '\Core\App'))
                 {
                     $this->moduleName = substr($pt1, 0, strpos($pt1, '\Core\App'));

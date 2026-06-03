@@ -1,12 +1,12 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\App\Helpers;
+namespace RWH\ProductsReseller\Server\rwhservers\App\Helpers;
 
-use ModulesGarden\ProductsReseller\Server\rwhservers\App\Traits\HostingComponent;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\FileReader\Reader;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\Models\ProductSettings\Repository;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\ModuleConstants;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Packages\WhmcsService\Traits\AdminAreaServicePageHelper;
+use RWH\ProductsReseller\Server\rwhservers\App\Traits\HostingComponent;
+use RWH\ProductsReseller\Server\rwhservers\Core\FileReader\Reader;
+use RWH\ProductsReseller\Server\rwhservers\Core\Models\ProductSettings\Repository;
+use RWH\ProductsReseller\Server\rwhservers\Core\ModuleConstants;
+use RWH\ProductsReseller\Server\rwhservers\Packages\WhmcsService\Traits\AdminAreaServicePageHelper;
 
 /**
  * Description of PageController

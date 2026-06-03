@@ -1,10 +1,10 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Traits;
+namespace RWH\ProductsReseller\Server\rwhservers\Core\UI\Traits;
 
 /**
  * Adds methods to handle requests form data
- * Requires using \ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Traits\RequestObjectHandler
+ * Requires using \RWH\ProductsReseller\Server\rwhservers\Core\UI\Traits\RequestObjectHandler
  */
 trait RequestFormDataHandler
 {

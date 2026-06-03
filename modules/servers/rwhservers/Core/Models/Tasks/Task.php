@@ -1,8 +1,8 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\Core\Models\Tasks;
+namespace RWH\ProductsReseller\Server\rwhservers\Core\Models\Tasks;
 
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\Models\ExtendedEloquentModel;
+use RWH\ProductsReseller\Server\rwhservers\Core\Models\ExtendedEloquentModel;
 
 /**
  * Class Task
@@ -11,7 +11,7 @@ use ModulesGarden\ProductsReseller\Server\rwhservers\Core\Models\ExtendedEloquen
  * @property $model
  * @property $namespace
  * @property $rel_id
- * @package ModulesGarden\ProductsReseller\Server\rwhservers\Core\Models\Tasks
+ * @package RWH\ProductsReseller\Server\rwhservers\Core\Models\Tasks
  */
 class Task extends ExtendedEloquentModel
 {

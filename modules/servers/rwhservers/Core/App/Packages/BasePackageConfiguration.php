@@ -1,15 +1,15 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\Core\App\Packages;
+namespace RWH\ProductsReseller\Server\rwhservers\Core\App\Packages;
 
-use ModulesGarden\ProductsReseller\Server\rwhservers\App\Config\Packages\WhmcsService;
-use ModulesGarden\ProductsReseller\Server\rwhservers\App\Http\Actions\ConfigOptions;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Calls\ProductsListRequest;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\Configuration;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\Facades\Cache;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\Models\ProductSettings\Repository;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\Models\Whmcs\Product;
-use function ModulesGarden\ProductsReseller\Server\rwhservers\Core\Helper\sl;
+use RWH\ProductsReseller\Server\rwhservers\App\Config\Packages\WhmcsService;
+use RWH\ProductsReseller\Server\rwhservers\App\Http\Actions\ConfigOptions;
+use RWH\ProductsReseller\Server\rwhservers\Calls\ProductsListRequest;
+use RWH\ProductsReseller\Server\rwhservers\Core\Configuration;
+use RWH\ProductsReseller\Server\rwhservers\Core\Facades\Cache;
+use RWH\ProductsReseller\Server\rwhservers\Core\Models\ProductSettings\Repository;
+use RWH\ProductsReseller\Server\rwhservers\Core\Models\Whmcs\Product;
+use function RWH\ProductsReseller\Server\rwhservers\Core\Helper\sl;
 
 abstract class BasePackageConfiguration
 {
@@ -68,7 +68,7 @@ abstract class BasePackageConfiguration
 
     public function getAppPackageConfig($packageName = null)
     {
-        $appConfigClassName = '\ModulesGarden\ProductsReseller\Server\rwhservers\App\Config\Packages\\' . $packageName;
+        $appConfigClassName = '\RWH\ProductsReseller\Server\rwhservers\App\Config\Packages\\' . $packageName;
         if (!class_exists($appConfigClassName) || !is_subclass_of($appConfigClassName, AppPackageConfiguration::class)
             || !defined($appConfigClassName . '::APP_CONFIGURATION'))
         {

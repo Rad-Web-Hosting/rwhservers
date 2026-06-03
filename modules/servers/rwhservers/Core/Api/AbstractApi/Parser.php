@@ -1,8 +1,8 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\Core\Api\AbstractApi;
+namespace RWH\ProductsReseller\Server\rwhservers\Core\Api\AbstractApi;
 
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\Interfaces\CurlParser;
+use RWH\ProductsReseller\Server\rwhservers\Core\Interfaces\CurlParser;
 
 /**
  * Description of Parser

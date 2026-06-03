@@ -1,11 +1,11 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\Core\SL\Data;
+namespace RWH\ProductsReseller\Server\rwhservers\Core\SL\Data;
 
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\SL\Configuration;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\SL\Register;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\SL\Rewrite;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\SL\InterfaceConfig;
+use RWH\ProductsReseller\Server\rwhservers\Core\SL\Configuration;
+use RWH\ProductsReseller\Server\rwhservers\Core\SL\Register;
+use RWH\ProductsReseller\Server\rwhservers\Core\SL\Rewrite;
+use RWH\ProductsReseller\Server\rwhservers\Core\SL\InterfaceConfig;
 
 /**
  * @author Rafał Ossowski <rafal.os@modulesgarden.com>

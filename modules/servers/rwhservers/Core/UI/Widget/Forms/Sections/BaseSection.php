@@ -1,8 +1,8 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Widget\Forms\Sections;
+namespace RWH\ProductsReseller\Server\rwhservers\Core\UI\Widget\Forms\Sections;
 
-use \ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Builder\BaseContainer;
+use \RWH\ProductsReseller\Server\rwhservers\Core\UI\Builder\BaseContainer;
 
 /**
  * Base Form Section controler
@@ -11,10 +11,10 @@ use \ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Builder\BaseContai
  */
 class BaseSection extends BaseContainer
 {
-    use \ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Traits\Fields;
-    use \ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Traits\Sections;
-    use \ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Traits\Buttons;
-    use \ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Traits\Section;
+    use \RWH\ProductsReseller\Server\rwhservers\Core\UI\Traits\Fields;
+    use \RWH\ProductsReseller\Server\rwhservers\Core\UI\Traits\Sections;
+    use \RWH\ProductsReseller\Server\rwhservers\Core\UI\Traits\Buttons;
+    use \RWH\ProductsReseller\Server\rwhservers\Core\UI\Traits\Section;
 
     protected $id = 'baseSection';
     protected $name = 'baseSection';

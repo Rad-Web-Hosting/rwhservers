@@ -1,11 +1,11 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\App\UI\Admin\LoggerManager\Modals;
+namespace RWH\ProductsReseller\Server\rwhservers\App\UI\Admin\LoggerManager\Modals;
 
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Interfaces\AdminArea;
-use \ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Widget\Modals\BaseModal;
+use RWH\ProductsReseller\Server\rwhservers\Core\UI\Interfaces\AdminArea;
+use \RWH\ProductsReseller\Server\rwhservers\Core\UI\Widget\Modals\BaseModal;
 
-use \ModulesGarden\ProductsReseller\Server\rwhservers\App\UI\Admin\LoggerManager\Forms\DeleteAllLoggerForm;
+use \RWH\ProductsReseller\Server\rwhservers\App\UI\Admin\LoggerManager\Forms\DeleteAllLoggerForm;
 
 /**
  * DOE AddCategoryModal controler

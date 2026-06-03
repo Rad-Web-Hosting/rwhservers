@@ -1,10 +1,10 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\App\Traits;
+namespace RWH\ProductsReseller\Server\rwhservers\App\Traits;
 
 
 
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\Models\Whmcs\Hosting;
+use RWH\ProductsReseller\Server\rwhservers\Core\Models\Whmcs\Hosting;
 
 /**
  * HostingComponent trait

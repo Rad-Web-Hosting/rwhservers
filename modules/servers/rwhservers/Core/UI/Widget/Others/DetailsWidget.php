@@ -1,11 +1,11 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Widget\Others;
+namespace RWH\ProductsReseller\Server\rwhservers\Core\UI\Widget\Others;
 
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\Traits\Lang;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Builder\BaseContainer;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Interfaces\AjaxElementInterface;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\ResponseTemplates\RawDataJsonResponse;
+use RWH\ProductsReseller\Server\rwhservers\Core\Traits\Lang;
+use RWH\ProductsReseller\Server\rwhservers\Core\UI\Builder\BaseContainer;
+use RWH\ProductsReseller\Server\rwhservers\Core\UI\Interfaces\AjaxElementInterface;
+use RWH\ProductsReseller\Server\rwhservers\Core\UI\ResponseTemplates\RawDataJsonResponse;
 
 /**
  * Class DetailsWidget

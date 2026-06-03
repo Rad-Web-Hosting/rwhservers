@@ -1,6 +1,6 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\Core\Interfaces;
+namespace RWH\ProductsReseller\Server\rwhservers\Core\Interfaces;
 
 /**
  *
@@ -11,7 +11,7 @@ interface CacheManagerInterface
     /**
      * @param string $key
      * @return $this
-     * @throws \ModulesGarden\ProductsReseller\Server\rwhservers\Core\HandlerError\Exceptions\MGModuleException
+     * @throws \RWH\ProductsReseller\Server\rwhservers\Core\HandlerError\Exceptions\MGModuleException
      */
     public function setKey($key = 'default');
 
@@ -28,31 +28,31 @@ interface CacheManagerInterface
 
     /**
      * @return mixed
-     * @throws \ModulesGarden\ProductsReseller\Server\rwhservers\Core\HandlerError\Exceptions\MGModuleException
+     * @throws \RWH\ProductsReseller\Server\rwhservers\Core\HandlerError\Exceptions\MGModuleException
      */
     public function getData();
 
     /**
      * @return $this
-     * @throws \ModulesGarden\ProductsReseller\Server\rwhservers\Core\HandlerError\Exceptions\MGModuleException
+     * @throws \RWH\ProductsReseller\Server\rwhservers\Core\HandlerError\Exceptions\MGModuleException
      */
     public function save();
 
     /**
      * @return $this
-     * @throws \ModulesGarden\ProductsReseller\Server\rwhservers\Core\HandlerError\Exceptions\MGModuleException
+     * @throws \RWH\ProductsReseller\Server\rwhservers\Core\HandlerError\Exceptions\MGModuleException
      */
     public function remove();
 
     /**
      * @return $this
-     * @throws \ModulesGarden\ProductsReseller\Server\rwhservers\Core\HandlerError\Exceptions\MGModuleException
+     * @throws \RWH\ProductsReseller\Server\rwhservers\Core\HandlerError\Exceptions\MGModuleException
      */
     public function clearAll();
 
     /**
      * @return type
-     * @throws \ModulesGarden\ProductsReseller\Server\rwhservers\Core\HandlerError\Exceptions\MGModuleException
+     * @throws \RWH\ProductsReseller\Server\rwhservers\Core\HandlerError\Exceptions\MGModuleException
      */
     public function exist();
 }

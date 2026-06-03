@@ -1,14 +1,14 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\App\UI\Admin\CustomFields\Forms;
+namespace RWH\ProductsReseller\Server\rwhservers\App\UI\Admin\CustomFields\Forms;
 
-use ModulesGarden\ProductsReseller\Server\rwhservers\App\UI\Admin\CustomFields\Providers\CustomFields;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\Traits\Lang;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Helpers\AlertTypesConstants;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Interfaces\AdminArea;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Widget\Forms\BaseForm;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Widget\Forms\Fields\Switcher;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Widget\Forms\FormConstants;
+use RWH\ProductsReseller\Server\rwhservers\App\UI\Admin\CustomFields\Providers\CustomFields;
+use RWH\ProductsReseller\Server\rwhservers\Core\Traits\Lang;
+use RWH\ProductsReseller\Server\rwhservers\Core\UI\Helpers\AlertTypesConstants;
+use RWH\ProductsReseller\Server\rwhservers\Core\UI\Interfaces\AdminArea;
+use RWH\ProductsReseller\Server\rwhservers\Core\UI\Widget\Forms\BaseForm;
+use RWH\ProductsReseller\Server\rwhservers\Core\UI\Widget\Forms\Fields\Switcher;
+use RWH\ProductsReseller\Server\rwhservers\Core\UI\Widget\Forms\FormConstants;
 
 class AddCustomFields extends BaseForm implements AdminArea
 {

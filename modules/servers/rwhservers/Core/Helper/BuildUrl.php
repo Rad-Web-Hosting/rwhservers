@@ -1,9 +1,9 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\Core\Helper;
+namespace RWH\ProductsReseller\Server\rwhservers\Core\Helper;
 
-use \ModulesGarden\ProductsReseller\Server\rwhservers\Core\ServiceLocator;
-use \ModulesGarden\ProductsReseller\Server\rwhservers\Core\App\Controllers\Instances\Addon\Config;
+use \RWH\ProductsReseller\Server\rwhservers\Core\ServiceLocator;
+use \RWH\ProductsReseller\Server\rwhservers\Core\App\Controllers\Instances\Addon\Config;
 
 /**
  * Description of BuildUrl
@@ -84,7 +84,7 @@ class BuildUrl
 
     public static function isCustomIntegrationCss()
     {
-        $modulePath      = \ModulesGarden\ProductsReseller\Server\rwhservers\Core\ModuleConstants::getFullPath();
+        $modulePath      = \RWH\ProductsReseller\Server\rwhservers\Core\ModuleConstants::getFullPath();
         $integrationPath = $modulePath . DIRECTORY_SEPARATOR . 'App' . DIRECTORY_SEPARATOR . 'UI' . DIRECTORY_SEPARATOR
                            . (isAdmin() ? 'Admin' : 'Client') . DIRECTORY_SEPARATOR . 'Templates' . DIRECTORY_SEPARATOR . 'assets'
                            . DIRECTORY_SEPARATOR . 'css' . DIRECTORY_SEPARATOR . 'integration.css';
@@ -94,7 +94,7 @@ class BuildUrl
 
     public static function isCustomModuleCss()
     {
-        $modulePath      = \ModulesGarden\ProductsReseller\Server\rwhservers\Core\ModuleConstants::getFullPath();
+        $modulePath      = \RWH\ProductsReseller\Server\rwhservers\Core\ModuleConstants::getFullPath();
         $integrationPath = $modulePath . DIRECTORY_SEPARATOR . 'App' . DIRECTORY_SEPARATOR . 'UI' . DIRECTORY_SEPARATOR
                            . (isAdmin() ? 'Admin' : 'Client') . DIRECTORY_SEPARATOR . 'Templates' . DIRECTORY_SEPARATOR . 'assets'
                            . DIRECTORY_SEPARATOR . 'css' . DIRECTORY_SEPARATOR . 'module_styles.css';
@@ -107,7 +107,7 @@ class BuildUrl
 
         return 'servers';
 
-        if (strpos(trim(self::class, '\\'), 'ModulesGarden\Servers') === 0)
+        if (strpos(trim(self::class, '\\'), 'RWH\Servers') === 0)
         {
             return 'servers';
         }

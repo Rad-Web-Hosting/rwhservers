@@ -1,18 +1,18 @@
 <?php
 
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Widget\Sidebar;
+namespace RWH\ProductsReseller\Server\rwhservers\Core\UI\Widget\Sidebar;
 
-use \ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\ResponseTemplates;
+use \RWH\ProductsReseller\Server\rwhservers\Core\UI\ResponseTemplates;
 
 /**
  * Description of SidebarAjax
  *
  * @author Sławomir Miśkowicz <slawomir@modulesgardne.com>
  */
-class SidebarAjax extends Sidebar implements \ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Interfaces\AjaxElementInterface
+class SidebarAjax extends Sidebar implements \RWH\ProductsReseller\Server\rwhservers\Core\UI\Interfaces\AjaxElementInterface
 {
-    use \ModulesGarden\ProductsReseller\Server\rwhservers\Core\Traits\Lang;
+    use \RWH\ProductsReseller\Server\rwhservers\Core\Traits\Lang;
 
     protected $id = 'sidebarAjax';
     protected $name = 'sidebarAjax';
@@ -32,7 +32,7 @@ class SidebarAjax extends Sidebar implements \ModulesGarden\ProductsReseller\Ser
 
     /**
      * do not overwrite this function
-     * @return type \ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\ResponseTemplates\RawDataJsonResponse
+     * @return type \RWH\ProductsReseller\Server\rwhservers\Core\UI\ResponseTemplates\RawDataJsonResponse
      */
     public function returnAjaxData()
     {

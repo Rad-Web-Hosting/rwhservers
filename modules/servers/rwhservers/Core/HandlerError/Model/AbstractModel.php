@@ -1,6 +1,6 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\Core\HandlerError\Model;
+namespace RWH\ProductsReseller\Server\rwhservers\Core\HandlerError\Model;
 
 /**
  * Description of AbstractModel

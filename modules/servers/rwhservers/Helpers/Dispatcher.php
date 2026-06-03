@@ -1,10 +1,10 @@
 <?php
 
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\Helpers;
+namespace RWH\ProductsReseller\Server\rwhservers\Helpers;
 
 
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\ModuleConstants;
+use RWH\ProductsReseller\Server\rwhservers\Core\ModuleConstants;
 
 class Dispatcher
 {

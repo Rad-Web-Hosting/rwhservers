@@ -1,8 +1,8 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\Core\DependencyInjection;
+namespace RWH\ProductsReseller\Server\rwhservers\Core\DependencyInjection;
 
-use \ModulesGarden\ProductsReseller\Server\rwhservers\Core\SL\Data\DataSL;
+use \RWH\ProductsReseller\Server\rwhservers\Core\SL\Data\DataSL;
 
 class Builder
 {

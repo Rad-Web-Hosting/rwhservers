@@ -1,20 +1,20 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Widget\DataTable\DataProviders;
+namespace RWH\ProductsReseller\Server\rwhservers\Core\UI\Widget\DataTable\DataProviders;
 
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\Http\Request;
+use RWH\ProductsReseller\Server\rwhservers\Core\Http\Request;
 
 /**
  *
  */
 abstract class DataProvider
 {
-    const FILTR_BY_DATE      = '\ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Widget\DataTable\Filters\Date';
-    const FILTR_BY_RAGE      = '\ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Widget\DataTable\Filters\Rage';
-    const FILTR_BY_RAGE_DATE = '\ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Widget\DataTable\Filters\RageDate';
-    const FILTR_BY_SELECT    = '\ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Widget\DataTable\Filters\Select';
-    const FILTR_BY_TEXT      = '\ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Widget\DataTable\Filters\Text';
-    const FILTR_BY_YESNO     = '\ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Widget\DataTable\Filters\YesNo';
+    const FILTR_BY_DATE      = '\RWH\ProductsReseller\Server\rwhservers\Core\UI\Widget\DataTable\Filters\Date';
+    const FILTR_BY_RAGE      = '\RWH\ProductsReseller\Server\rwhservers\Core\UI\Widget\DataTable\Filters\Rage';
+    const FILTR_BY_RAGE_DATE = '\RWH\ProductsReseller\Server\rwhservers\Core\UI\Widget\DataTable\Filters\RageDate';
+    const FILTR_BY_SELECT    = '\RWH\ProductsReseller\Server\rwhservers\Core\UI\Widget\DataTable\Filters\Select';
+    const FILTR_BY_TEXT      = '\RWH\ProductsReseller\Server\rwhservers\Core\UI\Widget\DataTable\Filters\Text';
+    const FILTR_BY_YESNO     = '\RWH\ProductsReseller\Server\rwhservers\Core\UI\Widget\DataTable\Filters\YesNo';
     const SORT_ASC           = 'ASC';
     const SORT_DESC          = 'DESC';
     protected $limit = 10;

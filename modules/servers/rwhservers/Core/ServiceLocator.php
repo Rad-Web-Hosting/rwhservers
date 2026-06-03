@@ -1,12 +1,12 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\Core;
+namespace RWH\ProductsReseller\Server\rwhservers\Core;
 
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\DependencyInjection\DependencyInjection;
+use RWH\ProductsReseller\Server\rwhservers\Core\DependencyInjection\DependencyInjection;
 
 /**
  * Class ServiceLocator
- * @package ModulesGarden\ProductsReseller\Server\rwhservers\Core
+ * @package RWH\ProductsReseller\Server\rwhservers\Core
  * @TODO remove that class //MM
  */
 class ServiceLocator extends DependencyInjection

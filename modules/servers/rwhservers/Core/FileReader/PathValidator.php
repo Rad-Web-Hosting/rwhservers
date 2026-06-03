@@ -1,6 +1,6 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\Core\FileReader;
+namespace RWH\ProductsReseller\Server\rwhservers\Core\FileReader;
 
 /**
  * Wrapper for files and directories validation methods

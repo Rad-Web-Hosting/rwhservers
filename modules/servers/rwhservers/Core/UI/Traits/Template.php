@@ -1,10 +1,10 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Traits;
+namespace RWH\ProductsReseller\Server\rwhservers\Core\UI\Traits;
 
-use \ModulesGarden\ProductsReseller\Server\rwhservers\Core\ModuleConstants;
-use \ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Helpers\TemplateConstants;
-use \ModulesGarden\ProductsReseller\Server\rwhservers\Core\Helper;
+use \RWH\ProductsReseller\Server\rwhservers\Core\ModuleConstants;
+use \RWH\ProductsReseller\Server\rwhservers\Core\UI\Helpers\TemplateConstants;
+use \RWH\ProductsReseller\Server\rwhservers\Core\Helper;
 
 trait Template
 {
@@ -94,15 +94,15 @@ trait Template
     {
         $class = get_class($this);
         $base  = $isCore = null;
-        if (str_contains($class, 'ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\\'))
+        if (str_contains($class, 'RWH\ProductsReseller\Server\rwhservers\Core\UI\\'))
         {
-            $base   = str_replace('ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\\', '', trim($class, '\\'));
+            $base   = str_replace('RWH\ProductsReseller\Server\rwhservers\Core\UI\\', '', trim($class, '\\'));
             $isCore = true;
         }
 
-        if (str_contains($class, 'ModulesGarden\ProductsReseller\Server\rwhservers\App\UI\\'))
+        if (str_contains($class, 'RWH\ProductsReseller\Server\rwhservers\App\UI\\'))
         {
-            $base = str_replace('ModulesGarden\ProductsReseller\Server\rwhservers\App\UI\\', '', trim($class, '\\'));
+            $base = str_replace('RWH\ProductsReseller\Server\rwhservers\App\UI\\', '', trim($class, '\\'));
         }
 
         if (!$base)
@@ -170,7 +170,7 @@ trait Template
             $parent = get_parent_class($this);
             if ($parent)
             {
-                $new = \ModulesGarden\ProductsReseller\Server\rwhservers\Core\Helper\di($parent, null, true);
+                $new = \RWH\ProductsReseller\Server\rwhservers\Core\Helper\di($parent, null, true);
                 if ($new)
                 {
                     $this->templateName = $new->getTemplateName();

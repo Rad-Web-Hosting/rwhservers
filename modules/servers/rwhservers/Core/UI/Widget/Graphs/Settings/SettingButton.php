@@ -1,8 +1,8 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Widget\Graphs\Settings;
+namespace RWH\ProductsReseller\Server\rwhservers\Core\UI\Widget\Graphs\Settings;
 
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Widget\Buttons\ButtonDatatableModalContextLang;
+use RWH\ProductsReseller\Server\rwhservers\Core\UI\Widget\Buttons\ButtonDatatableModalContextLang;
 
 /**
  * Description of SettingButton

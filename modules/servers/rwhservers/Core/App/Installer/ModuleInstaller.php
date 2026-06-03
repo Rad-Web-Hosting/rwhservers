@@ -1,10 +1,10 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\Core\App\Installer;
+namespace RWH\ProductsReseller\Server\rwhservers\Core\App\Installer;
 
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\App\Packages\PackageManager;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\DependencyInjection;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\ModuleConstants;
+use RWH\ProductsReseller\Server\rwhservers\Core\App\Packages\PackageManager;
+use RWH\ProductsReseller\Server\rwhservers\Core\DependencyInjection;
+use RWH\ProductsReseller\Server\rwhservers\Core\ModuleConstants;
 
 class ModuleInstaller
 {

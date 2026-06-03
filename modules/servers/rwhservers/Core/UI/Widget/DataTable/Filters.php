@@ -1,6 +1,6 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Widget\DataTable;
+namespace RWH\ProductsReseller\Server\rwhservers\Core\UI\Widget\DataTable;
 
 /**
  * Description of Filters

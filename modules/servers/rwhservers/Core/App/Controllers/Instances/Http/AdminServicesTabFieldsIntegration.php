@@ -1,9 +1,9 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\Core\App\Controllers\Instances\Http;
+namespace RWH\ProductsReseller\Server\rwhservers\Core\App\Controllers\Instances\Http;
 
-use \ModulesGarden\ProductsReseller\Server\rwhservers\Core\App\Controllers\Interfaces\AdminArea;
-use \ModulesGarden\ProductsReseller\Server\rwhservers\Core\App\Controllers\Instances\HttpController;
+use \RWH\ProductsReseller\Server\rwhservers\Core\App\Controllers\Interfaces\AdminArea;
+use \RWH\ProductsReseller\Server\rwhservers\Core\App\Controllers\Instances\HttpController;
 
 class AdminServicesTabFieldsIntegration extends HttpController implements AdminArea
 {
@@ -25,7 +25,7 @@ class AdminServicesTabFieldsIntegration extends HttpController implements AdminA
 
     public function resolveResponse()
     {
-        if ($this->controllerResult instanceof \ModulesGarden\ProductsReseller\Server\rwhservers\Core\Http\Response)
+        if ($this->controllerResult instanceof \RWH\ProductsReseller\Server\rwhservers\Core\Http\Response)
         {
             $this->controllerResult->setForceHtml();
         }

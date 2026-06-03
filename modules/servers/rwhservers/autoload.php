@@ -1,3 +1,3 @@
 <?php
 require_once "Loader.php";
-return new \ModulesGarden\ProductsReseller\Server\rwhservers\Loader();
+return new \RWH\ProductsReseller\Server\rwhservers\Loader();

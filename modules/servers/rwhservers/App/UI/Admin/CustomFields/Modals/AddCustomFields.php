@@ -1,11 +1,11 @@
 <?php
 
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\App\UI\Admin\CustomFields\Modals;
+namespace RWH\ProductsReseller\Server\rwhservers\App\UI\Admin\CustomFields\Modals;
 
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Interfaces\AdminArea;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Widget\Modals\BaseEditModal;
-use ModulesGarden\ProductsReseller\Server\rwhservers\App\UI\Admin\CustomFields\Forms\AddCustomFields as AddCustomFieldsForm;
+use RWH\ProductsReseller\Server\rwhservers\Core\UI\Interfaces\AdminArea;
+use RWH\ProductsReseller\Server\rwhservers\Core\UI\Widget\Modals\BaseEditModal;
+use RWH\ProductsReseller\Server\rwhservers\App\UI\Admin\CustomFields\Forms\AddCustomFields as AddCustomFieldsForm;
 
 class AddCustomFields extends BaseEditModal implements AdminArea
 {

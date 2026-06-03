@@ -1,8 +1,8 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\Core\App\Controllers\AppControllers;
+namespace RWH\ProductsReseller\Server\rwhservers\Core\App\Controllers\AppControllers;
 
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\App\Controllers\Interfaces\AppController;
+use RWH\ProductsReseller\Server\rwhservers\Core\App\Controllers\Interfaces\AppController;
 
 class Api implements AppController
 {

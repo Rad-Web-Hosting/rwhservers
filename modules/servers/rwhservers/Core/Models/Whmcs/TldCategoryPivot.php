@@ -1,6 +1,6 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\Core\Models\Whmcs;
+namespace RWH\ProductsReseller\Server\rwhservers\Core\Models\Whmcs;
 
 use \Illuminate\Database\Eloquent\Model as EloquentModel;
 
@@ -53,11 +53,11 @@ class TldCategoryPivot extends EloquentModel
 
     public function tld()
     {
-        return $this->hasOne('ModulesGarden\ProductsReseller\Server\rwhservers\Core\Models\Whmcs\Tld', 'tld_id');
+        return $this->hasOne('RWH\ProductsReseller\Server\rwhservers\Core\Models\Whmcs\Tld', 'tld_id');
     }
 
     public function category()
     {
-        return $this->hasOne('ModulesGarden\ProductsReseller\Server\rwhservers\Core\Models\Whmcs\TldCategory', 'tld_id');
+        return $this->hasOne('RWH\ProductsReseller\Server\rwhservers\Core\Models\Whmcs\TldCategory', 'tld_id');
     }
 }

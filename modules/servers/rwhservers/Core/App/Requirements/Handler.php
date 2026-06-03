@@ -1,6 +1,6 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\Core\App\Requirements;
+namespace RWH\ProductsReseller\Server\rwhservers\Core\App\Requirements;
 
 /**
  * Description of Handler
@@ -9,7 +9,7 @@ namespace ModulesGarden\ProductsReseller\Server\rwhservers\Core\App\Requirements
  */
 abstract class Handler
 {
-    use \ModulesGarden\ProductsReseller\Server\rwhservers\Core\Traits\Lang;
+    use \RWH\ProductsReseller\Server\rwhservers\Core\Traits\Lang;
 
     protected $unfulfilledRequirements = [];
 

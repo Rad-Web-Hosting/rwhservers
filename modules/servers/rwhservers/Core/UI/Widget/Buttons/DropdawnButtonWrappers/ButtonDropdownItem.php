@@ -1,15 +1,15 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Widget\Buttons\DropdawnButtonWrappers;
+namespace RWH\ProductsReseller\Server\rwhservers\Core\UI\Widget\Buttons\DropdawnButtonWrappers;
 
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Interfaces\DropdownItemInterface;
+use RWH\ProductsReseller\Server\rwhservers\Core\UI\Interfaces\DropdownItemInterface;
 
 /**
  * A button in dropdawn buttons list
  *
  * @author Sławomir Miśkowicz <slawomir@modulesgarden.com>
  */
-class ButtonDropdownItem extends \ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Widget\Buttons\ButtonModal
+class ButtonDropdownItem extends \RWH\ProductsReseller\Server\rwhservers\Core\UI\Widget\Buttons\ButtonModal
 {
     protected $id = 'duttonDropdownItem';
     protected $class = ['lu-dropdown__link'];

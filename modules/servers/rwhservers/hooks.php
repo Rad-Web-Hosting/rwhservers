@@ -14,4 +14,4 @@ if($script === 'pop.php' || $script === 'pipe.php'|| $script === "viewinvoice.ph
 }
 
 require_once __DIR__ . DIRECTORY_SEPARATOR . 'Core' . DIRECTORY_SEPARATOR . 'Bootstrap.php';
-\ModulesGarden\ProductsReseller\Server\rwhservers\Core\Hook\HookManager::create(__DIR__);
+\RWH\ProductsReseller\Server\rwhservers\Core\Hook\HookManager::create(__DIR__);

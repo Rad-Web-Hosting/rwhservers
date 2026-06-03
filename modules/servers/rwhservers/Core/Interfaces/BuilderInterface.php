@@ -1,6 +1,6 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\Core\Interfaces;
+namespace RWH\ProductsReseller\Server\rwhservers\Core\Interfaces;
 
 /**
  *
@@ -29,7 +29,7 @@ interface BuilderInterface
     public function getType();
 
     /**
-     * @return \ModulesGarden\ProductsReseller\Server\rwhservers\Core\DI\Objects\DiConteiner|null
+     * @return \RWH\ProductsReseller\Server\rwhservers\Core\DI\Objects\DiConteiner|null
      */
     public function findConteiner($name);
 

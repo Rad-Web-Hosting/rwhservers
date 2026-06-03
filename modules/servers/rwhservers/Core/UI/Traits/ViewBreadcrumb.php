@@ -1,6 +1,6 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Traits;
+namespace RWH\ProductsReseller\Server\rwhservers\Core\UI\Traits;
 
 /**
  * View Breadcrumb related functions
@@ -13,7 +13,7 @@ trait ViewBreadcrumb
 
     public function initBreadcrumbs()
     {
-        $this->breadcrumbs = new \ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Helpers\BreadcrumbsHandler();
+        $this->breadcrumbs = new \RWH\ProductsReseller\Server\rwhservers\Core\UI\Helpers\BreadcrumbsHandler();
     }
 
     public function getBreadcrumbs()

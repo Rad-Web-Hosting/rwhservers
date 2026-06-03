@@ -1,10 +1,10 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\Core\App\Controllers\Instances\Http;
+namespace RWH\ProductsReseller\Server\rwhservers\Core\App\Controllers\Instances\Http;
 
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\App\Controllers\Interfaces\ClientArea;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\App\Controllers\Instances\HttpController;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\Hook\InternalHooksWrapper;
+use RWH\ProductsReseller\Server\rwhservers\Core\App\Controllers\Interfaces\ClientArea;
+use RWH\ProductsReseller\Server\rwhservers\Core\App\Controllers\Instances\HttpController;
+use RWH\ProductsReseller\Server\rwhservers\Core\Hook\InternalHooksWrapper;
 
 class ClientPageController extends HttpController implements ClientArea
 {

@@ -1,12 +1,12 @@
 <?php
 
-use ModulesGarden\ProductsReseller\Server\rwhservers\App\Http\Actions\ChangePassword;
-use ModulesGarden\ProductsReseller\Server\rwhservers\App\Http\Actions\TerminateAccount;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\HostingCustomField;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\Models\ProductSettings\Repository;
+use RWH\ProductsReseller\Server\rwhservers\App\Http\Actions\ChangePassword;
+use RWH\ProductsReseller\Server\rwhservers\App\Http\Actions\TerminateAccount;
+use RWH\ProductsReseller\Server\rwhservers\Core\HostingCustomField;
+use RWH\ProductsReseller\Server\rwhservers\Core\Models\ProductSettings\Repository;
 use WHMCS\Product\Product;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\App\AppContext;
-use function ModulesGarden\ProductsReseller\Server\rwhservers\Core\Helper\sl;
+use RWH\ProductsReseller\Server\rwhservers\Core\App\AppContext;
+use function RWH\ProductsReseller\Server\rwhservers\Core\Helper\sl;
 
 if (!defined("WHMCS"))
 {
@@ -21,7 +21,7 @@ if (!defined('DS'))
 require_once __DIR__ . DIRECTORY_SEPARATOR . 'Core' . DIRECTORY_SEPARATOR . 'WhmcsErrorIntegration.php';
 
 include_once dirname(__FILE__) . DIRECTORY_SEPARATOR . 'Core' . DIRECTORY_SEPARATOR . "Loader.php";
-new \ModulesGarden\ProductsReseller\Server\rwhservers\Core\Loader(__DIR__);
+new \RWH\ProductsReseller\Server\rwhservers\Core\Loader(__DIR__);
 
 //Submodule Actions
 if (file_exists(__DIR__ . DIRECTORY_SEPARATOR . "storage" . DIRECTORY_SEPARATOR . "app" . DIRECTORY_SEPARATOR . "GeneratedFunctions.php"))
@@ -69,7 +69,7 @@ function rwhservers_CreateAccount(array $params): string
     }
     try
     {
-        $createAccount = new \ModulesGarden\ProductsReseller\Server\rwhservers\App\Http\Actions\CreateAccount($params);
+        $createAccount = new \RWH\ProductsReseller\Server\rwhservers\App\Http\Actions\CreateAccount($params);
         return $createAccount->process();
     }
     catch (\Exception $e)
@@ -97,7 +97,7 @@ function rwhservers_SuspendAccount(array $params): string
     }
     try
     {
-        return (new \ModulesGarden\ProductsReseller\Server\rwhservers\App\Http\Actions\SuspendAccount($params))->process();
+        return (new \RWH\ProductsReseller\Server\rwhservers\App\Http\Actions\SuspendAccount($params))->process();
     }
     catch (\Exception $e)
     {
@@ -124,7 +124,7 @@ function rwhservers_UnsuspendAccount(array $params): string
     }
     try
     {
-        return (new \ModulesGarden\ProductsReseller\Server\rwhservers\App\Http\Actions\UnsuspendAccount($params))->process();
+        return (new \RWH\ProductsReseller\Server\rwhservers\App\Http\Actions\UnsuspendAccount($params))->process();
     }
     catch (\Exception $e)
     {
@@ -182,7 +182,7 @@ function rwhservers_ChangePackage(array $params): string
     }
     try
     {
-        return (new \ModulesGarden\ProductsReseller\Server\rwhservers\App\Http\Actions\ChangePackage($params))->process();
+        return (new \RWH\ProductsReseller\Server\rwhservers\App\Http\Actions\ChangePackage($params))->process();
     }
     catch (\Exception $e)
     {
@@ -210,7 +210,7 @@ function rwhservers_Renew(array $params): string
     }
     try
     {
-        return (new \ModulesGarden\ProductsReseller\Server\rwhservers\App\Http\Actions\Renew($params))->process();
+        return (new \RWH\ProductsReseller\Server\rwhservers\App\Http\Actions\Renew($params))->process();
     }
     catch (\Exception $e)
     {
@@ -265,7 +265,7 @@ function rwhservers_AdminServicesTabFields(array $params)
 
     try
     {
-        return (new \ModulesGarden\ProductsReseller\Server\rwhservers\App\Http\Actions\AdminServicesTabFields($params))->process();
+        return (new \RWH\ProductsReseller\Server\rwhservers\App\Http\Actions\AdminServicesTabFields($params))->process();
     }
     catch (\Exception $e)
     {
@@ -278,7 +278,7 @@ function rwhservers_AdminServicesTabFields(array $params)
         );
         $lang = sl('lang');
         return [
-            'templatefile' => \ModulesGarden\ProductsReseller\Server\rwhservers\Helpers\Dispatcher::errorTemplate(),
+            'templatefile' => \RWH\ProductsReseller\Server\rwhservers\Helpers\Dispatcher::errorTemplate(),
             'vars'         => [
                 'MGLANG' => $lang,
                 'error'  => $e->getMessage(),
@@ -299,7 +299,7 @@ function rwhservers_ClientArea(array $params)
     }
     try
     {
-        return (new \ModulesGarden\ProductsReseller\Server\rwhservers\App\Http\Actions\ClientArea($params))->process();
+        return (new \RWH\ProductsReseller\Server\rwhservers\App\Http\Actions\ClientArea($params))->process();
     }
     catch (\Exception $e)
     {
@@ -312,7 +312,7 @@ function rwhservers_ClientArea(array $params)
         );
         $lang = sl('lang');
         return [
-            'templatefile' => \ModulesGarden\ProductsReseller\Server\rwhservers\Helpers\Dispatcher::errorTemplate(),
+            'templatefile' => \RWH\ProductsReseller\Server\rwhservers\Helpers\Dispatcher::errorTemplate(),
             'vars'         => [
                 'MGLANG' => $lang,
                 'error'  => $e->getMessage(),
@@ -329,7 +329,7 @@ function rwhservers_ClientAreaCustomButtonArray($params)
 {
     try
     {
-        return (new \ModulesGarden\ProductsReseller\Server\rwhservers\App\Http\Actions\ClientAreaCustomButtonArray($params))->process();
+        return (new \RWH\ProductsReseller\Server\rwhservers\App\Http\Actions\ClientAreaCustomButtonArray($params))->process();
     }
     catch (\Exception $e)
     {

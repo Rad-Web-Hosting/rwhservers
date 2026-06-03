@@ -1,6 +1,6 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\Packages\WhmcsService\Config;
+namespace RWH\ProductsReseller\Server\rwhservers\Packages\WhmcsService\Config;
 
 class Enum
 {

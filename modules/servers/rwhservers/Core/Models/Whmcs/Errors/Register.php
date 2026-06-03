@@ -1,13 +1,13 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\Core\Models\Whmcs\Errors;
+namespace RWH\ProductsReseller\Server\rwhservers\Core\Models\Whmcs\Errors;
 
 /**
  * Register Error in WHMCS Module Log
  *
  * @author Michal Czech <michael@modulesgarden.com>
  */
-class Register extends \ModulesGarden\ProductsReseller\Server\rwhservers\Core\HandlerError\Exceptions\Exception
+class Register extends \RWH\ProductsReseller\Server\rwhservers\Core\HandlerError\Exceptions\Exception
 {
 
     protected $exception = null;

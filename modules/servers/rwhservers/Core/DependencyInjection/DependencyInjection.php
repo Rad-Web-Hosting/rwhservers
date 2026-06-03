@@ -1,10 +1,10 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\Core\DependencyInjection;
+namespace RWH\ProductsReseller\Server\rwhservers\Core\DependencyInjection;
 
 /**
  * Class DependencyInjection
- * @package ModulesGarden\ProductsReseller\Server\rwhservers\Core\DependencyInjection
+ * @package RWH\ProductsReseller\Server\rwhservers\Core\DependencyInjection
  */
 class DependencyInjection
 {

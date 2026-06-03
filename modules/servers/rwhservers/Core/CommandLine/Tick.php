@@ -1,10 +1,10 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\Core\CommandLine;
+namespace RWH\ProductsReseller\Server\rwhservers\Core\CommandLine;
 
 /**
  * Count time between callback time. It requires declare(ticks = 1);
- * @package ModulesGarden\ProductsReseller\Server\rwhservers\Core\CommandLine
+ * @package RWH\ProductsReseller\Server\rwhservers\Core\CommandLine
  */
 class Tick
 {

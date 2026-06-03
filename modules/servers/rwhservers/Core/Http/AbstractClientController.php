@@ -1,6 +1,6 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\Core\Http;
+namespace RWH\ProductsReseller\Server\rwhservers\Core\Http;
 
 /**
  * Description of AbstractClientController

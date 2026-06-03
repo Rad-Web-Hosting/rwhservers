@@ -1,6 +1,6 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\Core\Interfaces;
+namespace RWH\ProductsReseller\Server\rwhservers\Core\Interfaces;
 
 /**
  *

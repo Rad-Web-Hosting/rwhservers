@@ -1,8 +1,8 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\Core\SL;
+namespace RWH\ProductsReseller\Server\rwhservers\Core\SL;
 
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\ModuleConstants;
+use RWH\ProductsReseller\Server\rwhservers\Core\ModuleConstants;
 
 /**
  * Description of InterfaceConfig

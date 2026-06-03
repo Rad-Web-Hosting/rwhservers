@@ -1,21 +1,21 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\Submodules\ProxmoxVeVpsCloud;
+namespace RWH\ProductsReseller\Server\rwhservers\Submodules\ProxmoxVeVpsCloud;
 
-use ModulesGarden\ProductsReseller\Server\rwhservers\Calls\GetInfo;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Calls\ServiceGetTemplatesRequest;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Calls\ServiceGraphsRequest;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Calls\ServiceReinstallRequest;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Calls\ServiceSpiceConsoleRequest;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Calls\ServiceVncConsoleRequest;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Calls\ServiceXTermConsoleRequest;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\Configuration;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\HostingCustomField;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\ModuleConstants;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\Traits\OutputBuffer;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\Traits\Smarty;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Helpers\Dispatcher;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Submodules\DefaultSubmodule;
+use RWH\ProductsReseller\Server\rwhservers\Calls\GetInfo;
+use RWH\ProductsReseller\Server\rwhservers\Calls\ServiceGetTemplatesRequest;
+use RWH\ProductsReseller\Server\rwhservers\Calls\ServiceGraphsRequest;
+use RWH\ProductsReseller\Server\rwhservers\Calls\ServiceReinstallRequest;
+use RWH\ProductsReseller\Server\rwhservers\Calls\ServiceSpiceConsoleRequest;
+use RWH\ProductsReseller\Server\rwhservers\Calls\ServiceVncConsoleRequest;
+use RWH\ProductsReseller\Server\rwhservers\Calls\ServiceXTermConsoleRequest;
+use RWH\ProductsReseller\Server\rwhservers\Core\Configuration;
+use RWH\ProductsReseller\Server\rwhservers\Core\HostingCustomField;
+use RWH\ProductsReseller\Server\rwhservers\Core\ModuleConstants;
+use RWH\ProductsReseller\Server\rwhservers\Core\Traits\OutputBuffer;
+use RWH\ProductsReseller\Server\rwhservers\Core\Traits\Smarty;
+use RWH\ProductsReseller\Server\rwhservers\Helpers\Dispatcher;
+use RWH\ProductsReseller\Server\rwhservers\Submodules\DefaultSubmodule;
 
 class ProxmoxVeVpsCloud extends DefaultSubmodule
 {
@@ -53,7 +53,7 @@ class ProxmoxVeVpsCloud extends DefaultSubmodule
                 [
                     "id" => $params['customfields'][HostingCustomField::SERVICE_ID],
                 ];
-            $class      = "ModulesGarden\\ProductsReseller\\Server\\rwhservers\\Calls\\" . $requestClass;
+            $class      = "RWH\\ProductsReseller\\Server\\rwhservers\\Calls\\" . $requestClass;
             $call       = new  $class(Configuration::create($params), $postfields);
             $result     = $call->process();
         }

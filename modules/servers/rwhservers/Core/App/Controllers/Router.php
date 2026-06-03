@@ -1,14 +1,14 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\Core\App\Controllers;
+namespace RWH\ProductsReseller\Server\rwhservers\Core\App\Controllers;
 
 class Router
 {
-    use \ModulesGarden\ProductsReseller\Server\rwhservers\Core\Traits\Lang;
-    use \ModulesGarden\ProductsReseller\Server\rwhservers\Core\Traits\Smarty;
-    use \ModulesGarden\ProductsReseller\Server\rwhservers\Core\Traits\OutputBuffer;
-    use \ModulesGarden\ProductsReseller\Server\rwhservers\Core\Traits\IsAdmin;
-    use \ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Traits\RequestObjectHandler;
+    use \RWH\ProductsReseller\Server\rwhservers\Core\Traits\Lang;
+    use \RWH\ProductsReseller\Server\rwhservers\Core\Traits\Smarty;
+    use \RWH\ProductsReseller\Server\rwhservers\Core\Traits\OutputBuffer;
+    use \RWH\ProductsReseller\Server\rwhservers\Core\Traits\IsAdmin;
+    use \RWH\ProductsReseller\Server\rwhservers\Core\UI\Traits\RequestObjectHandler;
 
     const ADMIN  = 'admin';
     const CLIENT = 'client';
@@ -39,7 +39,7 @@ class Router
     {
         if ($this->controllerClass === null)
         {
-            $this->controllerClass = '\ModulesGarden\ProductsReseller\Server\rwhservers\App\Http\\' . ucfirst($this->getControllerType()) . '\\' . ucfirst($this->getController());
+            $this->controllerClass = '\RWH\ProductsReseller\Server\rwhservers\App\Http\\' . ucfirst($this->getControllerType()) . '\\' . ucfirst($this->getController());
         }
 
         return $this->controllerClass;

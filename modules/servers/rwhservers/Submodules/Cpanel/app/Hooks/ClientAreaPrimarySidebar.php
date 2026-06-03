@@ -1,17 +1,17 @@
 <?php
 
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\Configuration;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\HostingCustomField;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\Models\ProductSettings\Repository;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Calls;
+use RWH\ProductsReseller\Server\rwhservers\Core\Configuration;
+use RWH\ProductsReseller\Server\rwhservers\Core\HostingCustomField;
+use RWH\ProductsReseller\Server\rwhservers\Core\Models\ProductSettings\Repository;
+use RWH\ProductsReseller\Server\rwhservers\Calls;
 
 use WHMCS\View\Menu\Item as MenuItem;
-use function ModulesGarden\ProductsReseller\Server\rwhservers\Core\Helper\sl;
+use function RWH\ProductsReseller\Server\rwhservers\Core\Helper\sl;
 
 $hookManager->register(
     function (MenuItem $primarySidebar) {
-        $request = \ModulesGarden\ProductsReseller\Server\rwhservers\Core\Helper\sl('request');
-        $isProperModule = \ModulesGarden\ProductsReseller\Server\rwhservers\App\Helpers\ResellerModuleChecker::isProperModule(__DIR__);
+        $request = \RWH\ProductsReseller\Server\rwhservers\Core\Helper\sl('request');
+        $isProperModule = \RWH\ProductsReseller\Server\rwhservers\App\Helpers\ResellerModuleChecker::isProperModule(__DIR__);
         if(!$isProperModule)
         {
             return;

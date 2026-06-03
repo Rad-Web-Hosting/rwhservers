@@ -1,8 +1,8 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Traits;
+namespace RWH\ProductsReseller\Server\rwhservers\Core\UI\Traits;
 
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\Http\Request;
+use RWH\ProductsReseller\Server\rwhservers\Core\Http\Request;
 
 /**
  * Search field related functions
@@ -33,7 +33,7 @@ trait Searchable
     {
         if ($this->searchable)
         {
-            $searchForm = new \ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Searchable();
+            $searchForm = new \RWH\ProductsReseller\Server\rwhservers\Core\UI\Searchable();
 
             return $searchForm->getHtml();
         }
@@ -45,7 +45,7 @@ trait Searchable
     {
         if ($this->searchable)
         {
-            $searchForm = new \ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\HiddenSearchable();
+            $searchForm = new \RWH\ProductsReseller\Server\rwhservers\Core\UI\HiddenSearchable();
 
             return $searchForm->getHtml();
         }

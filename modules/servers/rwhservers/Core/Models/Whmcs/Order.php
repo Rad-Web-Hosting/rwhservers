@@ -1,6 +1,6 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\Core\Models\Whmcs;
+namespace RWH\ProductsReseller\Server\rwhservers\Core\Models\Whmcs;
 
 use \Illuminate\Database\Eloquent\Model as EloquentModel;
 
@@ -53,27 +53,27 @@ class Order extends EloquentModel
 
     public function hostings()
     {
-        return $this->hasMany('ModulesGarden\ProductsReseller\Server\rwhservers\Core\Models\Whmcs\Hosting', 'orderid');
+        return $this->hasMany('RWH\ProductsReseller\Server\rwhservers\Core\Models\Whmcs\Hosting', 'orderid');
     }
 
     public function domains()
     {
-        return $this->hasMany('ModulesGarden\ProductsReseller\Server\rwhservers\Core\Models\Whmcs\Domain', 'orderid');
+        return $this->hasMany('RWH\ProductsReseller\Server\rwhservers\Core\Models\Whmcs\Domain', 'orderid');
     }
 
     public function addons()
     {
-        return $this->hasMany('ModulesGarden\ProductsReseller\Server\rwhservers\Core\Models\Whmcs\HostingAddon', 'orderid');
+        return $this->hasMany('RWH\ProductsReseller\Server\rwhservers\Core\Models\Whmcs\HostingAddon', 'orderid');
     }
 
     public function upgrades()
     {
-        return $this->hasMany('ModulesGarden\ProductsReseller\Server\rwhservers\Core\Models\Whmcs\Upgrade', 'orderid');
+        return $this->hasMany('RWH\ProductsReseller\Server\rwhservers\Core\Models\Whmcs\Upgrade', 'orderid');
     }
 
     public function invoice()
     {
-        return $this->hasOne('ModulesGarden\ProductsReseller\Server\rwhservers\Core\Models\Whmcs\Invoice', 'id', 'invoiceid');
+        return $this->hasOne('RWH\ProductsReseller\Server\rwhservers\Core\Models\Whmcs\Invoice', 'id', 'invoiceid');
     }
 
     /**
@@ -81,6 +81,6 @@ class Order extends EloquentModel
      */
     public function client()
     {
-        return $this->belongsTo('ModulesGarden\ProductsReseller\Server\rwhservers\Core\Models\Whmcs\Client', 'userid');
+        return $this->belongsTo('RWH\ProductsReseller\Server\rwhservers\Core\Models\Whmcs\Client', 'userid');
     }
 }

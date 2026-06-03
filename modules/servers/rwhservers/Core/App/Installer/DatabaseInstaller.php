@@ -1,8 +1,8 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\Core\App\Installer;
+namespace RWH\ProductsReseller\Server\rwhservers\Core\App\Installer;
 
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\FileReader\Reader;
+use RWH\ProductsReseller\Server\rwhservers\Core\FileReader\Reader;
 use Illuminate\Database\Capsule\Manager;
 
 class DatabaseInstaller

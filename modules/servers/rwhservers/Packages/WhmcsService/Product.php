@@ -1,20 +1,20 @@
 <?php
 
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\Packages\WhmcsService;
+namespace RWH\ProductsReseller\Server\rwhservers\Packages\WhmcsService;
 
 
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\Models\Whmcs\Currency;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\Traits\AppParams;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Packages\WhmcsService\Config\Enum;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Packages\WhmcsService\Config\PackageConfiguration;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Packages\WhmcsService\Traits\ConfigurableOptionsConfig;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Packages\WhmcsService\Traits\CustomFieldsConfig;
+use RWH\ProductsReseller\Server\rwhservers\Core\Models\Whmcs\Currency;
+use RWH\ProductsReseller\Server\rwhservers\Core\Traits\AppParams;
+use RWH\ProductsReseller\Server\rwhservers\Packages\WhmcsService\Config\Enum;
+use RWH\ProductsReseller\Server\rwhservers\Packages\WhmcsService\Config\PackageConfiguration;
+use RWH\ProductsReseller\Server\rwhservers\Packages\WhmcsService\Traits\ConfigurableOptionsConfig;
+use RWH\ProductsReseller\Server\rwhservers\Packages\WhmcsService\Traits\CustomFieldsConfig;
 use WHMCS\Database\Capsule;
 
 /**
  * Class Product
- * @package ModulesGarden\ProductsReseller\Server\rwhservers\Packages\WhmcsService
+ * @package RWH\ProductsReseller\Server\rwhservers\Packages\WhmcsService
  */
 class Product
 {

@@ -1,6 +1,6 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\Core\Models\Whmcs;
+namespace RWH\ProductsReseller\Server\rwhservers\Core\Models\Whmcs;
 
 use \Illuminate\Database\Eloquent\Model as EloquentModel;
 
@@ -53,6 +53,6 @@ class ProductConfigOption extends EloquentModel
 
     public function suboptions()
     {
-        return $this->hasMany("ModulesGarden\ProductsReseller\Server\rwhservers\Core\Models\Whmcs\ProductConfigOptionSub", "configid");
+        return $this->hasMany("RWH\ProductsReseller\Server\rwhservers\Core\Models\Whmcs\ProductConfigOptionSub", "configid");
     }
 }

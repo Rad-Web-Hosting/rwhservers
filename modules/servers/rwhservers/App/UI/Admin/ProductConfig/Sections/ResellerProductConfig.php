@@ -1,14 +1,14 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\App\UI\Admin\ProductConfig\Sections;
+namespace RWH\ProductsReseller\Server\rwhservers\App\UI\Admin\ProductConfig\Sections;
 
-use ModulesGarden\ProductsReseller\Server\rwhservers\App\UI\Admin\ProductConfig\Providers\Config;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\Traits\Lang;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Interfaces\AdminArea;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Widget\Forms\Fields\Switcher;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Widget\Forms\Sections\BoxSection;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Widget\Forms\Sections\HalfPageSection;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Widget\Forms\Sections\SectionLuRow;
+use RWH\ProductsReseller\Server\rwhservers\App\UI\Admin\ProductConfig\Providers\Config;
+use RWH\ProductsReseller\Server\rwhservers\Core\Traits\Lang;
+use RWH\ProductsReseller\Server\rwhservers\Core\UI\Interfaces\AdminArea;
+use RWH\ProductsReseller\Server\rwhservers\Core\UI\Widget\Forms\Fields\Switcher;
+use RWH\ProductsReseller\Server\rwhservers\Core\UI\Widget\Forms\Sections\BoxSection;
+use RWH\ProductsReseller\Server\rwhservers\Core\UI\Widget\Forms\Sections\HalfPageSection;
+use RWH\ProductsReseller\Server\rwhservers\Core\UI\Widget\Forms\Sections\SectionLuRow;
 
 class ResellerProductConfig extends BoxSection implements AdminArea
 {

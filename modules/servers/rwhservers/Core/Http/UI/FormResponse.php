@@ -1,6 +1,6 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\Core\Http\UI;
+namespace RWH\ProductsReseller\Server\rwhservers\Core\Http\UI;
 
 use Symfony\Component\HttpFoundation\Response;
 

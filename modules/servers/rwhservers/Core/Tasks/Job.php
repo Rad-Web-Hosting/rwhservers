@@ -1,8 +1,8 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\Core\Tasks;
+namespace RWH\ProductsReseller\Server\rwhservers\Core\Tasks;
 
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\Models\Tasks\Task;
+use RWH\ProductsReseller\Server\rwhservers\Core\Models\Tasks\Task;
 
 class Job
 {

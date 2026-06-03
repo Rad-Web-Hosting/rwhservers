@@ -1,9 +1,9 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Traits;
+namespace RWH\ProductsReseller\Server\rwhservers\Core\UI\Traits;
 
-use \ModulesGarden\ProductsReseller\Server\rwhservers\Core\DependencyInjection\DependencyInjection;
-use \ModulesGarden\ProductsReseller\Server\rwhservers\Core\ServiceLocator;
+use \RWH\ProductsReseller\Server\rwhservers\Core\DependencyInjection\DependencyInjection;
+use \RWH\ProductsReseller\Server\rwhservers\Core\ServiceLocator;
 
 /**
  * Container Elements related functions
@@ -129,7 +129,7 @@ trait ContainerElements
 
         $element->setMainContainer($this->mainContainer);
 
-        if ($element instanceof \ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Interfaces\AjaxElementInterface)
+        if ($element instanceof \RWH\ProductsReseller\Server\rwhservers\Core\UI\Interfaces\AjaxElementInterface)
         {
             $this->mainContainer->addAjaxElement($element);
         }

@@ -1,6 +1,6 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\Core\Api\AbstractApi\Curl;
+namespace RWH\ProductsReseller\Server\rwhservers\Core\Api\AbstractApi\Curl;
 
 /**
  * Description of Respons

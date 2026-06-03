@@ -1,8 +1,8 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\Core\Configuration\Addon\Config;
+namespace RWH\ProductsReseller\Server\rwhservers\Core\Configuration\Addon\Config;
 
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\Configuration\Addon\AbstractBefore;
+use RWH\ProductsReseller\Server\rwhservers\Core\Configuration\Addon\AbstractBefore;
 
 /**
  * Runs before loading module configuration

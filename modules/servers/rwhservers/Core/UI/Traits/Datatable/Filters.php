@@ -1,9 +1,9 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Traits\Datatable;
+namespace RWH\ProductsReseller\Server\rwhservers\Core\UI\Traits\Datatable;
 
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Helpers\ContainerElementsConstants;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Widget\DataTable\Filters\Helpers\FilterInterface;
+use RWH\ProductsReseller\Server\rwhservers\Core\UI\Helpers\ContainerElementsConstants;
+use RWH\ProductsReseller\Server\rwhservers\Core\UI\Widget\DataTable\Filters\Helpers\FilterInterface;
 
 /**
  * Filters related functions

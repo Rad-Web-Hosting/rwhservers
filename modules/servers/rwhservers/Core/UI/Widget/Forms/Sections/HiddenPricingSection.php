@@ -1,6 +1,6 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Widget\Forms\Sections;
+namespace RWH\ProductsReseller\Server\rwhservers\Core\UI\Widget\Forms\Sections;
 
 /**
  * Base Form Section controler

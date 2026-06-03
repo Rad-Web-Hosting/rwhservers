@@ -1,11 +1,11 @@
 <?php
 
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\Helpers;
+namespace RWH\ProductsReseller\Server\rwhservers\Helpers;
 
 
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\Models\ProductSettings\Repository;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\Models\Whmcs\Hosting;
+use RWH\ProductsReseller\Server\rwhservers\Core\Models\ProductSettings\Repository;
+use RWH\ProductsReseller\Server\rwhservers\Core\Models\Whmcs\Hosting;
 use WHMCS\Product\Product;
 
 class SSLSubmoduleChecker
@@ -14,7 +14,7 @@ class SSLSubmoduleChecker
     {
         $pid                 = Hosting::where('id', $id)->first()->packageid;
         $resellerProductType = (new Repository())->getProductSettings($pid)['resellerProductType'];
-        $class               = "ModulesGarden\\ProductsReseller\\Server\\rwhservers\\Submodules\\{$resellerProductType}\\{$resellerProductType}";
+        $class               = "RWH\\ProductsReseller\\Server\\rwhservers\\Submodules\\{$resellerProductType}\\{$resellerProductType}";
         return method_exists($class, "sslStepOne");
     }
 

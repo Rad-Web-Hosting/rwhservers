@@ -1,9 +1,9 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Widget\Buttons;
+namespace RWH\ProductsReseller\Server\rwhservers\Core\UI\Widget\Buttons;
 
-use \ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Interfaces\AjaxElementInterface;
-use \ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\ResponseTemplates;
+use \RWH\ProductsReseller\Server\rwhservers\Core\UI\Interfaces\AjaxElementInterface;
+use \RWH\ProductsReseller\Server\rwhservers\Core\UI\ResponseTemplates;
 
 class ButtonSwitchAjax extends ButtonCustomAction implements AjaxElementInterface
 {
@@ -78,7 +78,7 @@ class ButtonSwitchAjax extends ButtonCustomAction implements AjaxElementInterfac
 
     public function setSwitchTarget($model = null, $columnName = null)
     {
-        if ($model instanceof \ModulesGarden\ProductsReseller\Server\rwhservers\Core\Models\ExtendedEloquentModel || $model instanceof \Illuminate\Database\Eloquent\Model)
+        if ($model instanceof \RWH\ProductsReseller\Server\rwhservers\Core\Models\ExtendedEloquentModel || $model instanceof \Illuminate\Database\Eloquent\Model)
         {
             $this->switchModel = $model;
         }

@@ -1,10 +1,10 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\Core\Http\View;
+namespace RWH\ProductsReseller\Server\rwhservers\Core\Http\View;
 
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\ServiceLocator;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\ModuleConstants;
-use function ModulesGarden\ProductsReseller\Server\rwhservers\Core\Helper\isAdmin;
+use RWH\ProductsReseller\Server\rwhservers\Core\ServiceLocator;
+use RWH\ProductsReseller\Server\rwhservers\Core\ModuleConstants;
+use function RWH\ProductsReseller\Server\rwhservers\Core\Helper\isAdmin;
 
 /**
  * Smarty Wrapper

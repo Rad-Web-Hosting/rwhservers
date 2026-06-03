@@ -1,11 +1,11 @@
 <?php
 
-use \ModulesGarden\ProductsReseller\Server\rwhservers\Core\ModuleConstants;
-use \ModulesGarden\ProductsReseller\Server\rwhservers\Core\ServiceLocator;
-use \ModulesGarden\ProductsReseller\Server\rwhservers\Core\FileReader\PathValidator;
-use \ModulesGarden\ProductsReseller\Server\rwhservers\Core\FileReader\File;
-use \ModulesGarden\ProductsReseller\Server\rwhservers\Core\DependencyInjection\Builder;
-use \ModulesGarden\ProductsReseller\Server\rwhservers\Core\DependencyInjection\Services;
+use \RWH\ProductsReseller\Server\rwhservers\Core\ModuleConstants;
+use \RWH\ProductsReseller\Server\rwhservers\Core\ServiceLocator;
+use \RWH\ProductsReseller\Server\rwhservers\Core\FileReader\PathValidator;
+use \RWH\ProductsReseller\Server\rwhservers\Core\FileReader\File;
+use \RWH\ProductsReseller\Server\rwhservers\Core\DependencyInjection\Builder;
+use \RWH\ProductsReseller\Server\rwhservers\Core\DependencyInjection\Services;
 
 if (!defined('DS'))
 {

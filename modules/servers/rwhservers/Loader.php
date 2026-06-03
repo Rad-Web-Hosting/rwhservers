@@ -1,8 +1,8 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers;
+namespace RWH\ProductsReseller\Server\rwhservers;
 
-use ModulesGarden\ProductsReseller\Server\rwhservers as main;
+use RWH\ProductsReseller\Server\rwhservers as main;
 
 if (!defined('DS'))
 {

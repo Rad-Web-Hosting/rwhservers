@@ -1,10 +1,10 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\Packages\WhmcsService;
+namespace RWH\ProductsReseller\Server\rwhservers\Packages\WhmcsService;
 
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\HandlerError\Exceptions\Exception;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\HandlerError\ErrorCodes\ErrorCodesLib;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\Models\Whmcs\CustomFieldValue;
+use RWH\ProductsReseller\Server\rwhservers\Core\HandlerError\Exceptions\Exception;
+use RWH\ProductsReseller\Server\rwhservers\Core\HandlerError\ErrorCodes\ErrorCodesLib;
+use RWH\ProductsReseller\Server\rwhservers\Core\Models\Whmcs\CustomFieldValue;
 use WHMCS\Database\Capsule;
 
 class Service

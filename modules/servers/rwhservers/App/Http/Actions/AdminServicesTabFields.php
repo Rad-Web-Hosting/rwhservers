@@ -1,9 +1,9 @@
 <?php
 
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\App\Http\Actions;
+namespace RWH\ProductsReseller\Server\rwhservers\App\Http\Actions;
 
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\HostingCustomField;
+use RWH\ProductsReseller\Server\rwhservers\Core\HostingCustomField;
 
 class AdminServicesTabFields implements AbstractAction
 {
@@ -19,9 +19,9 @@ class AdminServicesTabFields implements AbstractAction
      */
     public function process(): array
     {
-        $isSSL = \ModulesGarden\ProductsReseller\Server\rwhservers\Helpers\SSLSubmoduleChecker::check($this->params['serviceid']);
+        $isSSL = \RWH\ProductsReseller\Server\rwhservers\Helpers\SSLSubmoduleChecker::check($this->params['serviceid']);
 
-        $moduleObject = \ModulesGarden\ProductsReseller\Server\rwhservers\Submodules\SubmoduleController::getCurrentModuleObject($this->params);
+        $moduleObject = \RWH\ProductsReseller\Server\rwhservers\Submodules\SubmoduleController::getCurrentModuleObject($this->params);
         return $moduleObject->getAAInfo($this->params) ?? [];
     }
 }

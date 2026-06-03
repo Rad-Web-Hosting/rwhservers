@@ -1,19 +1,19 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Widget\CategoryMenu;
+namespace RWH\ProductsReseller\Server\rwhservers\Core\UI\Widget\CategoryMenu;
 
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Builder\BaseContainer;
+use RWH\ProductsReseller\Server\rwhservers\Core\UI\Builder\BaseContainer;
 
 /**
  * Container controler for category menu with dynemic content
  *
  * @author Sławomir Miśkowicz <slawomir@modulesgarden.com>
  */
-class CategoryMenuDynamicContent extends BaseContainer implements \ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Interfaces\AjaxElementInterface
+class CategoryMenuDynamicContent extends BaseContainer implements \RWH\ProductsReseller\Server\rwhservers\Core\UI\Interfaces\AjaxElementInterface
 {
 
-    use \ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Traits\DatatableActionButtons;
-    use \ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Traits\VSortable;
+    use \RWH\ProductsReseller\Server\rwhservers\Core\UI\Traits\DatatableActionButtons;
+    use \RWH\ProductsReseller\Server\rwhservers\Core\UI\Traits\VSortable;
 
     protected $id = 'categoryMenuDynamicContent';
     protected $defaultTemplateName = 'categoryMenuDynamicContent';

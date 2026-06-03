@@ -1,6 +1,6 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI;
+namespace RWH\ProductsReseller\Server\rwhservers\Core\UI;
 
 /**
  * Integration Addon View Controller
@@ -14,7 +14,7 @@ class ViewIntegrationAddon extends View
     public function __construct($wrapperTemplate = null, $viewTemplate = null)
     {
         $this->setTemplate($viewTemplate);
-        $this->mainContainer = new \ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\MainContainerIntegrationAddon();
+        $this->mainContainer = new \RWH\ProductsReseller\Server\rwhservers\Core\UI\MainContainerIntegrationAddon();
         $this->initBreadcrumbs();
         $this->initCustomAssetFiles();
     }

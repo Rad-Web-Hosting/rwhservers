@@ -1,10 +1,10 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\Core\Api;
+namespace RWH\ProductsReseller\Server\rwhservers\Core\Api;
 
-use \ModulesGarden\ProductsReseller\Server\rwhservers\Core\Models\Whmcs\Admins;
-use \ModulesGarden\ProductsReseller\Server\rwhservers\Core\HandlerError\Exceptions\Exception;
-use \ModulesGarden\ProductsReseller\Server\rwhservers\Core\HandlerError\ErrorCodes\ErrorCodesLib;
+use \RWH\ProductsReseller\Server\rwhservers\Core\Models\Whmcs\Admins;
+use \RWH\ProductsReseller\Server\rwhservers\Core\HandlerError\Exceptions\Exception;
+use \RWH\ProductsReseller\Server\rwhservers\Core\HandlerError\ErrorCodes\ErrorCodesLib;
 
 class Whmcs
 {
@@ -20,7 +20,7 @@ class Whmcs
 
     /**
      * @param Admins $admins
-     * @throws \ModulesGarden\ProductsReseller\Server\rwhservers\Core\HandlerError\Exceptions\Exception
+     * @throws \RWH\ProductsReseller\Server\rwhservers\Core\HandlerError\Exceptions\Exception
      */
     public function __construct(Admins $admins)
     {

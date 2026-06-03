@@ -1,9 +1,9 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Traits;
+namespace RWH\ProductsReseller\Server\rwhservers\Core\UI\Traits;
 
-use \ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Interfaces\BaseValidatorInterface;
-use \ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Widget\Forms\Validators as FieldsValidators;
+use \RWH\ProductsReseller\Server\rwhservers\Core\UI\Interfaces\BaseValidatorInterface;
+use \RWH\ProductsReseller\Server\rwhservers\Core\UI\Widget\Forms\Validators as FieldsValidators;
 
 /**
  * Fields related functions
@@ -103,7 +103,7 @@ trait Field
     /* 
      * adds validator for form field
      * 
-     * @param $validator \ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Widget\Forms\Validators\BaseValidator
+     * @param $validator \RWH\ProductsReseller\Server\rwhservers\Core\UI\Widget\Forms\Validators\BaseValidator
      * return $this 
      */
     public function addValidator($validator)

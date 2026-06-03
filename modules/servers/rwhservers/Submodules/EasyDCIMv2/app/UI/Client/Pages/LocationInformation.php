@@ -1,6 +1,6 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\Submodules\EasyDCIMv2\app\UI\Client\Pages;
+namespace RWH\ProductsReseller\Server\rwhservers\Submodules\EasyDCIMv2\app\UI\Client\Pages;
 
 class LocationInformation
 {

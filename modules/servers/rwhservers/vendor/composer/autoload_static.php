@@ -10,7 +10,7 @@ class ComposerStaticInite8db00f59c126c66090602371bbeddc1
         '32dcc8afd4335739640db7d200c1971d' => __DIR__ . '/..' . '/symfony/polyfill-apcu/bootstrap.php',
         'd767e4fc2dc52fe66584ab8c6684783e' => __DIR__ . '/..' . '/adbario/php-dot-notation/src/helpers.php',
         '728cd66d334b33c0fb1ed0fe1060a82b' => __DIR__ . '/..' . '/rappasoft/laravel-helpers/src/helpers.php',
-        '08b7ffa9f895d9e74f0462d88d107580' => __DIR__ . '/../..' . '/Core/Helper/Functions.php',
+        '8740882d737b747f244681eabcc35dd8' => __DIR__ . '/../..' . '/Core/Helper/Functions.php',
     );
 
     public static $prefixLengthsPsr4 = array (
@@ -18,6 +18,12 @@ class ComposerStaticInite8db00f59c126c66090602371bbeddc1
         array (
             'Symfony\\Polyfill\\Apcu\\' => 22,
             'Symfony\\Component\\Cache\\' => 24,
+        ),
+        'R' => 
+        array (
+            'RWH\\ProductsReseller\\Server\\rwhservers\\Packages\\' => 48,
+            'RWH\\ProductsReseller\\Server\\rwhservers\\Core\\' => 44,
+            'RWH\\ProductsReseller\\Server\\rwhservers\\App\\' => 43,
         ),
         'P' => 
         array (
@@ -29,7 +35,6 @@ class ComposerStaticInite8db00f59c126c66090602371bbeddc1
         'M' => 
         array (
             'Mso\\IdnaConvert\\' => 16,
-            'ModulesGarden\\ProductsReseller\\Server\\rwhservers\\Packages\\' => 70,
         ),
         'A' => 
         array (
@@ -45,6 +50,18 @@ class ComposerStaticInite8db00f59c126c66090602371bbeddc1
         'Symfony\\Component\\Cache\\' => 
         array (
             0 => __DIR__ . '/..' . '/symfony/cache',
+        ),
+        'RWH\\ProductsReseller\\Server\\rwhservers\\Packages\\' => 
+        array (
+            0 => __DIR__ . '/../..' . '/Packages',
+        ),
+        'RWH\\ProductsReseller\\Server\\rwhservers\\Core\\' => 
+        array (
+            0 => __DIR__ . '/../..' . '/Core',
+        ),
+        'RWH\\ProductsReseller\\Server\\rwhservers\\App\\' => 
+        array (
+            0 => __DIR__ . '/../..' . '/App',
         ),
         'Psr\\SimpleCache\\' => 
         array (
@@ -66,18 +83,10 @@ class ComposerStaticInite8db00f59c126c66090602371bbeddc1
         array (
             0 => __DIR__ . '/..' . '/mso/idna-convert/src',
         ),
-        'ModulesGarden\\ProductsReseller\\Server\\rwhservers\\Packages\\' => 
-        array (
-            0 => __DIR__ . '/../..' . '/Packages',
-        ),
         'Adbar\\' => 
         array (
             0 => __DIR__ . '/..' . '/adbario/php-dot-notation/src',
         ),
-    );
-
-    public static $classMap = array (
-        'Composer\\InstalledVersions' => __DIR__ . '/..' . '/composer/InstalledVersions.php',
     );
 
     public static function getInitializer(ClassLoader $loader)
@@ -85,7 +94,6 @@ class ComposerStaticInite8db00f59c126c66090602371bbeddc1
         return \Closure::bind(function () use ($loader) {
             $loader->prefixLengthsPsr4 = ComposerStaticInite8db00f59c126c66090602371bbeddc1::$prefixLengthsPsr4;
             $loader->prefixDirsPsr4 = ComposerStaticInite8db00f59c126c66090602371bbeddc1::$prefixDirsPsr4;
-            $loader->classMap = ComposerStaticInite8db00f59c126c66090602371bbeddc1::$classMap;
 
         }, null, ClassLoader::class);
     }

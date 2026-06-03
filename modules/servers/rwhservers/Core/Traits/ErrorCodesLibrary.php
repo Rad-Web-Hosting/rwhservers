@@ -1,9 +1,9 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\Core\Traits;
+namespace RWH\ProductsReseller\Server\rwhservers\Core\Traits;
 
-use \ModulesGarden\ProductsReseller\Server\rwhservers\Core\HandlerError\ErrorCodes\ErrorCodesLib;
-use \ModulesGarden\ProductsReseller\Server\rwhservers\Core\HandlerError\ErrorCodes\ErrorCodes;
+use \RWH\ProductsReseller\Server\rwhservers\Core\HandlerError\ErrorCodes\ErrorCodesLib;
+use \RWH\ProductsReseller\Server\rwhservers\Core\HandlerError\ErrorCodes\ErrorCodes;
 
 trait ErrorCodesLibrary
 {
@@ -26,7 +26,7 @@ trait ErrorCodesLibrary
 
         if ($this->errorCodesAppHandler === null)
         {
-            $this->errorCodesAppHandler = new \ModulesGarden\ProductsReseller\Server\rwhservers\App\Helpers\ErrorCodesLib();
+            $this->errorCodesAppHandler = new \RWH\ProductsReseller\Server\rwhservers\App\Helpers\ErrorCodesLib();
         }
     }
 

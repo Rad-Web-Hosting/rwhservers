@@ -359,7 +359,7 @@ function tldCategoriesSortableController()
                         order.push(catId);
                     });
                     
-                    mgPageControler.vueLoader.updateSorting(order, 'addCategoryForm', 'ModulesGarden_ProductsReseller_Server_rwhservers_App_UI_Widget_DoeTldConfigComponents_CategoryForms_AddCategoryForm');
+                    mgPageControler.vueLoader.updateSorting(order, 'addCategoryForm', 'RWH_ProductsReseller_Server_rwhservers_App_UI_Widget_DoeTldConfigComponents_CategoryForms_AddCategoryForm');
                     $(ui.item).css("height", helperHeight);
                     $(ui.item).find("a").css("height", 32);
                     $(ui.item).find("ul").show();
@@ -394,7 +394,7 @@ function tldCategoriesSortableController()
                     order.push(catId);
                 });
                 
-                mgPageControler.vueLoader.updateSorting(order, 'addCategoryForm', 'ModulesGarden_ProductsReseller_Server_rwhservers_App_UI_Widget_DoeTldConfigComponents_CategoryForms_AddCategoryForm');
+                mgPageControler.vueLoader.updateSorting(order, 'addCategoryForm', 'RWH_ProductsReseller_Server_rwhservers_App_UI_Widget_DoeTldConfigComponents_CategoryForms_AddCategoryForm');
             },
         });
     
@@ -414,7 +414,7 @@ function tldCategoriesSortableController()
                     var catId = $(element).attr("actionid");
                     order.push(catId);
                 });
-                mgPageControler.vueLoader.updateSorting(order, 'assignTldForm', 'ModulesGarden_ProductsReseller_Server_rwhservers_App_UI_Widget_DoeTldConfigComponents_CategoryForms_AssignTldForm');
+                mgPageControler.vueLoader.updateSorting(order, 'assignTldForm', 'RWH_ProductsReseller_Server_rwhservers_App_UI_Widget_DoeTldConfigComponents_CategoryForms_AssignTldForm');
             },
             helper: function (e, tr)
             {

@@ -1,9 +1,9 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\Core\Queue;
+namespace RWH\ProductsReseller\Server\rwhservers\Core\Queue;
 
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\DependencyInjection\DependencyInjection;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\Queue\Services\Log;
+use RWH\ProductsReseller\Server\rwhservers\Core\DependencyInjection\DependencyInjection;
+use RWH\ProductsReseller\Server\rwhservers\Core\Queue\Services\Log;
 
 class Manager
 {
@@ -21,7 +21,7 @@ class Manager
      * Manager constructor.
      * @param Models\Job $job
      */
-    public function __construct(\ModulesGarden\ProductsReseller\Server\rwhservers\Core\Queue\Models\Job $job)
+    public function __construct(\RWH\ProductsReseller\Server\rwhservers\Core\Queue\Models\Job $job)
     {
         $this->job = $job;
         $this->log = new Log($this->job);

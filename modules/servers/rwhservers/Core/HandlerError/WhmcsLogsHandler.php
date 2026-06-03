@@ -1,9 +1,9 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\Core\HandlerError;
+namespace RWH\ProductsReseller\Server\rwhservers\Core\HandlerError;
 
-use \ModulesGarden\ProductsReseller\Server\rwhservers\Core\App\Controllers\Instances\Addon\Config;
-use \ModulesGarden\ProductsReseller\Server\rwhservers\Core\Http\Request;
+use \RWH\ProductsReseller\Server\rwhservers\Core\App\Controllers\Instances\Addon\Config;
+use \RWH\ProductsReseller\Server\rwhservers\Core\Http\Request;
 
 /**
  * Handles adding new records to WHMCS Module and Activity Logs

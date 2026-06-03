@@ -1,10 +1,10 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\Core\App\Requirements\Handlers;
+namespace RWH\ProductsReseller\Server\rwhservers\Core\App\Requirements\Handlers;
 
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\App\Requirements\Handler;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\App\Requirements\HandlerInterface;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\App\Requirements\Instances\Files as FilesInstance;
+use RWH\ProductsReseller\Server\rwhservers\Core\App\Requirements\Handler;
+use RWH\ProductsReseller\Server\rwhservers\Core\App\Requirements\HandlerInterface;
+use RWH\ProductsReseller\Server\rwhservers\Core\App\Requirements\Instances\Files as FilesInstance;
 
 /**
  * Description of Files
@@ -13,7 +13,7 @@ use ModulesGarden\ProductsReseller\Server\rwhservers\Core\App\Requirements\Insta
  */
 class Files extends Handler implements HandlerInterface
 {
-    use \ModulesGarden\ProductsReseller\Server\rwhservers\Core\Traits\Lang;
+    use \RWH\ProductsReseller\Server\rwhservers\Core\Traits\Lang;
 
     protected $fileList = [];
 
@@ -68,13 +68,13 @@ class Files extends Handler implements HandlerInterface
     {
         if (stripos($recordPath, FilesInstance::WHMCS_PATH) === 0)
         {
-            return str_replace(FilesInstance::WHMCS_PATH, \ModulesGarden\ProductsReseller\Server\rwhservers\Core\ModuleConstants::getFullPathWhmcs(),
+            return str_replace(FilesInstance::WHMCS_PATH, \RWH\ProductsReseller\Server\rwhservers\Core\ModuleConstants::getFullPathWhmcs(),
                 str_replace('/', DIRECTORY_SEPARATOR, $recordPath));
         }
 
         if (stripos($recordPath, FilesInstance::MODULE_PATH) === 0)
         {
-            return str_replace(FilesInstance::MODULE_PATH, \ModulesGarden\ProductsReseller\Server\rwhservers\Core\ModuleConstants::getModuleRootDir(),
+            return str_replace(FilesInstance::MODULE_PATH, \RWH\ProductsReseller\Server\rwhservers\Core\ModuleConstants::getModuleRootDir(),
                 str_replace('/', DIRECTORY_SEPARATOR, $recordPath));
         }
 
@@ -83,7 +83,7 @@ class Files extends Handler implements HandlerInterface
 
     protected function removeFile($filePath = null)
     {
-        $fileValidator = new \ModulesGarden\ProductsReseller\Server\rwhservers\Core\FileReader\PathValidator();
+        $fileValidator = new \RWH\ProductsReseller\Server\rwhservers\Core\FileReader\PathValidator();
         if (!$fileValidator->pathExists($filePath))
         {
             return null;
@@ -102,7 +102,7 @@ class Files extends Handler implements HandlerInterface
 
     protected function checkIfWritable($filePath = null)
     {
-        $fileValidator = new \ModulesGarden\ProductsReseller\Server\rwhservers\Core\FileReader\PathValidator();
+        $fileValidator = new \RWH\ProductsReseller\Server\rwhservers\Core\FileReader\PathValidator();
         if ($fileValidator->isPathWritable($filePath))
         {
             return null;

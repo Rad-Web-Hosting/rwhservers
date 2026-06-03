@@ -1,9 +1,9 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\Core\App\Packages;
+namespace RWH\ProductsReseller\Server\rwhservers\Core\App\Packages;
 
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\FileReader\Directory;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\ModuleConstants;
+use RWH\ProductsReseller\Server\rwhservers\Core\FileReader\Directory;
+use RWH\ProductsReseller\Server\rwhservers\Core\ModuleConstants;
 
 class PackageManager
 {
@@ -60,7 +60,7 @@ class PackageManager
         $existing = [];
         foreach ($packagesList as $packageName)
         {
-            $className = '\ModulesGarden\ProductsReseller\Server\rwhservers\Packages\\' . $packageName . '\Config\PackageConfiguration';
+            $className = '\RWH\ProductsReseller\Server\rwhservers\Packages\\' . $packageName . '\Config\PackageConfiguration';
             if (class_exists($className) && is_subclass_of($className, BasePackageConfiguration::class))
             {
                 $existing[] = $className;

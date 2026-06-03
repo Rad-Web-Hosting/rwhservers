@@ -1,10 +1,10 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\Core\HandlerError\ErrorCodes;
+namespace RWH\ProductsReseller\Server\rwhservers\Core\HandlerError\ErrorCodes;
 
 class ErrorCode
 {
-    use \ModulesGarden\ProductsReseller\Server\rwhservers\Core\Traits\Lang;
+    use \RWH\ProductsReseller\Server\rwhservers\Core\Traits\Lang;
 
     protected $code = null;
     protected $message = null;

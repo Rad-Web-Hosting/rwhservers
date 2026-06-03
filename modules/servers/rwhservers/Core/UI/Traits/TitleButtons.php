@@ -1,6 +1,6 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Traits;
+namespace RWH\ProductsReseller\Server\rwhservers\Core\UI\Traits;
 // to do disable title
 
 /**
@@ -31,7 +31,7 @@ trait TitleButtons
         if (!isset($this->titleButtons[$id]))
         {
             $this->titleButtons[$id] = $button;
-            if ($button instanceof \ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Interfaces\AjaxElementInterface)
+            if ($button instanceof \RWH\ProductsReseller\Server\rwhservers\Core\UI\Interfaces\AjaxElementInterface)
             {
                 $this->mainContainer->addAjaxElement($this->titleButtons[$id]);
             }

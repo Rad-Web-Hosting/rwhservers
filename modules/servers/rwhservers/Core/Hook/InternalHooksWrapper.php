@@ -1,8 +1,8 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\Core\Hook;
+namespace RWH\ProductsReseller\Server\rwhservers\Core\Hook;
 
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\Hook\Interfaces\InternalHook;
+use RWH\ProductsReseller\Server\rwhservers\Core\Hook\Interfaces\InternalHook;
 
 /**
  * This class is used to manage app(module) internal hooks
@@ -38,7 +38,7 @@ class InternalHooksWrapper
 
     public function getHookInstance($name = null, $params = [])
     {
-        $fullInstanceName = '\ModulesGarden\ProductsReseller\Server\rwhservers\App\Hooks\InternalHooks\\' . $name;
+        $fullInstanceName = '\RWH\ProductsReseller\Server\rwhservers\App\Hooks\InternalHooks\\' . $name;
         if (!class_exists($fullInstanceName))
         {
             return false;

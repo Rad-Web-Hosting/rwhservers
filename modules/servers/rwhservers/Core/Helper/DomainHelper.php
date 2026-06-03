@@ -1,11 +1,11 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\Core\Helper;
+namespace RWH\ProductsReseller\Server\rwhservers\Core\Helper;
 
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\HandlerError\ErrorCodes\ErrorCodesLib;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\HandlerError\Exceptions\Exception;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\Models\Whmcs\DomainPricing;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\ModuleConstants;
+use RWH\ProductsReseller\Server\rwhservers\Core\HandlerError\ErrorCodes\ErrorCodesLib;
+use RWH\ProductsReseller\Server\rwhservers\Core\HandlerError\Exceptions\Exception;
+use RWH\ProductsReseller\Server\rwhservers\Core\Models\Whmcs\DomainPricing;
+use RWH\ProductsReseller\Server\rwhservers\Core\ModuleConstants;
 
 /**
  * Klasa walidująca domenę oraz rozbijająca je na poszczególne cześci

@@ -1,11 +1,11 @@
 <?php
 
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\App\UI;
+namespace RWH\ProductsReseller\Server\rwhservers\App\UI;
 
 
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\ModuleConstants;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Helpers\Dispatcher;
+use RWH\ProductsReseller\Server\rwhservers\Core\ModuleConstants;
+use RWH\ProductsReseller\Server\rwhservers\Helpers\Dispatcher;
 
 class CustomFieldsSection
 {
@@ -54,7 +54,7 @@ class CustomFieldsSection
             $templateDir    = ModuleConstants::getTemplatesDir();
 
             $this->smarty->template_dir = $templateDir;
-            $lang                       = \ModulesGarden\ProductsReseller\Server\rwhservers\Core\Lang\Lang::getInstance();
+            $lang                       = \RWH\ProductsReseller\Server\rwhservers\Core\Lang\Lang::getInstance();
 
             if (empty($this->customFields))
             {

@@ -2,8 +2,8 @@
 * AmazonLightsail product developed. (2017-09-08)
 * *
 *
-*  CREATED BY MODULESGARDEN       ->       http://modulesgarden.com
-*  CONTACT                        ->       contact@modulesgarden.com
+*  CREATED BY RAD WEB HOSTING       ->       https://radwebhosting.com
+*  CONTACT                        ->       info@radwebhosting.com
 *
 *
 * This software is furnished under a license and may be used and copied

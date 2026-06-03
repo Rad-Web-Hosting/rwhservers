@@ -1,9 +1,9 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\Core\App\Requirements\Instances;
+namespace RWH\ProductsReseller\Server\rwhservers\Core\App\Requirements\Instances;
 
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\App\Requirements\RequirementsList;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\App\Requirements\RequirementInterface;
+use RWH\ProductsReseller\Server\rwhservers\Core\App\Requirements\RequirementsList;
+use RWH\ProductsReseller\Server\rwhservers\Core\App\Requirements\RequirementInterface;
 
 /**
  * Description of PhpExtensions
@@ -16,6 +16,6 @@ abstract class PhpExtensions extends RequirementsList implements RequirementInte
 
     final public function getHandler()
     {
-        return \ModulesGarden\ProductsReseller\Server\rwhservers\Core\App\Requirements\Handlers\PhpExtensions::class;
+        return \RWH\ProductsReseller\Server\rwhservers\Core\App\Requirements\Handlers\PhpExtensions::class;
     }
 }

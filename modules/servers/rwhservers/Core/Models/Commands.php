@@ -1,6 +1,6 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\Core\Models;
+namespace RWH\ProductsReseller\Server\rwhservers\Core\Models;
 
 /**
  * Class Commands
@@ -9,7 +9,7 @@ namespace ModulesGarden\ProductsReseller\Server\rwhservers\Core\Models;
  * @property $parent_uuid
  * @property $status
  * @property $action
- * @package ModulesGarden\ProductsReseller\Server\rwhservers\Core\Models
+ * @package RWH\ProductsReseller\Server\rwhservers\Core\Models
  */
 class Commands extends ExtendedEloquentModel
 {

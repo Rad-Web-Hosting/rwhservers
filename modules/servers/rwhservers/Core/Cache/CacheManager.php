@@ -1,10 +1,10 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\Core\Cache;
+namespace RWH\ProductsReseller\Server\rwhservers\Core\Cache;
 
 use Symfony\Component\Cache\Simple\FilesystemCache;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\ModuleConstants;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\Interfaces\CacheManagerInterface;
+use RWH\ProductsReseller\Server\rwhservers\Core\ModuleConstants;
+use RWH\ProductsReseller\Server\rwhservers\Core\Interfaces\CacheManagerInterface;
 
 /**
  * Description of CacheManager
@@ -56,7 +56,7 @@ class CacheManager implements CacheManagerInterface
     /**
      * @param string $key
      * @return $this
-     * @throws \ModulesGarden\ProductsReseller\Server\rwhservers\Core\HandlerError\Exceptions\MGModuleException
+     * @throws \RWH\ProductsReseller\Server\rwhservers\Core\HandlerError\Exceptions\MGModuleException
      */
     public function setKey($key = 'default')
     {
@@ -67,7 +67,7 @@ class CacheManager implements CacheManagerInterface
         }
         catch (\Exception $ex)
         {
-            throw new \ModulesGarden\ProductsReseller\Server\rwhservers\Core\HandlerError\Exceptions\MGModuleException(self::class, $ex->getMessage(), $ex->getCode(), $ex);
+            throw new \RWH\ProductsReseller\Server\rwhservers\Core\HandlerError\Exceptions\MGModuleException(self::class, $ex->getMessage(), $ex->getCode(), $ex);
         }
 
 
@@ -98,7 +98,7 @@ class CacheManager implements CacheManagerInterface
 
     /**
      * @return mixed
-     * @throws \ModulesGarden\ProductsReseller\Server\rwhservers\Core\HandlerError\Exceptions\MGModuleException
+     * @throws \RWH\ProductsReseller\Server\rwhservers\Core\HandlerError\Exceptions\MGModuleException
      */
     public function getData()
     {
@@ -112,14 +112,14 @@ class CacheManager implements CacheManagerInterface
         }
         catch (\Exception $ex)
         {
-            throw new \ModulesGarden\ProductsReseller\Server\rwhservers\Core\HandlerError\Exceptions\MGModuleException(self::class, $ex->getMessage(), $ex->getCode(), $ex);
+            throw new \RWH\ProductsReseller\Server\rwhservers\Core\HandlerError\Exceptions\MGModuleException(self::class, $ex->getMessage(), $ex->getCode(), $ex);
         }
 
     }
 
     /**
      * @return $this
-     * @throws \ModulesGarden\ProductsReseller\Server\rwhservers\Core\HandlerError\Exceptions\MGModuleException
+     * @throws \RWH\ProductsReseller\Server\rwhservers\Core\HandlerError\Exceptions\MGModuleException
      */
     public function save()
     {
@@ -129,14 +129,14 @@ class CacheManager implements CacheManagerInterface
         }
         catch (\Exception $ex)
         {
-            throw new \ModulesGarden\ProductsReseller\Server\rwhservers\Core\HandlerError\Exceptions\MGModuleException(self::class, $ex->getMessage(), $ex->getCode(), $ex);
+            throw new \RWH\ProductsReseller\Server\rwhservers\Core\HandlerError\Exceptions\MGModuleException(self::class, $ex->getMessage(), $ex->getCode(), $ex);
         }
         return $this;
     }
 
     /**
      * @return $this
-     * @throws \ModulesGarden\ProductsReseller\Server\rwhservers\Core\HandlerError\Exceptions\MGModuleException
+     * @throws \RWH\ProductsReseller\Server\rwhservers\Core\HandlerError\Exceptions\MGModuleException
      */
     public function remove()
     {
@@ -146,14 +146,14 @@ class CacheManager implements CacheManagerInterface
         }
         catch (\Exception $ex)
         {
-            throw new \ModulesGarden\ProductsReseller\Server\rwhservers\Core\HandlerError\Exceptions\MGModuleException(self::class, $ex->getMessage(), $ex->getCode(), $ex);
+            throw new \RWH\ProductsReseller\Server\rwhservers\Core\HandlerError\Exceptions\MGModuleException(self::class, $ex->getMessage(), $ex->getCode(), $ex);
         }
         return $this;
     }
 
     /**
      * @return $this
-     * @throws \ModulesGarden\ProductsReseller\Server\rwhservers\Core\HandlerError\Exceptions\MGModuleException
+     * @throws \RWH\ProductsReseller\Server\rwhservers\Core\HandlerError\Exceptions\MGModuleException
      */
     public function clearAll()
     {
@@ -163,14 +163,14 @@ class CacheManager implements CacheManagerInterface
         }
         catch (\Exception $ex)
         {
-            throw new \ModulesGarden\ProductsReseller\Server\rwhservers\Core\HandlerError\Exceptions\MGModuleException(self::class, $ex->getMessage(), $ex->getCode(), $ex);
+            throw new \RWH\ProductsReseller\Server\rwhservers\Core\HandlerError\Exceptions\MGModuleException(self::class, $ex->getMessage(), $ex->getCode(), $ex);
         }
         return $this;
     }
 
     /**
      * @return type
-     * @throws \ModulesGarden\ProductsReseller\Server\rwhservers\Core\HandlerError\Exceptions\MGModuleException
+     * @throws \RWH\ProductsReseller\Server\rwhservers\Core\HandlerError\Exceptions\MGModuleException
      */
     public function exist()
     {
@@ -180,7 +180,7 @@ class CacheManager implements CacheManagerInterface
         }
         catch (\Exception $ex)
         {
-            throw new \ModulesGarden\ProductsReseller\Server\rwhservers\Core\HandlerError\Exceptions\MGModuleException(self::class, $ex->getMessage(), $ex->getCode(), $ex);
+            throw new \RWH\ProductsReseller\Server\rwhservers\Core\HandlerError\Exceptions\MGModuleException(self::class, $ex->getMessage(), $ex->getCode(), $ex);
         }
     }
 

@@ -1,6 +1,6 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Widget\Graphs;
+namespace RWH\ProductsReseller\Server\rwhservers\Core\UI\Widget\Graphs;
 
 /**
  * Description of EmptyGraph

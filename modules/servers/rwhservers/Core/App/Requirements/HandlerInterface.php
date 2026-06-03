@@ -1,6 +1,6 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\Core\App\Requirements;
+namespace RWH\ProductsReseller\Server\rwhservers\Core\App\Requirements;
 
 /**
  * Description of RequirementInterface

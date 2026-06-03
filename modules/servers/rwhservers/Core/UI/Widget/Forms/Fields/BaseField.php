@@ -1,8 +1,8 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Widget\Forms\Fields;
+namespace RWH\ProductsReseller\Server\rwhservers\Core\UI\Widget\Forms\Fields;
 
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Builder\BaseContainer;
+use RWH\ProductsReseller\Server\rwhservers\Core\UI\Builder\BaseContainer;
 
 /**
  * BaseField controler
@@ -12,7 +12,7 @@ use ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Builder\BaseContain
 class BaseField extends BaseContainer
 {
 
-    use \ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Traits\Field;
+    use \RWH\ProductsReseller\Server\rwhservers\Core\UI\Traits\Field;
 
     protected $id = 'baseField';
     protected $name = 'baseField';

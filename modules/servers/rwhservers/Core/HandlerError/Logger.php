@@ -1,12 +1,12 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\Core\HandlerError;
+namespace RWH\ProductsReseller\Server\rwhservers\Core\HandlerError;
 
 use \Monolog\Formatter\LineFormatter;
 use \Monolog\Handler\StreamHandler;
-use \ModulesGarden\ProductsReseller\Server\rwhservers\Core\Interfaces\LoggerInterface;
-use \ModulesGarden\ProductsReseller\Server\rwhservers\Core\HandlerError\ErrorCodes\ErrorCodesLib;
-use \ModulesGarden\ProductsReseller\Server\rwhservers\Core\HandlerError\Exceptions\Exception;
+use \RWH\ProductsReseller\Server\rwhservers\Core\Interfaces\LoggerInterface;
+use \RWH\ProductsReseller\Server\rwhservers\Core\HandlerError\ErrorCodes\ErrorCodesLib;
+use \RWH\ProductsReseller\Server\rwhservers\Core\HandlerError\Exceptions\Exception;
 
 /**
  * Description of Logger
@@ -16,7 +16,7 @@ use \ModulesGarden\ProductsReseller\Server\rwhservers\Core\HandlerError\Exceptio
 class Logger implements LoggerInterface
 {
     /**
-     * @var \ModulesGarden\ProductsReseller\Server\rwhservers\Core\HandlerError\Logger
+     * @var \RWH\ProductsReseller\Server\rwhservers\Core\HandlerError\Logger
      */
     protected static $instance;
 
@@ -85,7 +85,7 @@ class Logger implements LoggerInterface
      * @param string $name
      * @param array $arguments
      * @return mixed
-     * @throws \ModulesGarden\ProductsReseller\Server\rwhservers\Core\HandlerError\Exceptions\Exception
+     * @throws \RWH\ProductsReseller\Server\rwhservers\Core\HandlerError\Exceptions\Exception
      */
     public function __call($name, $arguments)
     {
@@ -208,7 +208,7 @@ class Logger implements LoggerInterface
      * @param string $debugName
      * @param string $warningName
      * @param string $errorName
-     * @return \ModulesGarden\ProductsReseller\Server\rwhservers\Core\HandlerError\Logger
+     * @return \RWH\ProductsReseller\Server\rwhservers\Core\HandlerError\Logger
      */
     protected static function create(
         $name = 'default', $debugName = 'debug.log', $warningName = 'warning.log', $errorName = 'error.log'
@@ -222,7 +222,7 @@ class Logger implements LoggerInterface
      * @param string $debugName
      * @param string $warningName
      * @param string $errorName
-     * @return \ModulesGarden\ProductsReseller\Server\rwhservers\Core\HandlerError\Logger
+     * @return \RWH\ProductsReseller\Server\rwhservers\Core\HandlerError\Logger
      */
     public static function get(
         $name = 'default', $debugName = 'debug.log', $warningName = 'warning.log', $errorName = 'error.log'

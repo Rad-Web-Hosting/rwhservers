@@ -1,6 +1,6 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\Core\Configuration\Addon;
+namespace RWH\ProductsReseller\Server\rwhservers\Core\Configuration\Addon;
 
 /**
  * Description of AbstractBefore

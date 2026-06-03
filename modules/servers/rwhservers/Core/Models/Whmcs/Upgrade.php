@@ -1,6 +1,6 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\Core\Models\Whmcs;
+namespace RWH\ProductsReseller\Server\rwhservers\Core\Models\Whmcs;
 
 use \Illuminate\Database\Eloquent\Model as EloquentModel;
 
@@ -53,7 +53,7 @@ class Upgrade extends EloquentModel
 
     public function order()
     {
-        return $this->belongsTo("ModulesGarden\ProductsReseller\Server\rwhservers\Core\Models\Whmcs\Order", "orderid");
+        return $this->belongsTo("RWH\ProductsReseller\Server\rwhservers\Core\Models\Whmcs\Order", "orderid");
     }
 
     public function hosting()
@@ -63,7 +63,7 @@ class Upgrade extends EloquentModel
             return new \stdClass();
         }
 
-        return $this->belongsTo("ModulesGarden\ProductsReseller\Server\rwhservers\Core\Models\Whmcs\Hosting", "relid");
+        return $this->belongsTo("RWH\ProductsReseller\Server\rwhservers\Core\Models\Whmcs\Hosting", "relid");
     }
 
     public function productFrom()
@@ -73,7 +73,7 @@ class Upgrade extends EloquentModel
             return new \stdClass();
         }
 
-        return $this->belongsTo("ModulesGarden\ProductsReseller\Server\rwhservers\Core\Models\Whmcs\Product", "originalvalue");
+        return $this->belongsTo("RWH\ProductsReseller\Server\rwhservers\Core\Models\Whmcs\Product", "originalvalue");
     }
 
     public function getNewBillingcycleAttribute()

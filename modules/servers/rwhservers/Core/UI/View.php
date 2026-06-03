@@ -1,13 +1,13 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI;
+namespace RWH\ProductsReseller\Server\rwhservers\Core\UI;
 
-use \ModulesGarden\ProductsReseller\Server\rwhservers\Core\Helper;
-use \ModulesGarden\ProductsReseller\Server\rwhservers\Core\Http\Request;
-use \ModulesGarden\ProductsReseller\Server\rwhservers\Core\ModuleConstants;
-use \ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Helpers\TemplateConstants;
-use \ModulesGarden\ProductsReseller\Server\rwhservers\Core\Traits\AppParams;
-use \ModulesGarden\ProductsReseller\Server\rwhservers\Core\Traits\IsDebugOn;
+use \RWH\ProductsReseller\Server\rwhservers\Core\Helper;
+use \RWH\ProductsReseller\Server\rwhservers\Core\Http\Request;
+use \RWH\ProductsReseller\Server\rwhservers\Core\ModuleConstants;
+use \RWH\ProductsReseller\Server\rwhservers\Core\UI\Helpers\TemplateConstants;
+use \RWH\ProductsReseller\Server\rwhservers\Core\Traits\AppParams;
+use \RWH\ProductsReseller\Server\rwhservers\Core\Traits\IsDebugOn;
 
 /**
  * Main View Controller
@@ -23,7 +23,7 @@ class View
 
     /**
      * Controler for all widgets inside of View
-     * @var \ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\MainContainer
+     * @var \RWH\ProductsReseller\Server\rwhservers\Core\UI\MainContainer
      */
     protected $mainContainer = null;
     protected $template = null;
@@ -37,7 +37,7 @@ class View
     public function __construct($template = null)
     {
         $this->setTemplate($template);
-        $this->mainContainer = new \ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\MainContainer();
+        $this->mainContainer = new \RWH\ProductsReseller\Server\rwhservers\Core\UI\MainContainer();
         $this->initBreadcrumbs();
         $this->initCustomAssetFiles();
     }

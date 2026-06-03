@@ -1,9 +1,9 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Traits;
+namespace RWH\ProductsReseller\Server\rwhservers\Core\UI\Traits;
 
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Interfaces\AdminArea;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Interfaces\ClientArea;
+use RWH\ProductsReseller\Server\rwhservers\Core\UI\Interfaces\AdminArea;
+use RWH\ProductsReseller\Server\rwhservers\Core\UI\Interfaces\ClientArea;
 
 /**
  * Icons related functions
@@ -23,7 +23,7 @@ trait ACL
 
     protected function isCoreElementAcl($element)
     {
-        return (strpos(get_class($element), 'ModulesGarden\ProductsReseller\Server\rwhservers\Core') !== false);
+        return (strpos(get_class($element), 'RWH\ProductsReseller\Server\rwhservers\Core') !== false);
     }
 
     protected function checkIsAdminArea($element)

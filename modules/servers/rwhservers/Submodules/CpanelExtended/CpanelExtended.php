@@ -1,8 +1,8 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\Submodules\CpanelExtended;
+namespace RWH\ProductsReseller\Server\rwhservers\Submodules\CpanelExtended;
 
-use ModulesGarden\ProductsReseller\Server\rwhservers\Submodules\Cpanel\Cpanel;
+use RWH\ProductsReseller\Server\rwhservers\Submodules\Cpanel\Cpanel;
 
 
 class CpanelExtended extends Cpanel

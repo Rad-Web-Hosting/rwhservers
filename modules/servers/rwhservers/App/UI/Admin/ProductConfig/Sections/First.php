@@ -1,14 +1,14 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\App\UI\Admin\ProductConfig\Sections;
+namespace RWH\ProductsReseller\Server\rwhservers\App\UI\Admin\ProductConfig\Sections;
 
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Interfaces\AdminArea;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Widget\Forms\Fields\Hidden;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Widget\Forms\Fields\Select;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Widget\Forms\Fields\Text;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Widget\Forms\Sections\BoxSection;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Widget\Forms\Sections\HalfPageSection;
-use ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Widget\Forms\Sections\SectionLuRow;
+use RWH\ProductsReseller\Server\rwhservers\Core\UI\Interfaces\AdminArea;
+use RWH\ProductsReseller\Server\rwhservers\Core\UI\Widget\Forms\Fields\Hidden;
+use RWH\ProductsReseller\Server\rwhservers\Core\UI\Widget\Forms\Fields\Select;
+use RWH\ProductsReseller\Server\rwhservers\Core\UI\Widget\Forms\Fields\Text;
+use RWH\ProductsReseller\Server\rwhservers\Core\UI\Widget\Forms\Sections\BoxSection;
+use RWH\ProductsReseller\Server\rwhservers\Core\UI\Widget\Forms\Sections\HalfPageSection;
+use RWH\ProductsReseller\Server\rwhservers\Core\UI\Widget\Forms\Sections\SectionLuRow;
 
 class First extends BoxSection implements AdminArea
 {

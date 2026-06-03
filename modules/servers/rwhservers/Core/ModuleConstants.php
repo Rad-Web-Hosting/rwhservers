@@ -1,7 +1,7 @@
 <?php
 
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\Core;
+namespace RWH\ProductsReseller\Server\rwhservers\Core;
 
 
 class ModuleConstants
@@ -22,7 +22,7 @@ class ModuleConstants
     private static $mgCoreConfig = '';
     private static $mgTemplateDir = '';
     protected static $prefixDataBase = '';
-    protected static $mgModuleNamespace = 'ModulesGarden\ProductsReseller\Server\rwhservers';
+    protected static $mgModuleNamespace = 'RWH\ProductsReseller\Server\rwhservers';
     private static $mgIntegrationsDir = '';
 
 

@@ -1,8 +1,8 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Widget\DataTable\DataProviders;
+namespace RWH\ProductsReseller\Server\rwhservers\Core\UI\Widget\DataTable\DataProviders;
 
-use \ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Widget\DataTable\DataProviders\DataProvider;
+use \RWH\ProductsReseller\Server\rwhservers\Core\UI\Widget\DataTable\DataProviders\DataProvider;
 
 /**
  *

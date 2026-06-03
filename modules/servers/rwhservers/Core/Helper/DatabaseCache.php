@@ -1,10 +1,10 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\Core\Helper;
+namespace RWH\ProductsReseller\Server\rwhservers\Core\Helper;
 
-use \ModulesGarden\ProductsReseller\Server\rwhservers\Core\HandlerError\Exceptions\Exception;
-use \ModulesGarden\ProductsReseller\Server\rwhservers\Core\HandlerError\ErrorCodes\ErrorCodesLib;
-use \ModulesGarden\ProductsReseller\Server\rwhservers\Core\UI\Traits\RequestObjectHandler;
+use \RWH\ProductsReseller\Server\rwhservers\Core\HandlerError\Exceptions\Exception;
+use \RWH\ProductsReseller\Server\rwhservers\Core\HandlerError\ErrorCodes\ErrorCodesLib;
+use \RWH\ProductsReseller\Server\rwhservers\Core\UI\Traits\RequestObjectHandler;
 
 /**
  * Helper for caching data in database
@@ -19,7 +19,7 @@ class DatabaseCache
     /**
      * @var string
      */
-    protected $modelClass = '\ModulesGarden\ProductsReseller\Server\rwhservers\Core\Models\ModuleSettings\Model';
+    protected $modelClass = '\RWH\ProductsReseller\Server\rwhservers\Core\Models\ModuleSettings\Model';
 
     /**
      * @var misc
@@ -47,7 +47,7 @@ class DatabaseCache
     protected $dataKey = null;
 
     /**
-     * @var \ModulesGarden\ProductsReseller\Server\rwhservers\Core\Models\ModuleSettings\Model
+     * @var \RWH\ProductsReseller\Server\rwhservers\Core\Models\ModuleSettings\Model
      */
     protected $model = null;
 

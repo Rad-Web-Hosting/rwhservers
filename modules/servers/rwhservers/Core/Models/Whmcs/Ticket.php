@@ -1,6 +1,6 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\Core\Models\Whmcs;
+namespace RWH\ProductsReseller\Server\rwhservers\Core\Models\Whmcs;
 
 use \Illuminate\Database\Eloquent\Model as EloquentModel;
 use Michelf\Markdown;
@@ -57,22 +57,22 @@ class Ticket extends EloquentModel
      */
     public function client()
     {
-        return $this->belongsTo('ModulesGarden\ProductsReseller\Server\rwhservers\Core\Models\Whmcs\Client', 'userid');
+        return $this->belongsTo('RWH\ProductsReseller\Server\rwhservers\Core\Models\Whmcs\Client', 'userid');
     }
 
     public function clientRC()
     {
-        return $this->belongsTo('ModulesGarden\ProductsReseller\Server\rwhservers\Core\Models\ResellerClient', 'userid', "client_id");
+        return $this->belongsTo('RWH\ProductsReseller\Server\rwhservers\Core\Models\ResellerClient', 'userid', "client_id");
     }
 
     public function replies()
     {
-        return $this->hasMany('ModulesGarden\ProductsReseller\Server\rwhservers\Core\Models\Whmcs\TicketReply', 'tid');
+        return $this->hasMany('RWH\ProductsReseller\Server\rwhservers\Core\Models\Whmcs\TicketReply', 'tid');
     }
 
     public function department()
     {
-        return $this->belongsTo("ModulesGarden\ProductsReseller\Server\rwhservers\Core\Models\Whmcs\TicketDepartment", "did");
+        return $this->belongsTo("RWH\ProductsReseller\Server\rwhservers\Core\Models\Whmcs\TicketDepartment", "did");
     }
 
     public function updateStatus($status)

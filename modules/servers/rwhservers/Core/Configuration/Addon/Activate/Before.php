@@ -1,10 +1,10 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\Core\Configuration\Addon\Activate;
+namespace RWH\ProductsReseller\Server\rwhservers\Core\Configuration\Addon\Activate;
 
-use \ModulesGarden\ProductsReseller\Server\rwhservers\Core\Configuration\Addon\AbstractBefore;
-use \ModulesGarden\ProductsReseller\Server\rwhservers\Core\ModuleConstants;
-use \ModulesGarden\ProductsReseller\Server\rwhservers\Core\ServiceLocator;
+use \RWH\ProductsReseller\Server\rwhservers\Core\Configuration\Addon\AbstractBefore;
+use \RWH\ProductsReseller\Server\rwhservers\Core\ModuleConstants;
+use \RWH\ProductsReseller\Server\rwhservers\Core\ServiceLocator;
 
 /**
  * Runs before module activation actions

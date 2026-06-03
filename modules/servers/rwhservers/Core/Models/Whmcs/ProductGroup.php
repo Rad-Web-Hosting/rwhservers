@@ -1,6 +1,6 @@
 <?php
 
-namespace ModulesGarden\ProductsReseller\Server\rwhservers\Core\Models\Whmcs;
+namespace RWH\ProductsReseller\Server\rwhservers\Core\Models\Whmcs;
 
 use \Illuminate\Database\Eloquent\Model as EloquentModel;
 
@@ -63,6 +63,6 @@ class ProductGroup extends EloquentModel
      */
     public function products()
     {
-        return $this->hasMany("ModulesGarden\ProductsReseller\Server\rwhservers\Core\Models\Whmcs\Product", "gid");
+        return $this->hasMany("RWH\ProductsReseller\Server\rwhservers\Core\Models\Whmcs\Product", "gid");
     }
 }
