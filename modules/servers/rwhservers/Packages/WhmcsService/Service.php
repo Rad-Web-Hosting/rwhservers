@@ -9,9 +9,9 @@ use WHMCS\Database\Capsule;
 
 class Service
 {
-    protected $serviceId = null;
+    protected ?int $serviceId = null;
 
-    protected $service = null;
+    protected ?\WHMCS\Service\Service $service = null;
 
     public function __construct($serviceId = null)
     {
@@ -23,26 +23,26 @@ class Service
     /**
      * @return null
      */
-    public function getServiceId()
+    public function getServiceId(): ?int
     {
         return $this->serviceId;
     }
 
     public function getProductId()
     {
-        return $this->service->packageid;
+        return $this->requireService()->packageid;
     }
 
     public function getServiceInstanceId()
     {
         $customFields = $this->getCustomFieldsValues();
 
-        return $customFields['InstanceId']['value'];
+        return $customFields['InstanceId']['value'] ?? null;
     }
 
     public function getServiceName()
     {
-        return $this->service->domain;
+        return $this->requireService()->domain;
     }
 
     public function getCustomFieldsValues()
@@ -61,18 +61,19 @@ class Service
         {
             $nameParts = explode('|', $field['name']);
 
-            $parsedFields[$nameParts[0]] = [
-                'rawName'     => $nameParts[0],
+            $rawName = $nameParts[0];
+            $parsedFields[$rawName] = [
+                'rawName'     => $rawName,
                 'name'        => $field['name'],
                 'value'       => $field['value'],
-                'displayName' => $nameParts[1] ? $nameParts[1] : $nameParts[0]
+                'displayName' => ($nameParts[1] ?? '') !== '' ? $nameParts[1] : $rawName
             ];
         }
 
         return $parsedFields;
     }
 
-    protected function setServiceId($serviceId = null)
+    protected function setServiceId($serviceId = null): void
     {
         $relationId = (int)$serviceId;
         if ($relationId <= 0)
@@ -88,17 +89,21 @@ class Service
         $this->service = \WHMCS\Service\Service::find($this->serviceId);
     }
 
+    protected function requireService(): \WHMCS\Service\Service
+    {
+        if ($this->service === null) {
+            throw new \RuntimeException('The requested WHMCS service could not be found.');
+        }
+
+        return $this->service;
+    }
+
     public function getConfigurableOptionsValues()
     {
         $options = Capsule::table('tblhostingconfigoptions')->select(['*', 'tblproductconfigoptionssub.optionname as subname'])
             ->join('tblproductconfigoptionssub', 'tblproductconfigoptionssub.id', '=', 'tblhostingconfigoptions.optionid')
             ->join('tblproductconfigoptions', 'tblproductconfigoptions.id', '=', 'tblhostingconfigoptions.configid')
             ->where('tblhostingconfigoptions.relid', $this->serviceId)->get();
-
-        if (!($options))
-        {
-            return [];
-        }
 
         $optionsData = [];
         foreach ($options as $option)
@@ -116,7 +121,7 @@ class Service
         return $optionsData;
     }
 
-    public function configOptionNameToRaw($optionName)
+    public function configOptionNameToRaw($optionName): string|false
     {
         if (!is_string($optionName) || trim($optionName) === '' || substr($optionName, 0, 1) === '|')
         {
